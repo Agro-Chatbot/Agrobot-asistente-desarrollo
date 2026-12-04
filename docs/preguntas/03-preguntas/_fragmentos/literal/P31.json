@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P31",
+  "variant": "literal",
+  "categoria": "Cálculo de Raciones y Dinámica de Carga",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:40:03.259994+00:00",
+  "duration_s": 23.846,
+  "dry_run": false,
+  "query": "Ranking de campos según la cantidad de kilos de pasto generados por milímetro de lluvia caído.",
+  "calls": [],
+  "summary": null,
+  "explanation": "La métrica que pedís —**kg MS producidos por mm de lluvia caído**— requiere dividir un agregado del dataset `tasas` (producción de MS por campo) por uno de `precipitaciones` (mm totales por campo). Ese cruce entre dos datasets no lo puede ejecutar ninguna de las tools disponibles en un solo paso: cada tool opera sobre un único dataset a la vez, y no existe una tool de join o cociente entre datasets.\n\n**Lo que sí puedo hacer en dos pasos separados:**\n\n1. **Producción total de MS por campo** → usando `soporte_animal` con `group_by='Campo'` (trae `ms_disponible` por campo).\n2. **Lluvia acumulada total por campo** → usando `bar_chart` sobre `precipitaciones` con `x='Campo'`, `y='Precipitación mm'`, `agg='sum'`.\n\nCon esos dos resultados numéricos a la vista, **vos podés calcular el cociente manualmente** (MS / mm) para armar el ranking.\n\n> ⚠️ **Salvedad de período**: `tasas` arranca en 2019-01-05 y `precipitaciones` en 2018-01-01. Para que la división tenga sentido, habría que usar el mismo rango en ambas consultas (por ejemplo, 2019-01-05 → 2026-08-21). Si no se alinean los períodos, el cociente no sería comparable.\n\n¿Querés que arranque con esos dos gráficos (MS total y mm totales, mismo período superpuesto) para que tengas los números lado a lado? Si confirmás, los ejecuto en orden.",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

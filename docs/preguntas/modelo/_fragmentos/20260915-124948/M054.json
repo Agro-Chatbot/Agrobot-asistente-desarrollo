@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M054",
+  "grupo": "P17",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:00:33.936591+00:00",
+  "duration_s": 17.889,
+  "dry_run": false,
+  "query": "`[IRREDUCIBLE: sin-columna-de-lluvia]` En un año con más de 800 mm acumulados, ¿cuál fue la tasa máxima que alcanzaron las alfalfas? — el dataset no tiene columna de lluvia/precipitación acumulada; no hay forma de identificar qué año del CSV superó los 800 mm.",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene columna de lluvia ni precipitación acumulada**, por lo que es imposible identificar qué año (o período) superó los 800 mm dentro de los datos disponibles. Eso aplica tanto para un umbral exacto (800 mm) como para cualquier otro: no hay variable climática de ningún tipo en el CSV.\n\n---\n\n## Lo que sí puedo mostrarte con los datos disponibles\n\nAlgunas alternativas concretas sobre las **Pasturas base alfalfa**:\n\n| Opción | Pregunta respondible |\n|---|---|\n| **A** | ¿Cuál fue la tasa máxima histórica de alfalfa, sin filtro de año? |\n| **B** | ¿Cómo evolucionó la tasa media de alfalfa año a año (todos los años del dataset)? |\n| **C** | ¿Cuál fue la tasa máxima de alfalfa por estación (Verano, Otoño, Invierno, Primavera)? |\n| **D** | ¿Cómo se compara la tasa de alfalfa entre años, por estación? |\n\nSi vos sabés de una fuente externa cuál año superó los 800 mm en tu zona, podés decirme el año y **filtro por ese año exacto** para darte la tasa máxima de alfalfa en ese período. ¿Querés hacer eso, o preferís una de las opciones de arriba?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

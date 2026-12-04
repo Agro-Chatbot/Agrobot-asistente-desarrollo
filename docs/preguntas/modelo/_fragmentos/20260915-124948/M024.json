@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "M024",
+  "grupo": "P02",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:54:29.233457+00:00",
+  "duration_s": 15.636,
+  "dry_run": false,
+  "query": "¿Cuál es el lote con mayor crecimiento activo en agosto de 2026 con Pastura base alfalfa para mandar el rodeo de ordeñe en el campo Quinigua?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Quinigua"
+          },
+          {
+            "col": "Recurso",
+            "vals": "Pastura base alfalfa"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31",
+        "order": "desc"
+      }
+    }
+  ],
+  "summary": "1    sin datos  (n=0, n_no_nulo=0)\n15    28.89  (n=5, n_no_nulo=1)\n2    12.65  (n=5, n_no_nulo=1)\n3    14.32  (n=5, n_no_nulo=1)\n4    sin datos  (n=0, n_no_nulo=0)\n5    sin datos  (n=0, n_no_nulo=0)\n6molino    sin datos  (n=0, n_no_nulo=0)\n7a    23.45  (n=5, n_no_nulo=1)",
+  "explanation": "## Lote 15 lidera el crecimiento de Pastura base alfalfa en Quinigua — agosto 2026\n\nEl gráfico muestra la tasa de crecimiento promedio (kg MS/ha/día) de los lotes con **Pastura base alfalfa** en el campo **Quinigua** durante agosto de 2026.\n\n### Ranking completo:\n\n| Lote | Tasa (kg MS/ha/día) | n mediciones |\n|------|-------------------|--------------|\n| **15** | **28,89** | 1 válida |\n| 7a | 23,45 | 1 válida |\n| 3 | 14,32 | 1 válida |\n| 2 | 12,65 | 1 válida |\n| 1, 4, 5, 6molino | sin datos | — |\n\n### Conclusión\n\n📌 **El Lote 15 es el de mayor crecimiento activo**, con **28,89 kg MS/ha/día**, seguido por el Lote 7a (23,45). Ambos son las opciones más atractivas para ingresar el rodeo de ordeñe.\n\n### ⚠️ Salvedades importantes antes de decidir:\n\n1. **Cada promedio se apoya en una sola medición válida** (`n_no_nulo=1` en todos los lotes), lo que limita la confiabilidad estadística. Conviene verificar con una medición fresca antes de ingresar el rodeo.\n2. Los lotes **1, 4, 5 y 6molino** no tienen datos cargados en agosto 2026 — no se puede descartar que tengan actividad; simplemente no hay registro.\n3. Este análisis muestra **capacidad de producción de forraje**, pero no contempla remanente, pisoteo, manejo de descanso ni calidad nutritiva (proteína, digestibilidad), que son críticos para un rodeo de ordeñe.\n4. Agosto corresponde a la **salida del invierno**, período de arranque del crecimiento en alfalfa — la tasa puede escalar rápidamente en las semanas siguientes.\n\n¿Querés que calcule el soporte animal (EV/ha) para el Lote 15 o que compare con otros recursos disponibles en Quinigua para este período?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

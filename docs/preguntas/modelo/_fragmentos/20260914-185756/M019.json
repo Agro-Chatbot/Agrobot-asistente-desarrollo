@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M019",
+  "grupo": "E19",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "F. Estacionalidad y composición del recurso",
+  "timestamp": "2026-09-14T22:04:41.796032+00:00",
+  "duration_s": 9.846,
+  "dry_run": false,
+  "query": "¿Cómo varía la tasa de crecimiento según la estación del año?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Estacion",
+        "y": "Kg MS ha/día",
+        "agg": "mean"
+      }
+    }
+  ],
+  "summary": "Estacion\nInvierno     10.849418\nOtoño        19.706795\nPrimavera    27.644276\nVerano       24.048196",
+  "explanation": "## Tasa de Crecimiento por Estación 🌿\n\nEl gráfico muestra claramente cómo varía la producción de materia seca a lo largo del año:\n\n| Estación | Kg MS/ha/día |\n|----------|-------------|\n| 🌸 **Primavera** | **27.6** |\n| ☀️ **Verano** | 24.0 |\n| 🍂 **Otoño** | 19.7 |\n| ❄️ **Invierno** | 10.8 |\n\n### Insights principales:\n\n- 🏆 **Primavera es la estación de mayor crecimiento** con 27.6 kg MS/ha/día, prácticamente el doble que el otoño y **2.5 veces más que el invierno**.\n- ❄️ **El invierno es la estación crítica**, con apenas 10.8 kg MS/ha/día — una caída del 60% respecto al pico primaveral.\n- 📉 La caída de **primavera a invierno** es progresiva pero pronunciada, lo que subraya la importancia de la planificación forrajera para cubrir el **bache invernal**.\n- ☀️ El **verano**, si bien alto, ya muestra una leve caída respecto a primavera, posiblemente por el estrés hídrico y térmico estival típico de la región pampeana.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

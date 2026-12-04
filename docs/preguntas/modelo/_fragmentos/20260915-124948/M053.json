@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M053",
+  "grupo": "P17",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:00:28.780067+00:00",
+  "duration_s": 5.156,
+  "dry_run": false,
+  "query": "En un año con más de 800 mm acumulados, ¿cuál fue la tasa máxima que alcanzaron las alfalfas?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene columnas de lluvia ni precipitación acumulada**, por lo que no es posible identificar qué años tuvieron más de 800 mm ni filtrar los datos por ese criterio.\n\nLo que sí puedo mostrarte con los datos disponibles:\n\n- **Tasa máxima, media o distribución de \"Pastura base alfalfa\"** en cualquier período o año calendario.\n- **Evolución temporal de la tasa de crecimiento** de alfalfa por estación o por año.\n- **Comparación entre años** para ver si hay diferencias interanuales notables (aunque sin poder atribuirlas a la lluvia).\n\n¿Querés que te muestre alguna de estas alternativas?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

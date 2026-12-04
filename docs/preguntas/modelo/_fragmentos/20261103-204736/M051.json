@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "M051",
+  "grupo": "P16",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-11-03T23:20:08.364383+00:00",
+  "duration_s": 49.67,
+  "dry_run": false,
+  "query": "¿Cómo se compara el crecimiento de este mes con el mismo mes de un año seco como el 2022/2023 para el grupo de campos?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Mes",
+        "filter_val": "Agosto",
+        "reference_line": "mean",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "2019    6.978  (n=1008, n_no_nulo=668)\n2020    11.3  (n=1284, n_no_nulo=663)\n2021    9.872  (n=1344, n_no_nulo=902)\n2022    8.402  (n=1518, n_no_nulo=1089)\n2023    9.677  (n=1668, n_no_nulo=913)\n2024    8.954  (n=2246, n_no_nulo=987)\n2025    16.17  (n=3606, n_no_nulo=2281)\n2026    21.18  (n=3420, n_no_nulo=1944)\n\nLínea de referencia (promedio): 11.57\nPor encima del promedio: 2025, 2026\nPor debajo del promedio: 2019, 2020, 2021, 2022, 2023, 2024",
+  "explanation": "## Agosto 2026 vs. años \"secos\" — Crecimiento promedio del grupo de campos\n\nEl gráfico muestra el promedio de crecimiento (kg MS/ha/día) en agosto para cada año disponible, con una línea de referencia en **11,6 kg MS/ha/día** (promedio del período completo).\n\n### Lectura comparativa\n\n| Año | Agosto (kg MS/ha/día) | n registros válidos |\n|-----|----------------------|---------------------|\n| 2022 | 8,4 | 1.089 |\n| 2023 | 9,7 | 913 |\n| **2026** | **21,2** | **1.944** |\n\n### Insight principal\n\n**Agosto 2026 duplica ampliamente el crecimiento registrado en agosto de 2022 y 2023**, los años que señalás como secos. Mientras esos años mostraron valores de 8–10 kg MS/ha/día (ambos por debajo del promedio histórico de agosto), agosto 2026 marca 21,2 kg/ha/día, el valor más alto de la serie y muy por encima del promedio.\n\n### Salvedades importantes\n\n1. **2026 es parcial**: los datos de agosto 2026 llegan hasta el 21/8, por lo que el promedio podría ajustarse levemente al cierre del mes.\n2. **El n de 2026 es el más alto** (n=3.420 total, 1.944 con valor), mientras que años anteriores tienen menos campos monitoreados — parte del aumento en el promedio puede reflejar incorporación de lotes más productivos al seguimiento.\n3. La atribución de \"año seco\" a 2022/2023 la tomé del contexto que vos aportás. Si querés confirmarlo con los datos, puedo mostrarte los mm acumulados de agosto en esos años desde el dataset de **precipitaciones**.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P16.json"
+}

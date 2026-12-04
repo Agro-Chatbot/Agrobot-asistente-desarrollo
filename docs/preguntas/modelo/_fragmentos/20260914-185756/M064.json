@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M064",
+  "grupo": "P22",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-14T22:10:57.479032+00:00",
+  "duration_s": 13.256,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero del campo Pichi Hue que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Pichi Hue"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural         18.723214\nPastura consociada    29.615726\nVerdeo de invierno    31.316669",
+  "explanation": "## Recurso forrajero en Pichi Hue: tasa de crecimiento promedio\n\nAquí están los recursos del campo **Pichi Hue** ordenados por su tasa media de crecimiento:\n\n| Recurso | Kg MS/ha/día (promedio) |\n|---|---|\n| 🥇 Verdeo de invierno | **31.3** |\n| 🥈 Pastura consociada | **29.6** |\n| 🥉 Campo natural | **18.7** |\n\n---\n\n### ⚠️ Limitación importante de la respuesta\n\nDebo ser transparente: **el dataset no registra eventos de lluvia**, por lo que **no es posible medir directamente la \"recuperación post-lluvia\"** de ningún recurso. Lo que sí podemos observar es la **tasa de crecimiento promedio general** de cada recurso.\n\n### 📊 Lo que los datos sí sugieren:\n\n- **Verdeo de invierno** tiene la mayor tasa media de crecimiento (~31 kg MS/ha/día), lo que suele correlacionar con una respuesta más rápida y pronunciada ante lluvias, dado que son especies anuales de ciclo corto con alta plasticidad de crecimiento.\n- **Pastura consociada** también muestra buena productividad y, por su mezcla de especies, tiende a tener respuesta sostenida.\n- **Campo natural**, aunque más estable, suele responder más lentamente por la diversidad de especies de diferente cinética de crecimiento.\n\n### 💡 Recomendación\nPara un análisis real de recuperación post-lluvia, sería necesario cruzar estos datos con registros pluviométricos y analizar la evolución temporal de la tasa de crecimiento por fecha. ¿Te gustaría explorar la evolución mensual o estacional de estos recursos?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

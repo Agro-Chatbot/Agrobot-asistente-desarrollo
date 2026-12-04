@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "P02",
+  "variant": "literal",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:07:42.828474+00:00",
+  "duration_s": 25.099,
+  "dry_run": false,
+  "query": "¿Cuál es el lote con mayor crecimiento activo este mes con pastura base alfalfa para mandar el rodeo de ordeñe en Banchero?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "order": "desc",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Banchero"
+          },
+          {
+            "col": "Recurso",
+            "vals": "Pastura base alfalfa"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "LOT 12    12.27  (n=5, n_no_nulo=3)\nLOT 15 B    10.84  (n=5, n_no_nulo=3)\nLOT 15 C    13.09  (n=5, n_no_nulo=3)\nLOT 15 PAST    13.38  (n=5, n_no_nulo=3)\nLOT 16/13    35.1  (n=5, n_no_nulo=3)\nLOT 23 A    10.31  (n=5, n_no_nulo=3)\nLOT 23 CALLE    9.196  (n=5, n_no_nulo=3)\nLOT 23 PAST 26    9.143  (n=5, n_no_nulo=3)\nLOT 7A PAST    10.19  (n=5, n_no_nulo=3)\nLOT 9    13.17  (n=5, n_no_nulo=3)\n\nLínea de referencia (promedio): 13.67\nPor encima del promedio: LOT 16/13\nPor debajo del promedio: LOT 12, LOT 15 B, LOT 15 C, LOT 15 PAST, LOT 23 A, LOT 23 CALLE, LOT 23 PAST 26, LOT 7A PAST, LOT 9",
+  "explanation": "## Lote con mayor crecimiento activo — Pastura base alfalfa | Banchero | Agosto 2026\n\n> **Período analizado:** 01/08/2026 → 21/08/2026 (mes en curso, parcial — última fecha disponible en el dataset).\n\n---\n\n### 🏆 El lote con mayor crecimiento activo es **LOT 16/13**, con **35,1 kg MS/ha/día**\n\nEstá claramente destacado sobre el resto: más que **duplica el promedio** del grupo (13,67 kg MS/ha/día) y supera al segundo mejor (LOT 15 PAST, 13,38 kg MS/ha/día) por más de 21 kg MS/ha/día.\n\n### Ranking completo\n\n| Lote | kg MS/ha/día | vs. promedio |\n|---|---|---|\n| **LOT 16/13** | **35,10** | ✅ +21,4 |\n| LOT 15 PAST | 13,38 | ⬇️ -0,3 |\n| LOT 9 | 13,17 | ⬇️ -0,5 |\n| LOT 15 C | 13,09 | ⬇️ -0,6 |\n| LOT 12 | 12,27 | ⬇️ -1,4 |\n| LOT 15 B | 10,84 | ⬇️ -2,8 |\n| LOT 23 A | 10,31 | ⬇️ -3,4 |\n| LOT 7A PAST | 10,19 | ⬇️ -3,5 |\n| LOT 23 CALLE | 9,20 | ⬇️ -4,5 |\n| LOT 23 PAST 26 | 9,14 | ⬇️ -4,5 |\n\n---\n\n### ⚠️ Salvedad muestral importante\n\nCada lote tiene **n=5 registros pero solo 3 con valor cargado** (n_no_nulo=3) en el período. Esto implica que el promedio de cada lote se apoya en apenas 3 mediciones. Para LOT 16/13 en particular, su valor (35,1 kg MS/ha/día) es muy alto y con tan pocas mediciones podría estar influido por alguna lectura puntual elevada — te recomendaría verificar que esas 3 mediciones sean consistentes antes de tomar la decisión de pastoreo.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

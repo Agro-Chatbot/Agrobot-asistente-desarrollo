@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M027",
+  "grupo": "P04",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:55:09.606186+00:00",
+  "duration_s": 10.62,
+  "dry_run": false,
+  "query": "¿Qué lote con campo natural respondió mejor a las últimas lluvias del mes en La Familia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos puntos importantes que aclarar antes de responder:\n\n1. **Variable climática ausente:** el dataset **no tiene datos de lluvia ni precipitaciones**. No es posible relacionar la tasa de crecimiento con las lluvias, ni inferir cuáles fueron \"las últimas lluvias del mes\" a partir de los datos disponibles.\n\n2. **Campo no encontrado:** el dataset no contiene un campo llamado **\"La Familia\"**. Los campos disponibles son:\n   - Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI.\n\n---\n\n**¿Qué puedo ofrecerte en cambio?**\n\n- Si quisiste decir **LA FRANCIA** u otro campo similar, puedo mostrarte **la tasa de crecimiento de los lotes con Campo natural** en ese campo para el período que elijas.\n- También puedo comparar la evolución temporal de la tasa de crecimiento de esos lotes para identificar cuál mostró mayor respuesta en un período reciente.\n\n¿Con qué campo querías trabajar y qué período te interesa analizar?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

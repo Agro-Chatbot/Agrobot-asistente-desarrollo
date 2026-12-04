@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M006",
+  "grupo": "E06",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-14T21:59:09.665076+00:00",
+  "duration_s": 12.674,
+  "dry_run": false,
+  "query": "¿Cómo se comparan las tasas de crecimiento promedio entre campañas (2019–2026)?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "date_from": "2019-01-01",
+        "date_to": "2026-12-31"
+      }
+    }
+  ],
+  "summary": "Anio\n2019    15.903328\n2020    15.506645\n2021    18.865087\n2022    16.929034\n2023    17.705826\n2024    22.582062\n2025    28.102144\n2026    20.204939",
+  "explanation": "## Tasa de crecimiento promedio por campaña (2019–2026)\n\nAquí está la comparación de la **tasa de crecimiento media (Kg MS ha/día)** para cada año calendario:\n\n| Campaña | Kg MS ha/día (prom.) |\n|---------|---------------------|\n| 2019 | 15,9 |\n| 2020 | 15,5 |\n| 2021 | 18,9 |\n| 2022 | 16,9 |\n| 2023 | 17,7 |\n| 2024 | 22,6 |\n| 2025 | **28,1 🔝** |\n| 2026 | 20,2 |\n\n### 📊 Principales insights\n\n1. **Tendencia positiva sostenida**: Desde 2020 (mínimo histórico del período con 15,5 kg MS/ha/día) se observa una recuperación progresiva, con un salto marcado a partir de 2024.\n\n2. **2025 es el año pico**: registra la tasa más alta del período con **28,1 kg MS/ha/día**, un 81% por encima del valor de 2020. Esto puede reflejar mejores condiciones climáticas, cambios en el manejo o en la composición de recursos muestreados.\n\n3. **2026 (parcial)**: El valor de 20,2 kg/ha/día es consistente con los años intermedios del período, aunque hay que tener en cuenta que los datos de 2026 posiblemente **no cubren el año completo**, lo que puede subestimar el promedio anual real.\n\n4. **2019–2023 relativamente estable**: Las tasas oscilan entre 15,5 y 18,9 kg/ha/día, sin grandes variaciones, sugiriendo un comportamiento forrajero más homogéneo en ese tramo.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

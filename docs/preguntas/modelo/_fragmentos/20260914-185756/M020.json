@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M020",
+  "grupo": "E20",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "F. Estacionalidad y composición del recurso",
+  "timestamp": "2026-09-14T22:04:51.668615+00:00",
+  "duration_s": 10.474,
+  "dry_run": false,
+  "query": "¿Qué proporción de la superficie total corresponde a cada tipo de recurso?",
+  "calls": [
+    {
+      "name": "pie_chart",
+      "input": {
+        "category": "Recurso",
+        "value": "Superficie ha",
+        "agg": "sum"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural                     6.169676e+06\nPastura base alfalfa              1.561233e+05\nPastura consociada                8.970823e+05\nPastura de agropiro               1.429791e+05\nPastura de agropiro y festuca     2.099088e+05\nPastura de festuca                4.481514e+05\nPromocion de raigras              5.238809e+05\nPromocion intensiva de raigras    1.114434e+04\nSilo de maiz                      1.843058e+03\nVerdeo de avena                   5.772622e+04\nVerdeo de invierno                5.918380e+04\nVerdeo de maiz                    7.584306e+04\nVerdeo de raigras                 1.121000e+03\nVerdeo de sorgo                   7.022387e+03\nVerdeo de triticale               7.014314e+03\nVerdeo de verano                  4.037000e+03",
+  "explanation": "## Proporción de superficie por tipo de recurso\n\nEl gráfico de torta muestra claramente la **dominancia absoluta del Campo Natural**, que concentra la gran mayoría de la superficie total relevada. A continuación los datos clave:\n\n| Recurso | Superficie (ha acum.) | % aprox. |\n|---|---|---|\n| **Campo natural** | 6.169.676 | **74,5%** |\n| Pastura consociada | 897.082 | 10,8% |\n| Promoción de raigrás | 523.881 | 6,3% |\n| Pastura de festuca | 448.151 | 5,4% |\n| Pastura de agropiro y festuca | 209.909 | 2,5% |\n| Resto de recursos | ~230.000 | ~2,8% |\n\n### 🔍 Insights principales\n\n1. **El Campo natural domina con ~75%** de la superficie total, lo que refleja la base productiva de los establecimientos del CREA Tapalqué II.\n2. Las **pasturas consociadas y la promoción de raigrás** son los recursos implantados más relevantes, sumando juntos casi el 17%.\n3. Los **verdeos y silos** representan una fracción muy pequeña (<3%), actuando como recursos estratégicos y complementarios.\n4. Existe una clara oportunidad de intensificación si se incrementa la proporción de recursos implantados de mayor productividad.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

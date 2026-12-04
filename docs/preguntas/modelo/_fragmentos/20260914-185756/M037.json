@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "M037",
+  "grupo": "P09",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-14T22:07:26.080896+00:00",
+  "duration_s": 7.511,
+  "dry_run": false,
+  "query": "En años secos, ¿qué recurso forrajero mantuvo mejor la producción de materia seca en Carro Quemado?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Carro Quemado"
+      },
+      "error": "El valor 'Carro Quemado' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "El campo **\"Carro Quemado\"** no existe en el dataset. Los campos disponibles son:\n\n> *4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS*\n\n¿Podrías verificar el nombre del campo? Puede ser que esté registrado con una grafía diferente, o quizás querés analizar alguno de los campos listados arriba. También podés indicarme qué años considerás como \"años secos\" para afinar el análisis. 😊",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

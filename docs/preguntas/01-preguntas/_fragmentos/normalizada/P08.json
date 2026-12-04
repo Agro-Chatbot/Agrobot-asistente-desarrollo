@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P08",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:46:05.608297+00:00",
+  "duration_s": 10.075,
+  "dry_run": false,
+  "query": "Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en el campo LA FRANCIA?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "sum",
+        "filter_col": "Campo",
+        "filter_val": "LA FRANCIA",
+        "date_from": "2000-01-01",
+        "date_to": "2099-03-31"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural             9251.436760\nPastura consociada      161893.341725\nPastura de festuca       49655.403327\nPromocion de raigras     67143.057279\nSilo de maiz              4372.212041\nVerdeo de avena           8870.118600\nVerdeo de maiz           14190.997611\nVerdeo de raigras         1120.982983\nVerdeo de sorgo           7783.503751",
+  "explanation": "Ese gráfico suma todos los meses del año. Necesito filtrar solo enero–marzo. Voy a usar `soporte_animal` con filtro de fechas parcial, pero como los filtros de fecha son por columna `Fecha`, lo mejor es graficar con el rango enero–marzo de todos los años disponibles usando un truco de fechas. Como la columna Fecha es categórica con formato YYYY-MM-DD, filtraré usando `date_from`/`date_to` pero eso solo cubre un rango continuo. Dado que el dataset es histórico y los meses de interés son ene–mar, voy a usar `soporte_animal` para obtener la estimación de raciones por recurso con el filtro de campo y ver los datos. Primero, grafiquemos correctamente usando un rango representativo amplio (todos los enero–marzo disponibles no es posible con los parámetros actuales en un solo query), así que usaré el enfoque más directo: graficar por recurso con `soporte_animal`.",
+  "status": "ok"
+}

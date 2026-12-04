@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "P10",
+  "variant": "literal",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:16:20.367033+00:00",
+  "duration_s": 40.766,
+  "dry_run": false,
+  "query": "¿Cuál es la brecha de crecimiento entre el campo natural y las pasturas implantadas hoy en Casco?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Casco"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Campo natural",
+              "Pastura consociada",
+              "Pastura de festuca",
+              "Pastura de agropiro",
+              "Pastura de agropiro y festuca",
+              "Pastura base alfalfa"
+            ]
+          }
+        ],
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      },
+      "error": "El/los valor(es) 'Pastura de festuca', 'Pastura de agropiro y festuca', 'Pastura base alfalfa' no existe(n) en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura consociada', 'Pastura de agropiro', 'Promocion de raigras', 'Verdeo de invierno']"
+    },
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Casco"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Campo natural",
+              "Pastura consociada",
+              "Pastura de agropiro"
+            ]
+          }
+        ],
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "Campo natural    22.86  (n=10, n_no_nulo=10)\nPastura consociada    30.51  (n=21, n_no_nulo=21)\nPastura de agropiro    31.98  (n=1, n_no_nulo=1)",
+  "explanation": "## Brecha de crecimiento en Casco — 21 de agosto de 2026\n\n> **\"Hoy\"** se resolvió contra la última fecha con datos del dataset: **2026-08-21** (año parcial). De las 5 pasturas implantadas definidas en la categoría, solo **Pastura consociada** y **Pastura de agropiro** tienen registros en Casco; Pastura de festuca, Pastura de agropiro y festuca y Pastura base alfalfa no existen en ese campo.\n\n---\n\nEn ese corte de **salida del invierno**, el campo natural de Casco crece a **22,9 kg MS/ha/día**, mientras que las pasturas implantadas lo superan claramente: la consociada alcanza **30,5 kg MS/ha/día** y el agropiro **32,0 kg MS/ha/día**, lo que implica una **brecha de +7,6 a +9,1 kg MS/ha/día** (≈ +33 a +40 %).\n\nLa brecha es esperable en esta época: las pasturas implantadas, especialmente las de gramíneas estivales tardías como el agropiro, están mejor posicionadas para crecer en el arranque de primavera frente a un campo natural todavía lento.\n\n⚠️ **Salvedad:** el dato de Pastura de agropiro se apoya en **un solo registro (n=1)**, por lo que ese valor debe tomarse con cautela — puede no ser representativo del comportamiento real del recurso en el campo.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

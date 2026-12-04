@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M057",
+  "grupo": "P19",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:01:09.970258+00:00",
+  "duration_s": 9.018,
+  "dry_run": false,
+  "query": "Comparame la producción del Lote 20b en este verano contra el verano del año pasado en Mis Hijos.",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos puntos que necesito aclararte antes de continuar:\n\n1. **Campo \"Mis Hijos\"**: No figura en el listado de campos del dataset. Los campos disponibles son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI.\n\n   ¿Podrías verificar el nombre exacto del campo?\n\n2. **Lote \"20b\"**: Es un valor de alta cardinalidad (622 lotes distintos), así que no puedo confirmar si existe sin intentarlo — lo haré una vez que tengamos el campo correcto.\n\n¿Con qué campo querías comparar el Lote 20b?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

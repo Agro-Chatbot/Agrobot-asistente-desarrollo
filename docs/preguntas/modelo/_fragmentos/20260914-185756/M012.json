@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M012",
+  "grupo": "E12",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "C. Impacto de sequía en el crecimiento del recurso",
+  "timestamp": "2026-09-14T22:00:15.612894+00:00",
+  "duration_s": 4.004,
+  "dry_run": false,
+  "query": "Comparar la tasa de crecimiento de un año seco contra un año normal.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Estacion",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Anio",
+        "filter_val": "2022"
+      }
+    }
+  ],
+  "summary": "Estacion\nInvierno      6.474832\nOtoño        20.407873\nPrimavera    17.002944\nVerano       24.349115",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

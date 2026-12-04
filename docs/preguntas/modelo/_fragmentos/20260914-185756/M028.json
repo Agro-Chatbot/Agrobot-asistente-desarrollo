@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "M028",
+  "grupo": "P04",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-14T22:06:14.746191+00:00",
+  "duration_s": 5.526,
+  "dry_run": false,
+  "query": "¿Qué lote con Campo natural respondió mejor a las últimas lluvias de agosto de 2026 en el campo La Verónica?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "La Verónica",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "Lote\nCV 1 S     25.583671\nCV 2S      25.620196\nCV 3       37.745838\nCV 4       34.266677\nCV 5N      36.396175\nCV 5S      31.983990\nCV 6       31.909723\nDR 1       47.627951\nDR 2       23.938152\nDR 4 N     23.110025\nDR 4S      28.956497\nDR 5A      37.647001\nDR 5B      23.766430\nDR 6A      57.665384\nDR 7BS     26.543303\nDR 8A      26.208025\nLM 19      38.443799\nLM 20N     39.224789\nLM 20S     36.783811\nLM 21      23.305544\nLM 23      34.841531\nLM 24 S    33.176891\nLM 24C     39.290298\nLM 26      36.088741\nLM 27      26.161123\nLM 28      23.712025\nLM 30S     19.865464\nLP 11      23.860518\nLP 13      37.754959\nLP 16      35.541829\nLP 22      39.260914\nLV 10 S    31.659170\nLV 1N      51.845701\nLV 1S      29.977600\nLV 2S      36.621753\nLV 4 B     12.023249\nLV 6       21.212989\nLV 7       37.014102\nLV 9 B     19.694947",
+  "explanation": "El gráfico muestra la **tasa de crecimiento media (Kg MS ha/día)** de todos los lotes del campo **La Verónica** durante agosto de 2026, incluyendo todos los recursos. Para aislar específicamente los lotes con **Campo natural**, apliquemos ese filtro adicional:",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

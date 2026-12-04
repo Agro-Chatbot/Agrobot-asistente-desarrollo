@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "P24",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:56:49.702916+00:00",
+  "duration_s": 8.95,
+  "dry_run": false,
+  "query": "¿Qué lotes de campo natural están creciendo por debajo del promedio del campo Las gaviotas y necesitan descanso?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Las gaviotas"
+      },
+      "error": "El valor 'Las gaviotas' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "El campo **\"Las gaviotas\"** no existe en el dataset. Los campos disponibles son:\n\n> 4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS.\n\n¿Podrías verificar el nombre del campo? Quizás se llama **La Candelaria**, **La Higuera**, **La Oración** u otro similar. Con el nombre correcto, te muestro enseguida qué lotes de campo natural están por debajo del promedio. 🌿",
+  "status": "no_tool"
+}

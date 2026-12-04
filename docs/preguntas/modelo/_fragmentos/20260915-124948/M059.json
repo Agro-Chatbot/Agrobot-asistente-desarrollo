@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M059",
+  "grupo": "P20",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:01:29.861962+00:00",
+  "duration_s": 9.391,
+  "dry_run": false,
+  "query": "¿Qué campo respondió mejor a la salida del invierno en los años fríos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos puntos importantes antes de responder:\n\n---\n\n**⚠️ \"Años fríos\" no es determinable con este dataset**\n\nEl dataset no tiene columnas de temperatura ni precipitación. No existe ninguna variable climática que permita clasificar un año como \"frío\" o \"cálido\". Tampoco es válido inferirlo a partir de la tasa de crecimiento, ya que ésta depende de múltiples factores de manejo además del clima.\n\nPor eso, **no puedo identificar cuáles años son \"fríos\"**: sería inventar una clasificación sin respaldo en los datos.\n\n---\n\n**✅ Lo que sí puedo hacer**\n\nPuedo mostrarte cómo respondió cada **Campo** durante la **salida del invierno** (agosto–septiembre) para **todos los años disponibles**, o para un año o rango de años específico que vos me indiques. Eso te permite comparar la respuesta de cada campo en ese período crítico.\n\nPor ejemplo:\n- 📊 **Tasa de crecimiento promedio por Campo en salida del invierno (todos los años)**\n- 📊 **Evolución año a año de la tasa en salida del invierno por Campo**\n- 📊 **Un año puntual que vos consideres \"frío\" según tu criterio** (por ejemplo, si sabés que 2022 fue un año seco/frío para la zona, me lo decís y filtro por ese año)\n\n¿Querés que arme alguna de estas consultas? ¿Tenés un año o rango en mente?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M029",
+  "grupo": "P05",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:55:31.557923+00:00",
+  "duration_s": 10.152,
+  "dry_run": false,
+  "query": "Decime cuáles son los 3 lotes con menor tasa de crecimiento en lo que va del mes para Barbados.",
+  "calls": [],
+  "summary": null,
+  "explanation": "Antes de graficar, necesito aclararte dos cosas:\n\n1. **\"Barbados\" no es un valor que reconozco** en la columna `Campo` del dataset. Los campos disponibles incluyen nombres como *Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica*, entre otros. ¿Podrías verificar el nombre exacto del campo? Es posible que se llame de otra forma en el sistema.\n\n2. **\"Lo que va del mes\"**: la última fecha con datos en el dataset es **2026-08-21**, por lo que \"lo que va del mes\" correspondería al rango **2026-08-01 → 2026-08-21**.\n\nPor favor confirmame el nombre correcto del campo y te armo el ranking de los 3 lotes con menor tasa de crecimiento en ese período.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

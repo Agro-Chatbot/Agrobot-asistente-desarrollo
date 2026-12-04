@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P37",
+  "variant": "literal",
+  "categoria": "Interacción con el Clima y Precipitaciones",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:30:59.646721+00:00",
+  "duration_s": 11.095,
+  "dry_run": false,
+  "query": "Con las lluvias de esta semana, ¿cuánto debería aumentar la tasa de crecimiento de los verdeos de Santa Fé?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene datos de lluvia ni precipitaciones** (tampoco mm acumulados ni temperatura), así que no es posible estimar cuánto debería aumentar la tasa de crecimiento en función de las lluvias de esta semana.\n\nLo que sí puedo mostrarte, con los datos disponibles, es:\n\n1. **La evolución histórica de la tasa de crecimiento de los verdeos en Santa Fé** por fecha o estación, para que tengas una referencia de cuánto varía típicamente en este período (agosto).\n2. **Comparar la tasa de crecimiento actual vs. años anteriores** en el mismo mes/estación, para contextualizar si la performance de esta salida de invierno está por encima o por debajo del promedio histórico.\n3. **El soporte animal estimado** para los verdeos de Santa Fé en el período que quieras.\n\n¿Te interesa alguna de estas alternativas? Si me decís cuál, la genero enseguida.",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

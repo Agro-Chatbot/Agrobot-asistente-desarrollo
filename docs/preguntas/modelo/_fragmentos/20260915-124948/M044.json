@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "M044",
+  "grupo": "P12",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:58:21.329202+00:00",
+  "duration_s": 16.922,
+  "dry_run": false,
+  "query": "Comparame la tasa de crecimiento promedio del campo LA FRANCIA contra el campo La Oración en agosto de 2026.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "LA FRANCIA",
+              "La Oración"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "LA FRANCIA    27.16  (n=375, n_no_nulo=228)\nLa Oración    14.93  (n=90, n_no_nulo=18)",
+  "explanation": "### Tasa de crecimiento promedio — LA FRANCIA vs. La Oración (agosto 2026)\n\n| Campo | Kg MS ha/día | n registros | n con valor |\n|---|---|---|---|\n| **LA FRANCIA** | **27,16** | 375 | 228 |\n| **La Oración** | **14,93** | 90 | 18 |\n\n---\n\n**Observaciones principales:**\n\n- **LA FRANCIA prácticamente duplica a La Oración** en agosto de 2026: 27,16 vs. 14,93 kg MS/ha/día, una diferencia de +12,2 kg MS/ha/día (+82%).\n- **Respaldo muestral muy dispar:** el promedio de LA FRANCIA se apoya en **228 registros con valor**, mientras que el de La Oración solo tiene **18 registros con valor**. El promedio de La Oración debe tomarse con cautela: es muy poco representativo del campo en ese mes.\n- Agosto cae en invierno (estación de baja producción típica en zona CREA), lo que da contexto a los valores: 27,2 kg MS/ha/día para LA FRANCIA es un número relativamente alto para este período, mientras que 14,9 kg MS/ha/día de La Oración es más típico de invierno. La escasa cantidad de registros en La Oración podría estar sesgando ese valor hacia cualquier dirección.\n- Nota: 2026 es un **año parcial** en el dataset (datos hasta 2026-08-21), por lo que agosto de 2026 no está completo al momento del cierre de datos.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

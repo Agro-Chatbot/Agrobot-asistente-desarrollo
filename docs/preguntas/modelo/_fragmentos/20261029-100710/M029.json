@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "M029",
+  "grupo": "P05",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-10-29T13:09:09.380184+00:00",
+  "duration_s": 22.709,
+  "dry_run": false,
+  "query": "Decime cuáles son los 3 lotes con menor tasa de crecimiento en lo que va del mes para Barbados.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Barbados",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "top_n": 3,
+        "order": "asc"
+      }
+    }
+  ],
+  "summary": "5 Lote    5.733  (n=5, n_no_nulo=3)\n3 Lote    13.09  (n=5, n_no_nulo=3)\n2 Lote    14.23  (n=5, n_no_nulo=3)",
+  "explanation": "## 3 lotes con menor tasa de crecimiento — Barbados (agosto 2026, hasta el 21)\n\nEl período analizado es **1 al 21 de agosto de 2026** (último dato disponible), correspondiente a la salida del invierno. Los tres lotes con menor tasa media de crecimiento en el campo **Barbados** son:\n\n| Ranking | Lote | Kg MS ha/día (prom.) |\n|---------|------|----------------------|\n| 🥇 menor | 5 | 5,73 |\n| 2° | 3 | 13,09 |\n| 3° | 2 | 14,23 |\n\n**Insights principales:**\n\n- El **Lote 5 es claramente el más rezagado**, con una tasa de apenas 5,7 kg MS/ha/día, menos de la mitad que los otros dos del podio — puede ser candidato prioritario para atención agronómica.\n- Los tres lotes tienen **n=5 registros cada uno, pero solo 3 con valor cargado** (n_no_nulo=3): 2 de cada 5 mediciones están en blanco, lo que reduce la solidez de los promedios; interpretalos con cautela.\n- Agosto 2026 es un **año/mes parcial** en el dataset (los datos llegan solo hasta el 21/08), por lo que los promedios podrían variar si se cargaran las mediciones del resto del mes.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P05.json"
+}

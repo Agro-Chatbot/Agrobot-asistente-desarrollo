@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P13",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:13:21.146629+00:00",
+  "duration_s": 21.964,
+  "dry_run": false,
+  "query": "¿En cuál de los dos campos impactó más la falta de lluvias del último trimestre (La cabrera o La escondida?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene datos de lluvia ni precipitación**, por lo que no es posible determinar qué campo fue más afectado por la falta de lluvias del último trimestre ni cuantificar ese impacto hídrico directamente.\n\nTampoco es válido usar la tasa de crecimiento como proxy de las lluvias: una caída en `Kg MS ha/día` puede responder a múltiples factores (estación del año, manejo, tipo de recurso) y atribuirla a sequía sería una inferencia sin respaldo en los datos.\n\n---\n\n**Lo que sí puedo mostrarte** con las columnas disponibles:\n\n1. **Evolución de la tasa de crecimiento** de La Cabrera y La Escondida en el último trimestre (aproximadamente mayo–agosto 2026), para ver si alguna de las dos tuvo caídas más marcadas en ese período — sin atribuirlas causalmente a la lluvia.\n\n2. **Comparación estacional** de ambos campos (por `Estacion`) para ver cómo se compara el Invierno/Otoño 2026 contra años anteriores en cada campo.\n\n3. **Producción de MS total** (vía `soporte_animal`) de ambos campos en el período para contrastar magnitudes.\n\n¿Querés que avance con alguna de estas opciones?",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

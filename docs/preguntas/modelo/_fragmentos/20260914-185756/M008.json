@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "M008",
+  "grupo": "E08",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-14T21:59:31.862829+00:00",
+  "duration_s": 9.07,
+  "dry_run": false,
+  "query": "¿El campo natural rindió mejor en la campaña 2023 que en la 2024?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Campo natural",
+        "date_from": "2023-01-01",
+        "date_to": "2024-12-31"
+      }
+    }
+  ],
+  "summary": "Anio\n2023    14.697983\n2024    18.535122",
+  "explanation": "### Campo natural: 2023 vs. 2024\n\nEl gráfico muestra la **tasa de crecimiento media** (kg MS/ha/día) del campo natural en ambas campañas:\n\n| Campaña | Tasa media (kg MS/ha/día) |\n|---------|--------------------------|\n| 2023    | 14,7                     |\n| 2024    | 18,5                     |\n\n**No, la campaña 2023 no rindió mejor que la 2024.** Al contrario, el campo natural tuvo un rendimiento notablemente **mayor en 2024**, con una tasa de crecimiento promedio de **18,5 kg MS/ha/día**, superando en un **~26%** a la de 2023 (14,7 kg MS/ha/día).\n\n> ⚠️ Estos valores representan promedios de todas las mediciones disponibles en cada año. Las diferencias pueden estar influidas por factores climáticos, estacionales o de manejo de cada campo en particular.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

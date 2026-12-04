@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M035",
+  "grupo": "P08",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:56:31.030449+00:00",
+  "duration_s": 10.164,
+  "dry_run": false,
+  "query": "Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en Bunge?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Antes de graficar, necesito aclararte un punto: **no encuentro ningún campo llamado \"Bunge\"** en el dataset. Los valores disponibles para la columna `Campo` son los siguientes:\n\n> Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI\n\n¿Podría ser que te referías a alguno de estos campos? Por ejemplo, ¿**Shaw**? ¿O quizás el nombre exacto es diferente? Confirmame cuál es el campo correcto y te armo el análisis de inmediato. 🙌",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

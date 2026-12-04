@@ -1,0 +1,19 @@
+flowchart TD
+    DOCX[("Preguntas.docx")] -->|conversión manual| TXT["02-preguntas_fuente.txt"]
+    TXT -->|curado a mano| MD["02-preguntas.md<br/>(fuente de verdad)"]
+    MD --> PRE["02-preregistro.md<br/>(append-only, antes de correr)"]
+    PRE --> RUN["run_pregunta.py --ronda 02 --id Pxx<br/>(proceso aislado, API)"]
+    RUN --> FRAG[("_fragmentos/literal/Pxx.json")]
+    FRAG --> BUILD["build_respuestas.py --ronda 02"]
+    BUILD --> RESP["02-respuestas.md"]
+    FRAG --> GRAF["graficos_respuestas.py --ronda 02<br/>run_tool + pandoc"]
+    GRAF --> DOCXOUT["_graficos/*.png + 02-respuestas.docx"]
+    MD --> PM["preguntas_modelo.py build"]
+    PM --> GOLD[("preguntas_modelo.json<br/>P01..P24 reusan M de ronda 2<br/>P25..P40 M nuevos")]
+    FRAG --> IMP["importar_fragmentos_ronda.py --ronda 02 --corrida STAMP"]
+    GOLD --> IMP
+    IMP --> MFRAG[("modelo/_fragmentos/STAMP/Mxxx.json")]
+    MFRAG --> AUD["run-auditoria.sh --auditar --corrida STAMP"]
+    AUD --> REP["run-auditoria.sh --reporte --corrida STAMP"]
+    REP --> OUT["AUDITORIA.md / FALTANTES.md"]
+    OUT -->|hallazgos| PRE

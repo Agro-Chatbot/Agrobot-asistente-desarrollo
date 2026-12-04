@@ -1,0 +1,15 @@
+{
+  "last_update": "2026-09-08 04:25",
+  "generated_by": "run-docs.sh",
+  "inputs_fingerprint": {
+    "count": 23,
+    "max_mtime": 1788851861.4112718,
+    "artifacts_count": 4
+  },
+  "artifacts": [
+    "docs/flujo_producto.md",
+    "docs/diagrams/product_flow.mmd",
+    "docs/diagrams/product_flow.svg",
+    "docs/diagrams/product_flow.png"
+  ]
+}

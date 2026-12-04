@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M055",
+  "grupo": "P18",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-10-29T13:16:14.196581+00:00",
+  "duration_s": 8.797,
+  "dry_run": false,
+  "query": "¿A partir de cuántos milímetros de lluvia en el mes empiezo a ver un salto en la tasa de crecimiento del Lote 14agropiro de Mis Hijos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene columnas de lluvia ni precipitación** (ni en mm ni en ninguna otra unidad), por lo que no es posible responder esa pregunta con los datos disponibles.\n\nLo que sí puedo hacer con los datos que tenemos para el Lote 14agropiro de Mis Hijos es, por ejemplo:\n\n- 📈 **Evolución temporal de la tasa de crecimiento** (`Kg MS ha/día`) a lo largo del tiempo, para ver si hay saltos estacionales visibles.\n- 📅 **Tasa de crecimiento promedio por estación o por mes**, para identificar en qué períodos del año se producen los picos de crecimiento.\n- 📊 **Distribución de la tasa de crecimiento** (histograma), para ver cuáles son los rangos más frecuentes y si hay valores atípicamente altos.\n\n¿Te interesa alguna de estas alternativas?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P18.json"
+}

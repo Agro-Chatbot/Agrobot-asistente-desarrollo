@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "M065",
+  "grupo": "P23",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-10-29T13:19:04.641029+00:00",
+  "duration_s": 60.383,
+  "dry_run": false,
+  "query": "¿Qué pradera me conviene destinar a reserva (fardo/silaje) según las tasas de crecimiento de esta primavera?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Estacion",
+            "vals": "Primavera"
+          },
+          {
+            "col": "Anio",
+            "vals": "2025"
+          }
+        ],
+        "order": "desc",
+        "reference_line": "mean"
+      }
+    }
+  ],
+  "summary": "Barbados    31.71  (n=103, n_no_nulo=71)\nBelu    36.64  (n=110, n_no_nulo=95)\nBunge    36.17  (n=206, n_no_nulo=180)\nCarro Quemado    41.84  (n=771, n_no_nulo=521)\nCasco    45.86  (n=719, n_no_nulo=547)\nDon Julio    33.79  (n=334, n_no_nulo=240)\nDon Matias    28.87  (n=220, n_no_nulo=195)\nEl Bajito    33.31  (n=554, n_no_nulo=394)\nEl Caminante    39.05  (n=845, n_no_nulo=702)\nEl Progreso    44.9  (n=872, n_no_nulo=602)\nEl Puesto    42.93  (n=775, n_no_nulo=576)\nEl Refugio    43.98  (n=610, n_no_nulo=431)\nGabi    24.41  (n=269, n_no_nulo=238)\nIl Garda    49.79  (n=335, n_no_nulo=283)\nLa Armonia    46.35  (n=120, n_no_nulo=76)\nLa Cabrera    33.17  (n=44, n_no_nulo=38)\nLa Escondida    25.21  (n=63, n_no_nulo=38)\nLa Familia    40.02  (n=353, n_no_nulo=235)\nLa Gamba    31.38  (n=22, n_no_nulo=19)\nLa Italia    27.5  (n=368, n_no_nulo=259)\nLa Loma    39.51  (n=258, n_no_nulo=169)\nLa Paz    32.66  (n=68, n_no_nulo=61)\nLas Gaviotas    30.47  (n=198, n_no_nulo=171)\nLos Amigos    30.05  (n=242, n_no_nulo=208)\nLos Hermanos    26.61  (n=300, n_no_nulo=270)\nMiguelito    42.76  (n=111, n_no_nulo=95)\nMis Hijos    39.79  (n=185, n_no_nulo=137)\nPampas    29.47  (n=88, n_no_nulo=76)\nRonald    45.29  (n=1715, n_no_nulo=1425)\nSan Felipe    26.74  (n=132, n_no_nulo=112)\nSanta Fé    46.29  (n=484, n_no_nulo=409)\n\nLínea de referencia (promedio): 36.34\nPor encima del promedio: Belu, Carro Quemado, Casco, El Caminante, El Progreso, El Puesto, El Refugio, Il Garda, La Armonia, La Familia, La Loma, Miguelito, Mis Hijos, Ronald, Santa Fé\nPor debajo del promedio: Barbados, Bunge, Don Julio, Don Matias, El Bajito, Gabi, La Cabrera, La Escondida, La Gamba, La Italia, La Paz, Las Gaviotas, Los Amigos, Los Hermanos, Pampas, San Felipe",
+  "explanation": "## Tasas de crecimiento · Primavera 2025 · por Campo\n\n> ⚠️ **Nota temporal:** \"Esta primavera\" en el contexto del dataset corresponde a **Primavera 2025** (septiembre–noviembre 2025), ya que la última fecha con datos es 2026-08-21 y la Primavera 2026 (sep–nov 2026) aún no tiene registros cargados.\n\n---\n\n### ¿Qué muestra el gráfico?\n\nEl gráfico compara la **tasa media de crecimiento de cada campo durante la Primavera 2025**, con una línea de referencia en el promedio general (**36,34 kg MS/ha/día**). Los campos por encima de esa línea son los que acumulan pasto más rápido de lo que normalmente se puede pastorear, y son los candidatos naturales a reserva.\n\n---\n\n### 🏆 Campos más recomendados para destinar a reserva (fardo/silaje)\n\n| Campo | Tasa media (kg MS/ha/día) | Registros (n) |\n|---|---|---|\n| **Il Garda** | 49,8 | 283 — sólido |\n| **Santa Fé** | 46,3 | 409 — sólido |\n| **La Armonía** | 46,4 | 76 — ⚠️ bajo |\n| **Casco** | 45,9 | 547 — sólido |\n| **Ronald** | 45,3 | 1.425 — muy robusto |\n| **El Progreso** | 44,9 | 602 — sólido |\n| **El Refugio** | 44,0 | 431 — sólido |\n\n**Il Garda** lidera con ~50 kg MS/ha/día, casi 14 puntos por encima del promedio. **Ronald**, aunque no es el más alto, tiene el respaldo muestral más confiable (1.425 registros) y supera el promedio en ~9 puntos — un candidato muy seguro para planificar un reserva. **La Armonía** tiene una tasa comparable a Casco/Santa Fé, pero solo 76 registros válidos, así que ese promedio es menos robusto.\n\n---\n\n### Campos a priorizar para pastoreo directo\n\nLos campos **por debajo del promedio** (Don Matías, Gabi, La Italia, Los Hermanos, La Escondida, San Felipe, entre otros) deberían priorizarse para pastoreo directo: su acumulación no justifica diferir el recurso.\n\n---\n\n### ⚠️ Salvedades importantes\n\n1. **Estas tasas son la media de toda la Primavera 2025**: no reflejan el pico puntual actual. Para decidir el momento exacto de corte conviene ver la evolución semanal reciente.\n2. **La tasa sola no alcanza**: también importa la **superficie disponible** de cada campo para calcular la MS total que podría ensilarse o enfardarse. ¿Querés que calcule la producción total de MS por campo (kg MS totales) combinando tasa y hectáreas?\n3. Esta herramienta **no descuenta pérdidas por pisoteo, calidad nutritiva ni logística de corte** — es una estimación de potencial máximo.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P23.json"
+}

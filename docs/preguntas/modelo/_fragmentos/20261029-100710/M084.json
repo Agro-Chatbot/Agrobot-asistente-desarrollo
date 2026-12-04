@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M084",
+  "grupo": "P40",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Interacción con el Clima y Precipitaciones",
+  "timestamp": "2026-10-29T13:32:09.676192+00:00",
+  "duration_s": 10.855,
+  "dry_run": false,
+  "query": "Si el pronóstico da 50 mm para este mes, ¿qué crecimiento de pasto puedo esperar en las pasturas?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene columnas de lluvia ni precipitación** (mm), por lo que no es posible vincular un pronóstico de 50 mm con una tasa de crecimiento esperada. No existe ninguna variable en los datos que permita hacer esa inferencia, ni directa ni como proxy.\n\n---\n\n**Lo que sí puedo mostrarte con los datos disponibles:**\n\n1. **Crecimiento histórico de las pasturas en este mes (octubre):** la tasa media de `Kg MS ha/día` para el mes de octubre en años anteriores, filtrada por los recursos que consideres pasturas implantadas (festuca, agropiro, consociada, base alfalfa).\n\n2. **Evolución estacional:** cómo se comporta el crecimiento en Primavera en general, que es la estación en la que estamos.\n\n3. **Comparación interanual de octubre:** ver si hubo variabilidad entre años en ese mes, lo que da una idea del rango esperable.\n\n¿Querés que te muestre alguna de estas opciones?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P40.json"
+}

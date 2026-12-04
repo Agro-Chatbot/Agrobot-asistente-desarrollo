@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "P08",
+  "variant": "literal",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:13:51.166513+00:00",
+  "duration_s": 34.182,
+  "dry_run": false,
+  "query": "Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en Bunge?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Bunge"
+          },
+          {
+            "col": "Mes",
+            "vals": [
+              "Enero",
+              "Febrero",
+              "Marzo"
+            ]
+          }
+        ],
+        "group_by": "Recurso"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Recurso\nTasa media ponderada del conjunto: 22.02 kg MS/ha/día\nSuperficie total: 484.8 ha\nMS disponible total: 10678.1 kg MS/día\nEV total del conjunto: 1334.8\nEV/ha promedio ponderado: 2.75\n\nDetalle por recurso:\n                      tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nRecurso                                                                              \nCampo natural          24.062913    182.6000    4393.887953     549.235994   3.007864\nPromocion de raigras   20.791919    302.2406    6284.162057     785.520257   2.598990\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## Raciones de enero a marzo en Bunge 🌱\n\n**Ganador en raciones totales: Promoción de raigras**, con **785 EV soportados** (6.284 kg MS/día), frente a los 549 EV del Campo natural (4.394 kg MS/día).\n\nEl resultado se explica principalmente por la **superficie**: la Promoción de raigras ocupa 302 ha contra las 183 ha del Campo natural. De hecho, si mirás la eficiencia por hectárea, el **Campo natural produce más raciones por ha** (3,0 EV/ha vs. 2,6 EV/ha), gracias a una tasa media superior (24,1 vs. 20,8 kg MS/ha/día).\n\n> ⚠️ Estos valores son **capacidad potencial máxima** en el verano histórico de Bunge: no descuentan pérdidas por pisoteo, rechazo ni calidad nutritiva. Entre enero y marzo, ambos recursos están en su pico estival, así que la tasa de 20–24 kg MS/ha/día es consistente con esa época.\n\n**Resumen ejecutivo:** si querés más raciones absolutas → Promoción de raigras; si querés mayor eficiencia por hectárea → Campo natural.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M005",
+  "grupo": "E05",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "A. Tasas de crecimiento",
+  "timestamp": "2026-09-14T21:58:54.509762+00:00",
+  "duration_s": 15.154,
+  "dry_run": false,
+  "query": "¿Qué campo tiene el mejor rendimiento forrajero promedio?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean"
+      }
+    }
+  ],
+  "summary": "Campo\n4 Robles               29.205827\nBASARRI                17.200978\nCapandeguy             23.635272\nEl Fortin              28.655541\nEl Puesto              19.145437\nEl Recuerdo            23.852427\nGRECIETTE              16.256888\nLA CELINA              16.109630\nLA FRANCIA             28.181199\nLA JULI                15.192089\nLA NICOLASA            17.492107\nLA TIGRA               16.661083\nLOS TOJOS              13.870070\nLa Candelaria          14.584885\nLa Higuera             16.491486\nLa Oración             15.207720\nLa Verónica            22.736389\nLos Ombues             28.080766\nMiramonte              23.778711\nMontenegro             21.461520\nPichi Hue              22.213246\nQuinigua               14.835126\nRINCON DEL 18          17.458130\nSAN BENITO             15.713668\nSAN JOSÉ               17.828904\nSAN MIGUEL             17.729769\nSANTA ADELA            19.682791\nSANTA ROSA DE TRINO    25.392612\nSan Luis               17.271909\nSanta Maria            18.305844\nShaw                   30.546821\nTRES MARÍAS            20.453390",
+  "explanation": "## 🏆 Ranking de Rendimiento Forrajero por Campo\n\n### Podio de los mejores campos:\n\n| Posición | Campo | Kg MS ha/día |\n|----------|-------|-------------|\n| 🥇 1° | **Shaw** | 30.55 |\n| 🥈 2° | **4 Robles** | 29.21 |\n| 🥉 3° | **El Fortín** | 28.66 |\n| 4° | LA FRANCIA | 28.18 |\n| 5° | Los Ombues | 28.08 |\n\n---\n\n### 📊 Insight principal\n\n**Shaw** lidera con claridad el rendimiento forrajero promedio del CREA, con **30.5 kg MS/ha/día**, superando en ~5% al segundo (4 Robles). En el extremo opuesto, **LOS TOJOS** (13.87) y **La Candelaria** (14.58) son los campos con menor productividad forrajera promedio.\n\n> ⚠️ *Este promedio incluye todas las fechas, estaciones y tipos de recurso disponibles en el dataset. El rendimiento puede variar significativamente según la estación del año y el tipo de pasturas utilizadas.*",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

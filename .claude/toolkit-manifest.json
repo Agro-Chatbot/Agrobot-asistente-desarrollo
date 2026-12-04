@@ -1,0 +1,21 @@
+{
+  "BUILD_CMD": "python -m compileall src",
+  "COORDINATOR_AGENT_NAME": "coordinator",
+  "DECISIONS_REGISTRY": "02-System/decisions.json",
+  "GITHUB_ENABLED": "false",
+  "GITHUB_REPO": "LichiReinoso/AgroBot-Hank",
+  "GIT_DEFAULT_BRANCH": "main",
+  "HISTORY_DIR": "history",
+  "MAX_REVIEW_ITERATIONS": "3",
+  "PROJECT_ROOT": "/Users/lreinoso/Asistente/04-Proyectos/Chatbot-Hank_agro",
+  "PROJECT_SLUG": "chatbot",
+  "REGISTRY": "02-System/tickets.json",
+  "SESSIONS_DIR": "docs/sessions",
+  "SESSIONS_INDEX": "docs/sessions.md",
+  "STORY_DIRS": "01-Stories",
+  "TECH_DIRS": "02-System/tech-tickets",
+  "TEST_CMD": ".venv/bin/pytest -q",
+  "TZ_LABEL": "ART",
+  "TZ_OFFSET_HOURS": "-3",
+  "TICKET_PREFIX": "HANK"
+}

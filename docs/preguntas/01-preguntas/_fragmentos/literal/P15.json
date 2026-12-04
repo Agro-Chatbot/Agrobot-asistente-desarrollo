@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P15",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:49:00.852732+00:00",
+  "duration_s": 9.628,
+  "dry_run": false,
+  "query": "¿Cómo varió la producción de raciones por hectárea entre La Paz y La Loma en los últimos 3 años?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "La Paz",
+        "date_from": "2023-01-01"
+      },
+      "error": "El valor 'La Paz' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "Parece que los campos **\"La Paz\"** y **\"La Loma\"** no existen exactamente con esos nombres en el dataset. Los campos disponibles son los siguientes:\n\n| Campos disponibles |\n|---|\n| 4 Robles | BASARRI | Capandeguy | El Fortin | El Puesto |\n| El Recuerdo | GRECIETTE | LA CELINA | LA FRANCIA | LA JULI |\n| LA NICOLASA | LA TIGRA | LOS TOJOS | La Candelaria | La Higuera |\n| La Oración | La Verónica | Los Ombues | Miramonte | Montenegro |\n| Pichi Hue | Quinigua | RINCON DEL 18 | SAN BENITO | SAN JOSÉ |\n| SAN MIGUEL | SANTA ADELA | SANTA ROSA DE TRINO | San Luis | Santa Maria |\n| Shaw | TRES MARÍAS |\n\n¿Podrías indicarme a cuáles campos te referís? Por ejemplo, ¿quizás quisiste decir **\"La Oración\"** y **\"La Higuera\"**, o alguna otra combinación? Con los nombres exactos puedo generarte la comparación de inmediato. 😊",
+  "status": "no_tool"
+}

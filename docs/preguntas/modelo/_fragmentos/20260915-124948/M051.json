@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M051",
+  "grupo": "P16",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T15:59:50.009426+00:00",
+  "duration_s": 14.126,
+  "dry_run": false,
+  "query": "¿Cómo se compara el crecimiento de este mes con el mismo mes de un año seco como el 2022/2023 para el grupo de campos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos limitaciones importantes que debo declarar antes de responder:\n\n1. **\"Año seco\" no es determinable con este dataset.** El dataset no tiene columnas de lluvia, precipitación ni temperatura. No puedo confirmar ni refutar que 2022/2023 haya sido un año seco a partir de los datos disponibles. Si lo mencionás como contexto propio o de terceros, puedo citarlo, pero no lo puedo validar como un hallazgo de los datos.\n\n2. **La comparación de dos ventanas de fecha discontinuas y arbitrarias no está soportada por las tools.** Sin embargo, en este caso sí puedo hacer una comparación válida: \"este mes\" (agosto 2026, según la última fecha del dataset) vs. agosto de años anteriores, usando `x='Anio'` y filtrando por `Mes='Agosto'`. Esto no requiere dos ventanas discontinuas: es un único campo categórico (`Mes`) que agrupa todos los agostos.\n\n---\n\nLo que **sí puedo hacer** es mostrarte la **tasa de crecimiento promedio de agosto para cada año disponible**, incluyendo agosto 2022, 2023 y el actual (2026 parcial). Así podés comparar vos mismo el agosto de este año con el de los años que considerés secos o húmedos según tu conocimiento del campo.\n\n¿Querés que genere ese gráfico? También podés decirme si querés filtrarlo por un campo o recurso particular.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

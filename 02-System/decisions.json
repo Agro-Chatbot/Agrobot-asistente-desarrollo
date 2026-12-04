@@ -1,0 +1,370 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-11-30",
+  "decisions": [
+    {
+      "adr_id": "HANK-ADR-001",
+      "title": "Entorno Python del proyecto",
+      "status": "Aceptada",
+      "date": "2026-08-28",
+      "path": "02-System/decisions/HANK-ADR-001_entorno_python.md"
+    },
+    {
+      "adr_id": "HANK-ADR-002",
+      "title": "Tools de graficado predefinidas vs ejecución de código generado por LLM",
+      "status": "Supersedida por HANK-ADR-047",
+      "date": "2026-09-03",
+      "path": "02-System/decisions/HANK-ADR-002_tools_predefinidas_vs_codegen.md"
+    },
+    {
+      "adr_id": "HANK-ADR-003",
+      "title": "Streamlit como interfaz de usuario del chatbot",
+      "status": "Aceptada",
+      "date": "2026-09-03",
+      "path": "02-System/decisions/HANK-ADR-003_streamlit_ui.md"
+    },
+    {
+      "adr_id": "HANK-ADR-004",
+      "title": "Acoplamiento directo al SDK de Anthropic sin abstracción de LLM",
+      "status": "Supersedida por HANK-ADR-049",
+      "date": "2026-09-03",
+      "path": "02-System/decisions/HANK-ADR-004_sdk_anthropic_sin_abstraccion.md"
+    },
+    {
+      "adr_id": "HANK-ADR-005",
+      "title": "Proceso de documentación autogenerada por el architect",
+      "status": "Aceptada",
+      "date": "2026-09-08",
+      "path": "02-System/decisions/HANK-ADR-005_docs_autogeneradas_architect.md"
+    },
+    {
+      "adr_id": "HANK-ADR-006",
+      "title": "Definición de 'campaña forrajera' como año calendario (ene–dic)",
+      "status": "Aceptada",
+      "date": "2026-09-08",
+      "path": "02-System/decisions/HANK-ADR-006_campaña_forrajera_año_calendario.md"
+    },
+    {
+      "adr_id": "HANK-ADR-007",
+      "title": "Mapeo de meses a estaciones del año (hemisferio sur)",
+      "status": "Aceptada",
+      "date": "2026-09-08",
+      "path": "02-System/decisions/HANK-ADR-007_estaciones_hemisferio_sur.md"
+    },
+    {
+      "adr_id": "HANK-ADR-008",
+      "title": "Diseño de binning temporal: columnas derivadas vs parámetro de granularidad",
+      "status": "Aceptada",
+      "date": "2026-09-08",
+      "path": "02-System/decisions/HANK-ADR-008_columnas_derivadas_binning_temporal.md"
+    },
+    {
+      "adr_id": "HANK-ADR-009",
+      "title": "Interfaz de filtros: parámetros en las tools vs pre-filtrado en el agente",
+      "status": "Aceptada",
+      "date": "2026-09-08",
+      "path": "02-System/decisions/HANK-ADR-009_interfaz_filtros_tools.md"
+    },
+    {
+      "adr_id": "HANK-ADR-010",
+      "title": "Modelo de cálculo de soporte animal y demanda forrajera",
+      "status": "Aceptada",
+      "date": "2026-09-08",
+      "path": "02-System/decisions/HANK-ADR-010_modelo_calculo_soporte_animal.md"
+    },
+    {
+      "adr_id": "HANK-ADR-011",
+      "title": "Incorporar RAG sobre corpus agronómico propio al alcance del MVP",
+      "status": "Aceptada",
+      "date": "2026-09-09",
+      "path": "02-System/decisions/HANK-ADR-011_rag_corpus_agronomico.md"
+    },
+    {
+      "adr_id": "HANK-ADR-012",
+      "title": "Motor de retrieval híbrido: BM25 + embeddings locales",
+      "status": "Aceptada",
+      "date": "2026-09-09",
+      "path": "02-System/decisions/HANK-ADR-012_retrieval_hibrido_bm25_denso.md"
+    },
+    {
+      "adr_id": "HANK-ADR-013",
+      "title": "Frontera entre conocimiento estructurado y corpus indexado",
+      "status": "Aceptada",
+      "date": "2026-09-09",
+      "path": "02-System/decisions/HANK-ADR-013_frontera_conocimiento_estructurado_corpus.md"
+    },
+    {
+      "adr_id": "HANK-ADR-014",
+      "title": "EDA como skill genérica con perfilado determinista y narrativa agéntica",
+      "status": "Aceptada",
+      "date": "2026-09-10",
+      "path": "02-System/decisions/HANK-ADR-014_eda_skill_hibrida.md"
+    },
+    {
+      "adr_id": "HANK-ADR-015",
+      "title": "Agente data-analyst con escritura acotada a artefactos de análisis",
+      "status": "Aceptada",
+      "date": "2026-09-10",
+      "path": "02-System/decisions/HANK-ADR-015_agente_data_analyst.md"
+    },
+    {
+      "adr_id": "HANK-ADR-016",
+      "title": "Publicar el repo en GitHub habilitando GITHUB_ENABLED con la historia actual",
+      "status": "Supersedida por HANK-ADR-039",
+      "date": "2026-09-10",
+      "path": "02-System/decisions/HANK-ADR-016_publicar_github_historia_actual.md"
+    },
+    {
+      "adr_id": "HANK-ADR-017",
+      "title": "Validación de respuestas por jurado heterogéneo de agentes",
+      "status": "Aceptada",
+      "date": "2026-09-10",
+      "path": "02-System/decisions/HANK-ADR-017_jurado_agentes_validacion.md"
+    },
+    {
+      "adr_id": "HANK-ADR-018",
+      "title": "Registro de validación: JSON fuente de verdad, tabla derivada, campos curados preservados",
+      "status": "Aceptada",
+      "date": "2026-09-10",
+      "path": "02-System/decisions/HANK-ADR-018_registro_validacion_json.md"
+    },
+    {
+      "adr_id": "HANK-ADR-019",
+      "title": "Correr las preguntas reales en dos variantes, con el mapeo anclado en los lotes",
+      "status": "Aceptada",
+      "date": "2026-09-10",
+      "path": "02-System/decisions/HANK-ADR-019_preguntas_dos_variantes.md"
+    },
+    {
+      "adr_id": "HANK-ADR-020",
+      "title": "Corrida por subagente y fragmentos JSON con ensamblado determinista",
+      "status": "Aceptada",
+      "date": "2026-09-10",
+      "path": "02-System/decisions/HANK-ADR-020_corrida_subagente_por_pregunta.md"
+    },
+    {
+      "adr_id": "HANK-ADR-021",
+      "title": "Superficie de personalización visual permitida en la UI Streamlit",
+      "status": "Aceptada",
+      "date": "2026-09-12",
+      "path": "02-System/decisions/HANK-ADR-021_superficie_visual_streamlit.md"
+    },
+    {
+      "adr_id": "HANK-ADR-022",
+      "title": "Adopción del estilo minimalista de Sue como base visual del chatbot",
+      "status": "Aceptada",
+      "date": "2026-09-12",
+      "path": "02-System/decisions/HANK-ADR-022_adopcion_estilo_minimalista_ui.md"
+    },
+    {
+      "adr_id": "HANK-ADR-023",
+      "title": "Registro de auditoría hermano de `validacion.json`, indexado por (pregunta modelo, corrida)",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-023_registro_auditoria_hermano.md"
+    },
+    {
+      "adr_id": "HANK-ADR-024",
+      "title": "Formato del golden set: JSON fuente de verdad, entradas planas por texto, ids `M###` append-only",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-024_formato_golden_set.md"
+    },
+    {
+      "adr_id": "HANK-ADR-025",
+      "title": "Frontera entre el jurado (HANK-ADR-017) y el agente `auditor-respuestas`",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-025_frontera_jurado_auditor.md"
+    },
+    {
+      "adr_id": "HANK-ADR-026",
+      "title": "Estrategia de extracción del `chatbot_template`: copia + desacople en repo hermano, sin paquete compartido",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-026_extraccion_template_copia_desacople.md"
+    },
+    {
+      "adr_id": "HANK-ADR-027",
+      "title": "Mecanismo de plugin de dominio en el template: dataclass `Domain` + `load_domain()` por nombre o dotted path",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-027_plugin_dominio_dataclass.md"
+    },
+    {
+      "adr_id": "HANK-ADR-028",
+      "title": "Layout del template: core sin UI, `examples/{streamlit,cli}`, Streamlit como extra opcional, CLI dentro del paquete",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-028_layout_template.md"
+    },
+    {
+      "adr_id": "HANK-ADR-029",
+      "title": "Tickets que escriben fuera del repo: `writes` con prefijo `../chatbot_template/`, verificación con venv propio, commits del template por ola",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-029_tickets_fuera_del_repo.md"
+    },
+    {
+      "adr_id": "HANK-ADR-030",
+      "title": "Alcance del toolkit y de la auditoría dentro del `chatbot_template`",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-030_alcance_toolkit_auditoria_template.md"
+    },
+    {
+      "adr_id": "HANK-ADR-031",
+      "title": "Dataset de ejemplo forrajero sintético, determinista y versionado",
+      "status": "Aceptada",
+      "date": "2026-09-14",
+      "path": "02-System/decisions/HANK-ADR-031_dataset_forrajero_sintetico.md"
+    },
+    {
+      "adr_id": "HANK-ADR-032",
+      "title": "System prompt como paquete de secciones (`src/chatbot/prompt/`)",
+      "status": "Aceptada",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-032_prompt_paquete_secciones.md"
+    },
+    {
+      "adr_id": "HANK-ADR-033",
+      "title": "Sin datos climáticos en el MVP: limitación declarada, sin proxy ni atribución causal",
+      "status": "Supersedida por HANK-ADR-044",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-033_sin_datos_climaticos_mvp.md"
+    },
+    {
+      "adr_id": "HANK-ADR-034",
+      "title": "Filtros: lista de pares columna/valores (`filters`) con retrocompatibilidad",
+      "status": "Aceptada",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-034_filtros_compuestos_multivalor.md"
+    },
+    {
+      "adr_id": "HANK-ADR-035",
+      "title": "Buckets de dominio sobre `Recurso`: mapeo en el prompt, no columna derivada",
+      "status": "Aceptada",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-035_buckets_recurso_prompt.md"
+    },
+    {
+      "adr_id": "HANK-ADR-036",
+      "title": "Comparación de dos series: `group_by` en una tool call, no dos tool calls",
+      "status": "Aceptada",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-036_comparacion_series_group_by.md"
+    },
+    {
+      "adr_id": "HANK-ADR-037",
+      "title": "Respuestas sin tool call: `tool_choice=auto` desde el intento 0 y `(None, texto)`",
+      "status": "Aceptada",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-037_respuestas_sin_tool_call.md"
+    },
+    {
+      "adr_id": "HANK-ADR-038",
+      "title": "Equivalencias EV por categoría animal (extiende HANK-ADR-010)",
+      "status": "Aceptada",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-038_equivalencias_ev_categoria.md"
+    },
+    {
+      "adr_id": "HANK-ADR-039",
+      "title": "Publicar solo la solución como AgroBot-Hank vía export a un clon hermano",
+      "status": "Aceptada",
+      "date": "2026-09-15",
+      "path": "02-System/decisions/HANK-ADR-039_publicar_solo_solucion_agrobot_hank_export.md"
+    },
+    {
+      "adr_id": "HANK-ADR-040",
+      "title": "Versionar el toolkit en el monorepo ~/Asistente, con GITHUB_ENABLED=false",
+      "status": "Aceptada",
+      "date": "2026-10-15",
+      "path": "02-System/decisions/HANK-ADR-040_versionar_toolkit_en_monorepo_asistente.md"
+    },
+    {
+      "adr_id": "HANK-ADR-041",
+      "title": "tasas_crecimiento_tapalqueii reemplaza a tapalqueii.csv como dataset del agente",
+      "status": "Aceptada",
+      "date": "2026-10-27",
+      "path": "02-System/decisions/HANK-ADR-041_dataset_tasas_crecimiento_tapalqueii.md"
+    },
+    {
+      "adr_id": "HANK-ADR-042",
+      "title": "Ronda 3: solo literal, una corrida reutilizada por la auditoría, gráficos re-renderizados",
+      "status": "Aceptada",
+      "date": "2026-10-27",
+      "path": "02-System/decisions/HANK-ADR-042_ronda3_literal_corrida_unica_auditada.md"
+    },
+    {
+      "adr_id": "HANK-ADR-043",
+      "title": "Simular la solución con claude -p (suscripción) cuando no hay crédito de API",
+      "status": "Aceptada",
+      "date": "2026-10-29",
+      "path": "02-System/decisions/HANK-ADR-043_simular_solucion_con_claude_p.md"
+    },
+    {
+      "adr_id": "HANK-ADR-044",
+      "title": "Precipitaciones como segundo dataset, con parámetro dataset en las tools genéricas",
+      "status": "Aceptada",
+      "date": "2026-11-03",
+      "path": "02-System/decisions/HANK-ADR-044_dataset_precipitaciones_parametro_dataset.md"
+    },
+    {
+      "adr_id": "HANK-ADR-045",
+      "title": "Ronda 03: re-corrida simulada de las 40 preguntas de la ronda 02 sobre los dos datasets",
+      "status": "Aceptada",
+      "date": "2026-11-03",
+      "path": "02-System/decisions/HANK-ADR-045_ronda03_recorrida_dos_datasets.md"
+    },
+    {
+      "adr_id": "HANK-ADR-046",
+      "title": "Multi-turno básico en el chat: historial de sesión como texto + tool usada, ventana de 5 turnos",
+      "status": "Aceptada",
+      "date": "2026-11-21",
+      "path": "02-System/decisions/HANK-ADR-046_multiturno_basico_chat.md"
+    },
+    {
+      "adr_id": "HANK-ADR-047",
+      "title": "El LLM puede escribir SQL, solo SELECT, sobre un DuckDB aislado",
+      "status": "Aceptada",
+      "date": "2026-11-21",
+      "path": "02-System/decisions/HANK-ADR-047_sql_select_generado_por_llm.md"
+    },
+    {
+      "adr_id": "HANK-ADR-048",
+      "title": "Observabilidad del agente con MLflow (autolog de Anthropic, opcional por .env)",
+      "status": "Aceptada",
+      "date": "2026-11-21",
+      "path": "02-System/decisions/HANK-ADR-048_observabilidad_mlflow_autolog.md"
+    },
+    {
+      "adr_id": "HANK-ADR-049",
+      "title": "Proveedores de LLM intercambiables con un adaptador OpenAI-compatible",
+      "status": "Aceptada",
+      "date": "2026-11-21",
+      "path": "02-System/decisions/HANK-ADR-049_proveedores_llm_intercambiables.md"
+    },
+    {
+      "adr_id": "HANK-ADR-050",
+      "title": "Capa service.py entre la UI y la lógica de IA",
+      "status": "Aceptada",
+      "date": "2026-11-21",
+      "path": "02-System/decisions/HANK-ADR-050_capa_service_ui.md"
+    },
+    {
+      "adr_id": "HANK-ADR-051",
+      "title": "Estilo de gráficos verde/maíz sobre crema (supersede parcialmente HANK-ADR-022: paleta y fondo de los gráficos)",
+      "status": "Aceptada",
+      "date": "2026-11-21",
+      "path": "02-System/decisions/HANK-ADR-051_estilo_graficos_verde_maiz.md"
+    },
+    {
+      "adr_id": "HANK-ADR-052",
+      "title": "Semántica de agregación de atributos de entidad: dedup_by explícito + guardas de suma",
+      "status": "Aceptada",
+      "date": "2026-11-30",
+      "path": "02-System/decisions/HANK-ADR-052_semantica_agregacion_atributos_entidad.md"
+    }
+  ]
+}

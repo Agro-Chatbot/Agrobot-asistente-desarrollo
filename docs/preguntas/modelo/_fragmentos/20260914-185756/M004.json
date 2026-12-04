@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "M004",
+  "grupo": "E04",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "A. Tasas de crecimiento",
+  "timestamp": "2026-09-14T21:58:44.135455+00:00",
+  "duration_s": 10.373,
+  "dry_run": false,
+  "query": "¿Cómo se distribuyen las tasas de crecimiento en todo el establecimiento?",
+  "calls": [
+    {
+      "name": "histogram",
+      "input": {
+        "column": "Kg MS ha/día"
+      }
+    }
+  ],
+  "summary": "count    117753.000000\nmean         20.810311\nstd          16.849514\nmin           0.000000\n25%           9.397003\n50%          16.213117\n75%          27.261622\nmax         275.594671",
+  "explanation": "## Distribución de Tasas de Crecimiento en el Establecimiento\n\nEl histograma muestra cómo se reparten los valores de **Kg MS ha/día** a lo largo de todos los registros del dataset. Los principales hallazgos son:\n\n📊 **Estadísticas clave:**\n| Indicador | Valor |\n|-----------|-------|\n| **Media** | 20,8 kg MS ha/día |\n| **Mediana** | 16,2 kg MS ha/día |\n| **Rango intercuartil (P25–P75)** | 9,4 – 27,3 kg MS ha/día |\n| **Máximo registrado** | 275,6 kg MS ha/día |\n\n🔍 **Insights principales:**\n\n1. **Distribución asimétrica hacia la derecha**: La gran mayoría de los registros se concentra en valores **bajos (0–30 kg MS ha/día)**, con una cola larga hacia la derecha generada por picos de crecimiento estacionales.\n\n2. **Mediana < Media**: Confirma la asimetría positiva; hay pocos eventos de crecimiento muy alto que \"tiran\" la media hacia arriba, pero la situación más frecuente es crecer alrededor de **16 kg MS ha/día**.\n\n3. **25% de los registros están por debajo de 9,4 kg MS ha/día**, lo que refleja períodos de baja oferta forrajera (inviernos o sequías).\n\n4. **Valores extremos** (>100 kg MS ha/día) son infrecuentes pero existen, probablemente asociados a **primaveras con pasturas de alta productividad**.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

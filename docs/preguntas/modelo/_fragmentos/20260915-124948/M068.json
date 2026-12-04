@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "M068",
+  "grupo": "P24",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-15T16:02:42.886429+00:00",
+  "duration_s": 0.478,
+  "dry_run": false,
+  "query": "¿Qué lotes de Campo natural están creciendo por debajo del promedio del campo SAN JOSÉ y necesitan descanso?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Excepción no capturada por answer_trace: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cf5WMSy1ycG1GETnkBYsm'}",
+  "status": "error",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/lreinoso/Asistente/04-Proyectos/2026Q3_Chatbot/scripts/run_modelo.py\", line 159, in _build_fragment\n    trace = responder(query)\n            ^^^^^^^^^^^^^^^^\n  File \"/Users/lreinoso/Asistente/04-Proyectos/2026Q3_Chatbot/scripts/run_modelo.py\", line 100, in responder\n    trace = answer_trace(texto, df, _estado[\"schema\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/lreinoso/Asistente/04-Proyectos/2026Q3_Chatbot/src/chatbot/agent.py\", line 93, in answer_trace\n    resp = client.messages.create(\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/lreinoso/Asistente/04-Proyectos/2026Q3_Chatbot/.venv/lib/python3.11/site-packages/anthropic/_utils/_utils.py\", line 294, in wrapper\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/lreinoso/Asistente/04-Proyectos/2026Q3_Chatbot/.venv/lib/python3.11/site-packages/anthropic/resources/messages/messages.py\", line 968, in create\n    return self._post(\n           ^^^^^^^^^^^\n  File \"/Users/lreinoso/Asistente/04-Proyectos/2026Q3_Chatbot/.venv/lib/python3.11/site-packages/anthropic/_base_client.py\", line 1490, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/lreinoso/Asistente/04-Proyectos/2026Q3_Chatbot/.venv/lib/python3.11/site-packages/anthropic/_base_client.py\", line 1174, in request\n    raise self._make_status_error_from_response(response) from None\nanthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cf5WMSy1ycG1GETnkBYsm'}\n",
+  "model": null,
+  "csv_rows": null
+}

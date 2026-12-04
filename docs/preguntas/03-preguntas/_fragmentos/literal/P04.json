@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "P04",
+  "variant": "literal",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:11:08.572596+00:00",
+  "duration_s": 43.479,
+  "dry_run": false,
+  "query": "¿Qué lote con campo natural respondió mejor a las últimas lluvias del mes en La Familia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "La Familia"
+          },
+          {
+            "col": "Recurso",
+            "vals": "Campo natural"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "reference_line": "mean",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "3B    26  (n=5, n_no_nulo=3)\n5B    sin datos  (n=0, n_no_nulo=0)\n8B    14.73  (n=5, n_no_nulo=3)\nB4    21.31  (n=5, n_no_nulo=3)\nE2    21.63  (n=5, n_no_nulo=3)\nE5    20.5  (n=5, n_no_nulo=3)\n\nLínea de referencia (promedio): 20.84\nPor encima del promedio: 3B, B4, E2\nPor debajo del promedio: 8B, E5",
+  "explanation": "## Campo Natural en La Familia — agosto 2026 (1 al 21)\n\nEl período analizado es **agosto 1 al 21 de 2026** (últimas fechas disponibles en `tasas`; agosto 2026 es parcial).\n\n**El lote 3B lideró la respuesta** con una tasa media de **26 kg MS/ha/día**, superando el promedio del campo (20,84 kg MS/ha/día) en más de 5 kg. Lo siguen **E2** (21,6) y **B4** (21,3), también por encima del promedio. En el extremo opuesto, **8B** fue el que menos respondió con 14,7 kg MS/ha/día.\n\n> ⚠️ **Dos salvedades importantes:**\n> - Cada lote tiene **n=5 registros** en el período, pero solo **3 con valor cargado** (`n_no_nulo=3`): los promedios se calculan sobre esos 3 datos, con cobertura parcial del mes.\n> - El lote **5B no tiene ningún dato** en el período (n=0); no es posible evaluarlo.\n>\n> Para confirmar si la mejora se correlaciona con las lluvias, podría complementarse con un gráfico de precipitaciones del campo La Familia en el mismo período usando el dataset `precipitaciones`.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

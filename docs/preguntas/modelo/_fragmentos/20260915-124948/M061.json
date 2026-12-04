@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M061",
+  "grupo": "P21",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-15T16:01:49.917422+00:00",
+  "duration_s": 14.129,
+  "dry_run": false,
+  "query": "Si cierro el Lote 8a durante 20 días desde hoy, ¿cuántas raciones estimadas voy a acumular según el histórico de este mes en Mis Hijos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Antes de continuar, necesito señalar dos cosas importantes:\n\n1. **\"Mis Hijos\"** no figura entre los valores de la columna `Campo` del dataset. Los campos disponibles son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI. ¿Quisiste decir alguno de estos?\n\n2. **\"Lote 8a\"** es un valor de alta cardinalidad (622 lotes distintos) que no puedo confirmar ni descartar sin ejecutar la consulta — lo intentaré una vez que me confirmes el campo correcto.\n\n3. **\"Hoy\"** lo resuelvo contra la última fecha con datos del dataset: **2026-08-21**. \"Este mes\" correspondería entonces a **agosto 2026**, y el período de cierre sería del **2026-08-21 al 2026-09-09** (20 días desde esa fecha).\n\n---\n\n**¿Podés confirmar el nombre del campo?** Con eso puedo:\n- Estimar la tasa de crecimiento histórica del Lote 8a en **agosto** (o en el rango de fechas disponible).\n- Calcular las **raciones acumuladas** en 20 días como: `EV_soportados × 20 días` (donde EV_soportados ya incorpora la ración diaria de 8 kg MS/EV/día).",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

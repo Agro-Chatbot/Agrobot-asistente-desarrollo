@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "last_run": "2026-10-01 21:57",
+  "checks": [
+    {
+      "check": "architecture",
+      "status": "warn",
+      "findings": 5,
+      "summary": "Arquitectura de producto sana; .bak y sesiones basura sin ignorar, RAG (HANK-ADR-011..013) sin modulo en src, decisiones sin ADR",
+      "agent": "architect",
+      "last_run": "2026-10-01 21:57"
+    },
+    {
+      "check": "security",
+      "status": "warn",
+      "findings": 3,
+      "summary": "Solo P3: token en URL de push (run-ticket.sh), PNG compartido, sin auth/rate limit (aceptable en MVP local)",
+      "agent": "security-reviewer",
+      "last_run": "2026-10-01 21:57"
+    },
+    {
+      "check": "code_sanity",
+      "status": "warn",
+      "findings": 4,
+      "summary": "Loop duplicado y politica de fallo distinta entre answer y answer_trace (P2); wrapper/var sin uso (P3)",
+      "agent": "code-reviewer",
+      "last_run": "2026-10-01 21:57"
+    },
+    {
+      "check": "tests",
+      "status": "ok",
+      "findings": 0,
+      "summary": "284 tests pasan",
+      "agent": "—",
+      "last_run": "2026-10-01 21:57"
+    },
+    {
+      "check": "changelog_docs",
+      "status": "warn",
+      "findings": 4,
+      "summary": "Categorias duplicadas en CHANGELOG, CLAUDE.md/README citan charts.py inexistente, docs autogeneradas con 1 mes de atraso, ruta absoluta en HANK-ADR-021 (HANK-TECH-168/178/179/180 ya cubren)",
+      "agent": "architect",
+      "last_run": "2026-10-01 21:57"
+    }
+  ],
+  "backlog": {
+    "ready": 5,
+    "pending": 42,
+    "blocked": 9,
+    "done": 117
+  },
+  "proposed_tickets": [
+    {
+      "title": "Unificar loop agentico de answer y answer_trace (helper comun, politica de fallo de _explain)",
+      "priority": "P2",
+      "source_check": "code_sanity",
+      "rationale": "Duplicacion literal del reintento ChartError y divergencia de status: la auditoria puede no reflejar lo que ve el usuario"
+    },
+    {
+      "title": "Evitar sesiones basura generadas por close_session.py en corridas headless",
+      "priority": "P2",
+      "source_check": "architecture",
+      "rationale": "docs/sessions/20261001-V01..V05 con nombres tipo tu_unica_en_esta_corrida ensucian docs/sessions.md"
+    },
+    {
+      "title": "Limpiar o ignorar archivos .bak y eda_tapalqueii_adhoc.py",
+      "priority": "P3",
+      "source_check": "architecture",
+      "rationale": "run-parallel.sh.bak, scripts/*.bak sin ignorar en el arbol"
+    },
+    {
+      "title": "Documentar como ADR: particion de charts.py en paquete charts/ con registry",
+      "priority": "P3",
+      "source_check": "architecture",
+      "rationale": "Decision estructural sin ADR; registrar contexto, opciones y consecuencias en 02-System/decisions/"
+    },
+    {
+      "title": "Documentar como ADR: mecanismo de olas run-parallel (depends_on/writes)",
+      "priority": "P3",
+      "source_check": "architecture",
+      "rationale": "documentar como ADR; hoy solo existe en execution-rule.md"
+    },
+    {
+      "title": "Aclarar alcance de RAG (HANK-ADR-011..013) vs codigo en src/ y knowledge/",
+      "priority": "P3",
+      "source_check": "architecture",
+      "rationale": "Posible drift ADR/codigo: solo existe scripts/kb_search.py"
+    },
+    {
+      "title": "Reemplazar token en URL de git push por GIT_ASKPASS/credential helper en run-ticket.sh",
+      "priority": "P3",
+      "source_check": "security",
+      "rationale": "Token visible en ps durante el push"
+    },
+    {
+      "title": "Auth, rate limiting y tope de gasto antes de exponer la app Streamlit",
+      "priority": "P3",
+      "source_check": "security",
+      "rationale": "Cualquiera con acceso consume ANTHROPIC_API_KEY; relevante solo si se despliega"
+    },
+    {
+      "title": "Quitar wrapper _system_prompt y variable attempt sin uso en agent.py",
+      "priority": "P3",
+      "source_check": "code_sanity",
+      "rationale": "Codigo muerto menor"
+    }
+  ]
+}

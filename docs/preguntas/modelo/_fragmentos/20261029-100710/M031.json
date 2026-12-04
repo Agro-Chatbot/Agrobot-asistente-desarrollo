@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "M031",
+  "grupo": "P06",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-10-29T13:09:37.458563+00:00",
+  "duration_s": 32.039,
+  "dry_run": false,
+  "query": "¿Qué rinde más en este momento: los verdeos de invierno o las pasturas consociadas en La Familia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "La Familia"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Pastura consociada"
+            ]
+          }
+        ],
+        "date_from": "2026-06-01",
+        "date_to": "2026-08-21",
+        "reference_line": "mean"
+      }
+    }
+  ],
+  "summary": "Pastura consociada    22.2  (n=153, n_no_nulo=75)\nVerdeo de invierno    38.09  (n=34, n_no_nulo=16)\n\nLínea de referencia (promedio): 30.15\nPor encima del promedio: Verdeo de invierno\nPor debajo del promedio: Pastura consociada",
+  "explanation": "## Verdeos de invierno vs. Pasturas consociadas — La Familia (invierno 2026)\n\n**\"Este momento\"** se resolvió como el período **01/06/2026 → 21/08/2026** (invierno 2026, campaña parcial), que es la última estación con datos en el dataset.\n\n---\n\n### Resultado\n\n| Recurso | Tasa media (kg MS ha/día) | n registros | con valor |\n|---|---|---|---|\n| **Verdeo de invierno** | **38,09** | 34 | 16 |\n| Pastura consociada | 22,20 | 153 | 75 |\n| *Promedio conjunto* | *30,15* | — | — |\n\n---\n\n### Interpretación\n\nEn este invierno, los **verdeos de invierno en La Familia están rindiendo un 72% más** que las pasturas consociadas (38 vs. 22 kg MS ha/día), ubicándose claramente por encima del promedio conjunto de ambos recursos.\n\n⚠️ **Salvedades importantes:**\n- **Cobertura de datos baja en ambos:** solo el ~49% de los registros tienen valor cargado en pasturas consociadas (75/153) y el ~47% en verdeos de invierno (16/34). Los promedios se apoyan en la mitad de las observaciones, lo que introduce incertidumbre.\n- **El verdeo tiene mucho menos respaldo muestral** (16 registros con valor vs. 75 de la pastura): el promedio de 38 kg MS ha/día es menos robusto que el de la consociada.\n- Esta comparación es de **tasa de crecimiento potencial**, no descuenta pisoteo ni calidad nutritiva.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P06.json"
+}

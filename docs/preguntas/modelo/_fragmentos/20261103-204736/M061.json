@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "M061",
+  "grupo": "P21",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-11-03T23:29:04.627272+00:00",
+  "duration_s": 36.676,
+  "dry_run": false,
+  "query": "Si cierro el Lote 8a durante 20 días desde hoy, ¿cuántas raciones estimadas voy a acumular según el histórico de este mes en Mis Hijos?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Mis Hijos"
+          },
+          {
+            "col": "Lote",
+            "vals": "8a"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "group_by": "Lote"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Lote\nTasa media ponderada del conjunto: 18.99 kg MS/ha/día\nSuperficie total: 25.3 ha\nMS disponible total: 480.0 kg MS/día\nEV total del conjunto: 60.0\nEV/ha promedio ponderado: 2.37\n\nDetalle por lote:\n      tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nLote                                                                 \n8a     18.990616     25.2738      479.96504       59.99563   2.373827\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## Lote 8a – Mis Hijos: raciones acumuladas en 20 días de descanso\n\n### Aclaración temporal importante\n\"Este mes\" se resolvió contra **agosto 2026** (2026-08-01 → 2026-08-21), que es el último mes con datos en el dataset `tasas`. No hay datos cargados para noviembre 2026 (fecha real del sistema), por lo que el histórico usado corresponde a **agosto parcial** — tomate la tasa como representativa de esa época del año, no del momento actual.\n\n---\n\n### Cálculo de raciones acumuladas\n\n| Parámetro | Valor |\n|---|---|\n| Tasa media (agosto) | **18,99 kg MS/ha/día** |\n| Superficie del lote | **25,27 ha** |\n| Producción diaria total | **≈ 480 kg MS/día** |\n| Días de descanso | **20 días** |\n| **MS acumulada total** | **≈ 9.600 kg MS** |\n| Ración por EV/día | 8 kg MS |\n| **Raciones acumuladas** | **≈ 1.200 raciones (EV-día)** |\n\n> **1.200 EV-día** equivale, por ejemplo, a ingresar 60 vacas de cría y que cada una tenga forraje disponible para 20 días, o 120 vacas con 10 días de pastoreo.\n\n---\n\n### Salvedades\n- **Estimación de capacidad potencial máxima**: no descuenta pérdidas por pisoteo, rechazo ni calidad nutritiva de la pastura — en la práctica el forraje aprovechable es menor.\n- La tasa de agosto es un **histórico parcial** (solo hasta el 21/08/2026): si hay pocos registros de ese mes, la media puede no ser representativa.\n- El cálculo asume tasa constante durante los 20 días; en la realidad puede variar según el estado de la pastura y las condiciones climáticas del período de descanso.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P21.json"
+}

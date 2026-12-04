@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M021",
+  "grupo": "P01",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:53:59.582351+00:00",
+  "duration_s": 8.524,
+  "dry_run": false,
+  "query": "¿Qué diferencia de tasa de crecimiento tengo hoy entre el Lote 4 y el Lote 8 de mi campo (Il Garda)?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Antes de continuar, necesito aclararte dos cosas:\n\n1. **El campo \"Il Garda\" no figura en el dataset.** Los campos disponibles son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI. ¿Podrías verificar el nombre exacto de tu campo?\n\n2. **\"Hoy\" en el dataset** corresponde a la última fecha con datos disponibles: **21 de agosto de 2026**. Si confirmás el campo correcto, usaría esa fecha como referencia para la comparación.\n\nUna vez que me indiques el nombre correcto del campo, comparo la tasa de crecimiento del Lote 4 vs. Lote 8 sin problema.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

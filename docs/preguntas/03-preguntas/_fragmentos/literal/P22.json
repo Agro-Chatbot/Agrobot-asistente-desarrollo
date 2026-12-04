@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P22",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:29:45.569765+00:00",
+  "duration_s": 13.951,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero de Los Amigos que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Esa pregunta requiere cruzar dos datasets distintos: detectar eventos de lluvia en `precipitaciones` y medir cuánto tarda cada recurso en recuperar su tasa de crecimiento en `tasas` después de esos eventos. **Las tools disponibles no soportan ese cruce**: operan sobre un único dataset por llamada y no pueden calcular \"tiempo de respuesta post-lluvia\" entre los dos.\n\n---\n\n**Lo que sí puedo hacer por separado:**\n\n1. **Evolución temporal de la tasa de crecimiento por recurso en Los Amigos** (`tasas`, `line_chart`, `x=Fecha`, `y=Kg MS ha/día`, `group_by=Recurso`, `filter_col=Campo`, `filter_val=Los Amigos`): te muestra cómo fluctúa cada recurso a lo largo del tiempo — podés observar visualmente los valles y recuperaciones.\n\n2. **Lluvia acumulada por péntada en Los Amigos** (`precipitaciones`, `line_chart`, `x=Fecha`, `y=Precipitación mm`, `agg=sum`, `filter_col=Campo`, `filter_val=Los Amigos`): te muestra cuándo ocurrieron los eventos de lluvia.\n\nCon ambos gráficos en paralelo, **vos podés identificar visualmente** qué recurso muestra un pico de crecimiento más rápido y pronunciado luego de cada evento de precipitación.\n\n¿Querés que genere esos dos gráficos? También podés acotar el período (ej: un año o una estación puntual) para que la comparación sea más legible.",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

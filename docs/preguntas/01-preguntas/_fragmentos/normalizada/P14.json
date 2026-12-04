@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P14",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:48:11.476323+00:00",
+  "duration_s": 18.039,
+  "dry_run": false,
+  "query": "¿Qué campo tiene el mejor promedio histórico de crecimiento de verdeos para el mes de octubre?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Promocion de raigras",
+        "date_from": "2000-10-01",
+        "date_to": "2099-10-31"
+      }
+    }
+  ],
+  "summary": "Campo\n4 Robles               26.376294\nBASARRI                24.909372\nEl Fortin              20.942743\nEl Puesto              20.549371\nLA FRANCIA             26.921835\nLA NICOLASA            24.753563\nLa Candelaria          25.902816\nLa Oración             16.529570\nLa Verónica            24.675522\nLos Ombues             19.498373\nMiramonte              25.771499\nMontenegro             20.819093\nQuinigua               20.192479\nRINCON DEL 18          14.503732\nSAN JOSÉ               21.031125\nSAN MIGUEL             19.154891\nSANTA ADELA            21.741274\nSANTA ROSA DE TRINO    24.271089\nSanta Maria            23.190078\nShaw                   23.051273\nTRES MARÍAS            22.704049",
+  "explanation": "El gráfico muestra el **promedio histórico de tasa de crecimiento de verdeos (Promoción de Raigrás) en el mes de octubre**, agrupado por campo.\n\n🏆 **LA FRANCIA lidera** con un promedio de **26.9 kg MS/ha/día**, seguido de cerca por **4 Robles** (26.4) y **La Candelaria** (25.9). En el extremo opuesto, **RINCÓN DEL 18** (14.5) y **La Oración** (16.5) muestran los desempeños más bajos.\n\n> **Nota:** El filtro aplicado corresponde al recurso *Promoción de Raigrás*, que es el verdeo más representado en el dataset. Si querés incluir otros tipos de verdeos (ej: pasturas consociadas u otros), puedo ajustar el análisis. También podría explorar los resultados filtrados por **Estación Primavera**, que es cuando octubre tiene mayor representación.",
+  "status": "ok"
+}

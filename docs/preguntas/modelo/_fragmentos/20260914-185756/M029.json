@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "M029",
+  "grupo": "P05",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-14T22:06:20.272837+00:00",
+  "duration_s": 7.428,
+  "dry_run": false,
+  "query": "Decime cuáles son los 3 lotes con menor tasa de crecimiento en lo que va del mes para Barbados.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Barbados",
+        "date_from": "2025-07-01",
+        "date_to": "2025-07-31"
+      },
+      "error": "El valor 'Barbados' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "No encontré ningún campo llamado **\"Barbados\"** en el dataset. Los campos disponibles son:\n\n> 4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS.\n\n¿Puede ser que el campo tenga otro nombre en el sistema? Por ejemplo, ¿alguno de los de la lista te resulta familiar? También podés decirme el nombre exacto y te hago el análisis enseguida. 🙂",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

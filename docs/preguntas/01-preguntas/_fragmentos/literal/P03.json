@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "P03",
+  "variant": "literal",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:43:42.182598+00:00",
+  "duration_s": 5.112,
+  "dry_run": false,
+  "query": "Comparame la producción histórica del Lote 3c contra el Lote 4b durante la primavera en La Armonia.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Lote",
+        "filter_val": "3c"
+      }
+    }
+  ],
+  "summary": "Anio\n2019    17.172248\n2020    16.920467\n2021    18.718574\n2022    14.591638\n2023    20.545371\n2024    24.593658\n2025    32.700359\n2026    13.952352",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

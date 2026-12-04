@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M012",
+  "grupo": "E12",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "C. Impacto de sequía en el crecimiento del recurso",
+  "timestamp": "2026-09-15T15:52:28.057573+00:00",
+  "duration_s": 9.523,
+  "dry_run": false,
+  "query": "Comparar la tasa de crecimiento de un año seco contra un año normal.",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene datos climáticos** (lluvia, temperatura ni índices de sequía), por lo que no es posible determinar qué años fueron \"secos\" o \"normales\" a partir de los datos disponibles.\n\nEspecíficamente:\n\n- ❌ No existen columnas de precipitación, mm acumulados ni temperatura.\n- ❌ La tasa de crecimiento de pasto **no es un proxy válido para inferir sequía**: una baja tasa puede deberse a invierno, descanso de la pastura, tipo de recurso, manejo, entre otros factores.\n- ❌ No puedo clasificar años como \"seco\" o \"normal\" sin una fuente externa de datos climáticos.\n\n---\n\n**¿Qué sí puedo hacer con los datos disponibles?**\n\nSi vos sabés qué años considerás secos o normales (por ejemplo, a partir de registros propios o del INTA), puedo comparar la tasa de crecimiento entre esos años. Por ejemplo:\n\n- 📊 **Comparar la tasa de crecimiento promedio por estación entre dos años específicos** (ej: 2022 vs. 2024), usando `x='Estacion'` y `group_by='Anio'`.\n- 📈 **Ver la evolución mensual de la tasa de crecimiento por año** para que vos puedas identificar visualmente los períodos con menor producción.\n- 🔍 **Filtrar por un campo o recurso particular** para hacer la comparación más precisa.\n\n¿Querés que haga alguna de estas comparaciones? Si es así, indicame los **años concretos** que querés comparar y, opcionalmente, el campo o recurso de interés.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

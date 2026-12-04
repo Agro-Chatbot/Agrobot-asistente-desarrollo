@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M056",
+  "grupo": "P18",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:01:00.799378+00:00",
+  "duration_s": 9.17,
+  "dry_run": false,
+  "query": "`[IRREDUCIBLE: sin-columna-de-lluvia]` ¿A partir de cuántos milímetros de lluvia en el mes empiezo a ver un salto en la tasa de crecimiento del Lote 14agropiro del campo Shaw? — el campo y el lote sí quedan resueltos (Shaw / 14agropiro), pero la pregunta pide un umbral en milímetros que el dataset no tiene forma de expresar.",
+  "calls": [],
+  "summary": null,
+  "explanation": "## Límite del dataset: sin datos de lluvia\n\nLa pregunta ya viene con el marcador correcto. Confirmo y amplío:\n\n**El dataset no contiene ninguna columna de precipitaciones** (mm, lluvia mensual, lluvia acumulada ni ningún proxy climático). No es posible:\n\n- Identificar un umbral en mm a partir del cual la tasa de crecimiento \"salta\".\n- Correlacionar mm de lluvia con tasa de crecimiento.\n- Inferir la lluvia a partir de la tasa (sería circular y metodológicamente inválido).\n\n---\n\n### Lo que sí puedo mostrarte con los datos disponibles\n\nPara **Shaw / Lote 14agropiro**, puedo responder preguntas como:\n\n| Pregunta expresable | Tool |\n|---|---|\n| ¿Cómo evolucionó la tasa de crecimiento a lo largo del tiempo? | `line_chart` por Fecha |\n| ¿En qué estación o mes se registran los picos de tasa? | `bar_chart` por Estación o Mes |\n| ¿Cuántos kg MS/ha·día produce en promedio por año? | `bar_chart` por Año |\n| ¿Cuántos EV puede soportar ese lote en un período dado? | `soporte_animal` |\n| ¿Cómo se compara con otros lotes del campo Shaw? | `bar_chart` con `group_by` |\n\n¿Querés que avance con alguna de estas? Solo decime cuál te interesa.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

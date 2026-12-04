@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "M049",
+  "grupo": "P15",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-14T22:09:04.112981+00:00",
+  "duration_s": 7.999,
+  "dry_run": false,
+  "query": "¿Cómo varió la producción de raciones por hectárea entre La Paz y La Loma en los últimos 3 años?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "La Paz",
+        "date_from": "2023-01-01",
+        "date_to": "2025-12-31"
+      },
+      "error": "El valor 'La Paz' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "Los campos **\"La Paz\"** y **\"La Loma\"** no existen en el dataset. Los campos disponibles son los siguientes:\n\n> *4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS*\n\n¿Podrías verificar los nombres exactos de los campos que querés comparar? Una vez confirmados, genero el gráfico de inmediato. 😊",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

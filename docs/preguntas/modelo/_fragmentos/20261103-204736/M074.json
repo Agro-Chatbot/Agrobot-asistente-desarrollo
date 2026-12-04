@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "M074",
+  "grupo": "P30",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Cálculo de Raciones y Dinámica de Carga",
+  "timestamp": "2026-11-03T23:38:33.481576+00:00",
+  "duration_s": 84.283,
+  "dry_run": false,
+  "query": "Comparame las raciones acumuladas por hectárea durante los últimos 25 días entre el Lote 6 A y 16 A (festuca) de El Progreso.",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "El Progreso"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "6 A",
+              "16 A"
+            ]
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Pastura de festuca",
+              "Pastura de agropiro y festuca"
+            ]
+          }
+        ],
+        "date_from": "2026-07-28",
+        "date_to": "2026-08-21",
+        "group_by": "Lote"
+      },
+      "error": "El/los valor(es) 'Pastura de festuca', 'Pastura de agropiro y festuca' no existe(n) en la columna 'Recurso'. Valores disponibles: ['Pastura de agropiro']"
+    },
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "El Progreso"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "6 A",
+              "16 A"
+            ]
+          }
+        ],
+        "date_from": "2026-07-28",
+        "date_to": "2026-08-21",
+        "group_by": "Lote"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Lote\nTasa media ponderada del conjunto: 23.99 kg MS/ha/día\nSuperficie total: 61.8 ha\nMS disponible total: 1482.4 kg MS/día\nEV total del conjunto: 185.3\nEV/ha promedio ponderado: 3.00\n\nDetalle por lote:\n      tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nLote                                                                 \n16 A   22.635627        44.3    1002.758291     125.344786   2.829453\n6 A    27.405347        17.5     479.593569      59.949196   3.425668\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## Comparación Lote 6 A vs. 16 A — El Progreso (28/07 al 21/08/2026, 25 días)\n\n> ⚠️ **Aviso sobre el recurso:** Al intentar filtrar por \"Pastura de festuca\" en El Progreso, el sistema confirmó que ese recurso **no existe en ese campo**: el único recurso registrado es **Pastura de agropiro**. Los resultados muestran esa pastura, no festuca.\n\n---\n\n### Raciones acumuladas por hectárea (tasa_media × 25 días)\n\n| Lote | Tasa media (kg MS/ha/día) | Acumulado 25 días (kg MS/ha) | Superficie |\n|------|--------------------------|------------------------------|------------|\n| **6 A** | 27.41 | **685 kg MS/ha** | 17.5 ha |\n| **16 A** | 22.64 | **566 kg MS/ha** | 44.3 ha |\n| **Diferencia** | +4.77 | **+119 kg MS/ha (+21%)** | — |\n\n---\n\n### Interpretación\n\nEl **Lote 6 A** acumuló ~685 kg MS/ha en los últimos 25 días, superando al **Lote 16 A** (566 kg MS/ha) en aproximadamente **119 kg MS/ha, un 21% más**. Esto se traduce en una mayor capacidad potencial: 3.4 EV/ha en Lote 6 A vs. 2.8 EV/ha en Lote 16 A.\n\nSin embargo, el **Lote 16 A es 2.5 veces más grande** (44.3 ha vs. 17.5 ha), por lo que en términos de producción total aporta más MS absoluta al sistema (1.003 t MS/día vs. 480 kg MS/día para Lote 6 A).\n\n> **Salvedades:** Son estimaciones de capacidad potencial máxima sobre Pastura de agropiro (no festuca); no descuentan pérdidas por pisoteo ni calidad nutritiva. El período incluye el final del invierno, estación de tasa típicamente baja.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P30.json"
+}

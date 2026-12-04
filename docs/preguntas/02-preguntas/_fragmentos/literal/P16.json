@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "P16",
+  "variant": "literal",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:14:55.797547+00:00",
+  "duration_s": 57.668,
+  "dry_run": false,
+  "query": "¿Cómo se compara el crecimiento de este mes con el mismo mes de un año seco como el 2022/2023 para el grupo de campos?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "group_by": "Anio",
+        "filters": [
+          {
+            "col": "Mes",
+            "vals": "Agosto"
+          },
+          {
+            "col": "Anio",
+            "vals": [
+              "2022",
+              "2023",
+              "2026"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "summary": "-- Anio=2022 --\nBanchero    sin datos  (n=0, n_no_nulo=0)\nBarbados    5.245  (n=30, n_no_nulo=15)\nBelu    10.91  (n=18, n_no_nulo=15)\nBunge    9.471  (n=42, n_no_nulo=35)\nCarro Quemado    7.397  (n=156, n_no_nulo=78)\nCasco    8.442  (n=126, n_no_nulo=126)\nDon Julio    6.519  (n=66, n_no_nulo=53)\nDon Matias    5.811  (n=42, n_no_nulo=35)\nEl Bajito    4.663  (n=114, n_no_nulo=93)\nEl Caminante    6.433  (n=156, n_no_nulo=94)\nEl Progreso    sin datos  (n=0, n_no_nulo=0)\nEl Puesto    5.639  (n=66, n_no_nulo=42)\nEl Refugio    7.851  (n=156, n_no_nulo=72)\nGabi    6.195  (n=60, n_no_nulo=59)\nIl Garda    sin datos  (n=0, n_no_nulo=0)\nLa Armonia    8.698  (n=18, n_no_nulo=9)\nLa Cabrera    6.08  (n=12, n_no_nulo=10)\nLa Escondida    6.062  (n=18, n_no_nulo=11)\nLa Familia    9.251  (n=48, n_no_nulo=30)\nLa Gamba    6.102  (n=6, n_no_nulo=5)\nLa Italia    2.713  (n=24, n_no_nulo=20)\nLa Loma    8.426  (n=42, n_no_nulo=21)\nLa Paz    9.279  (n=6, n_no_nulo=5)\nLas Gaviotas    sin datos  (n=0, n_no_nulo=0)\nLos Amigos    8.74  (n=66, n_no_nulo=55)\nLos Hermanos    7.977  (n=60, n_no_nulo=50)\nMiguelito    4.871  (n=18, n_no_nulo=16)\nMis Hijos    sin datos  (n=0, n_no_nulo=0)\nPampas    5.601  (n=24, n_no_nulo=20)\nRonald    19.48  (n=102, n_no_nulo=83)\nSan Felipe    sin datos  (n=0, n_no_nulo=0)\nSanta Fé    19  (n=42, n_no_nulo=37)\n-- Anio=2023 --\nBanchero    sin datos  (n=0, n_no_nulo=0)\nBarbados    8.824  (n=30, n_no_nulo=13)\nBelu    10.84  (n=24, n_no_nulo=16)\nBunge    10.25  (n=54, n_no_nulo=36)\nCarro Quemado    12.2  (n=174, n_no_nulo=58)\nCasco    12.89  (n=150, n_no_nulo=130)\nDon Julio    9.788  (n=72, n_no_nulo=48)\nDon Matias    5.345  (n=42, n_no_nulo=30)\nEl Bajito    7.812  (n=114, n_no_nulo=76)\nEl Caminante    5.594  (n=156, n_no_nulo=52)\nEl Progreso    sin datos  (n=0, n_no_nulo=0)\nEl Puesto    10.39  (n=84, n_no_nulo=28)\nEl Refugio    10.51  (n=156, n_no_nulo=52)\nGabi    4.511  (n=60, n_no_nulo=41)\nIl Garda    sin datos  (n=0, n_no_nulo=0)\nLa Armonia    16.11  (n=24, n_no_nulo=8)\nLa Cabrera    5.069  (n=12, n_no_nulo=9)\nLa Escondida    2.385  (n=18, n_no_nulo=12)\nLa Familia    11.5  (n=48, n_no_nulo=16)\nLa Gamba    4.75  (n=6, n_no_nulo=5)\nLa Italia    4.571  (n=24, n_no_nulo=16)\nLa Loma    15.83  (n=54, n_no_nulo=18)\nLa Paz    4.679  (n=6, n_no_nulo=4)\nLas Gaviotas    sin datos  (n=0, n_no_nulo=0)\nLos Amigos    8.088  (n=66, n_no_nulo=44)\nLos Hermanos    7.546  (n=60, n_no_nulo=40)\nMiguelito    10.39  (n=18, n_no_nulo=15)\nMis Hijos    9.951  (n=6, n_no_nulo=2)\nPampas    6.567  (n=24, n_no_nulo=19)\nRonald    10.87  (n=126, n_no_nulo=105)\nSan Felipe    sin datos  (n=0, n_no_nulo=0)\nSanta Fé    18.54  (n=60, n_no_nulo=20)\n-- Anio=2026 --\nBanchero    14.83  (n=190, n_no_nulo=114)\nBarbados    12.7  (n=25, n_no_nulo=15)\nBelu    13.48  (n=40, n_no_nulo=30)\nBunge    15.9  (n=50, n_no_nulo=40)\nCarro Quemado    23.97  (n=190, n_no_nulo=114)\nCasco    31.96  (n=193, n_no_nulo=156)\nDon Julio    14.93  (n=90, n_no_nulo=18)\nDon Matias    15.42  (n=60, n_no_nulo=48)\nEl Bajito    13.42  (n=140, n_no_nulo=26)\nEl Caminante    15.3  (n=215, n_no_nulo=86)\nEl Progreso    21.78  (n=225, n_no_nulo=135)\nEl Puesto    27.67  (n=271, n_no_nulo=114)\nEl Refugio    15.22  (n=135, n_no_nulo=81)\nGabi    8.573  (n=60, n_no_nulo=38)\nIl Garda    15.89  (n=81, n_no_nulo=48)\nLa Armonia    32.59  (n=50, n_no_nulo=28)\nLa Cabrera    10.86  (n=10, n_no_nulo=8)\nLa Escondida    7.058  (n=15, n_no_nulo=6)\nLa Familia    28.66  (n=80, n_no_nulo=48)\nLa Gamba    12.99  (n=5, n_no_nulo=4)\nLa Italia    15.73  (n=85, n_no_nulo=17)\nLa Loma    27.49  (n=75, n_no_nulo=45)\nLa Paz    11.34  (n=35, n_no_nulo=28)\nLas Gaviotas    11.06  (n=45, n_no_nulo=27)\nLos Amigos    15.93  (n=80, n_no_nulo=50)\nLos Hermanos    19.82  (n=90, n_no_nulo=71)\nMiguelito    16.83  (n=170, n_no_nulo=136)\nMis Hijos    14.45  (n=65, n_no_nulo=39)\nPampas    11.73  (n=20, n_no_nulo=16)\nRonald    27.16  (n=375, n_no_nulo=228)\nSan Felipe    19.92  (n=70, n_no_nulo=56)\nSanta Fé    31.16  (n=185, n_no_nulo=74)",
+  "explanation": "## Agosto 2026 vs. Agosto 2022 y 2023\n\n### ⚠️ Aclaración sobre \"año seco\"\n\nEl dataset **no tiene variables climáticas** (precipitaciones, temperatura), por lo que no puedo confirmar ni medir que 2022/2023 haya sido un año seco desde los datos. Lo tomo como contexto que vos aportás —no como un hallazgo de los datos— y comparo los tres agostos disponibles.\n\n---\n\n### Qué muestra el gráfico\n\n**Agosto 2026 supera ampliamente a los dos años de referencia en casi todos los campos.** Algunos casos llamativos:\n\n| Campo | Ago-2022 | Ago-2023 | Ago-2026 |\n|---|---|---|---|\n| Casco | 8,4 | 12,9 | **32,0** |\n| La Armonía | 8,7 | 16,1 | **32,6** |\n| La Familia | 9,3 | 11,5 | **28,7** |\n| El Puesto | 5,6 | 10,4 | **27,7** |\n| Carro Quemado | 7,4 | 12,2 | **24,0** |\n\nEn 2022 los valores son notoriamente bajos en la mayoría de los campos; 2023 mostró una recuperación parcial; y 2026 marca tasas que en varios casos **triplican o cuadruplican** las de 2022.\n\n---\n\n### ⚠️ Salvedades importantes\n\n1. **Agosto 2026 es parcial**: los datos llegan hasta el 21/8, por lo que el promedio no cubre el mes completo.\n\n2. **Registros con bajo n_no_nulo en 2026**: varios campos tienen muchas filas pero pocos valores cargados. Ejemplos: Don Julio (n=90, n_no_nulo=**18**), El Bajito (n=140, n_no_nulo=**26**), La Italia (n=85, n_no_nulo=**17**). Sus promedios deben leerse con cautela.\n\n3. **Campos sin datos en 2022/2023**: Banchero, El Progreso, Il Garda, Las Gaviotas, Mis Hijos y San Felipe no tenían mediciones esos años —son incorporaciones posteriores al dataset.\n\n4. **Los promedios mezclan recursos** (campo natural, pasturas, verdeos): una parte del salto puede deberse a cambios en la composición de lotes medidos, no solo a condiciones del año.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

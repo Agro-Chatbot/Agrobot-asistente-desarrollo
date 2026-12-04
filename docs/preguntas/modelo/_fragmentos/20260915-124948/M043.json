@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M043",
+  "grupo": "P12",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:58:13.244225+00:00",
+  "duration_s": 8.084,
+  "dry_run": false,
+  "query": "Comparame la tasa de crecimiento promedio de Bunge contra Don Julio este mes.",
+  "calls": [],
+  "summary": null,
+  "explanation": "Los valores \"Bunge\" y \"Don Julio\" no aparecen en la lista de campos del dataset. Los campos disponibles son:\n\n> Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI\n\n¿Podrías verificar los nombres? Puede que sean lotes dentro de un campo, o que tengan un nombre distinto en el sistema. Si me confirmás los nombres exactos (o el campo al que pertenecen), lo comparo de inmediato.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

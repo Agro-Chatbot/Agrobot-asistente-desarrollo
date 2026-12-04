@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "P22",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:54:49.033831+00:00",
+  "duration_s": 10.294,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero de Los Amigos que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Los Amigos"
+      },
+      "error": "El valor 'Los Amigos' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "El campo **\"Los Amigos\"** no existe en el dataset. Los campos disponibles son:\n\n> 4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS.\n\nAdemás, te comento que **el dataset no contiene datos de lluvia**, por lo que no es posible analizar directamente la recuperación de la tasa de crecimiento en relación a precipitaciones.\n\nTe sugiero dos alternativas:\n1. **Elegir un campo similar** de la lista (¿quizás \"Los Ombues\"?) y analizar la tasa de crecimiento media por recurso.\n2. **Analizar la evolución temporal de la tasa de crecimiento por recurso** en un campo de tu elección, lo que puede dar indicios de qué forraje responde más rápido estacionalmente.\n\n¿Cuál preferís o querés ajustar la consulta?",
+  "status": "no_tool"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M009",
+  "grupo": "E09",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-14T21:59:40.933950+00:00",
+  "duration_s": 11.263,
+  "dry_run": false,
+  "query": "Comparar el rendimiento de las pasturas consociadas entre campañas.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura consociada"
+      }
+    }
+  ],
+  "summary": "Anio\n2019     7.543977\n2020    17.480866\n2021    26.204495\n2022    23.927036\n2023    24.339945\n2024    29.449581\n2025    33.559259\n2026    20.664026",
+  "explanation": "## Rendimiento de Pasturas Consociadas por Campaña 🌿\n\nEl gráfico muestra la **tasa de crecimiento promedio (Kg MS ha/día)** de las pasturas consociadas para cada año calendario.\n\n### Principales hallazgos:\n\n| Campaña | Kg MS ha/día |\n|---------|-------------|\n| 2019 | 7.5 |\n| 2020 | 17.5 |\n| 2021 | 26.2 |\n| 2022 | 23.9 |\n| 2023 | 24.3 |\n| 2024 | 29.5 |\n| **2025** | **33.6** ⬆️ máximo |\n| 2026* | 20.7 |\n\n### Conclusiones clave:\n\n1. **Tendencia creciente sostenida**: El rendimiento pasó de **7.5 kg MS/ha/día en 2019** a un pico de **33.6 kg MS/ha/día en 2025**, lo que representa una mejora del **+346%** en el período.\n\n2. **2025 fue el mejor año** con el mayor promedio registrado, casi **4.5 veces** el rendimiento de 2019.\n\n3. **2026 aparece incompleto** (solo datos parciales del año en curso), lo que explica su caída aparente respecto a 2025.\n\n4. **Estabilidad 2021-2023**: El rendimiento se mantuvo relativamente estable entre 23 y 26 kg MS/ha/día, para luego retomar el crecimiento en 2024-2025.\n\n> 💡 La mejora sostenida podría reflejar mejor manejo de pasturas, mayor adopción de especies mejoradas o condiciones climáticas más favorables.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

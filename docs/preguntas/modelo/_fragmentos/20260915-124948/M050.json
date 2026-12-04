@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "M050",
+  "grupo": "P15",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:59:36.602874+00:00",
+  "duration_s": 13.401,
+  "dry_run": false,
+  "query": "¿Cómo varió la producción de raciones por hectárea entre el campo 4 Robles y el campo LA NICOLASA entre el 21 de agosto de 2023 y el 21 de agosto de 2026?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "4 Robles",
+              "LA NICOLASA"
+            ]
+          }
+        ],
+        "date_from": "2023-08-21",
+        "date_to": "2026-08-21",
+        "group_by": "Campo"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Campo\nTasa media ponderada del conjunto: 24.79 kg MS/ha/día\nSuperficie total: 1145.7 ha\nMS disponible total: 28397.6 kg MS/día\nEV total del conjunto: 3549.7\nEV/ha promedio ponderado: 3.10\n\nDetalle por campo:\n             tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nCampo                                                                       \n4 Robles      26.821894    856.3756   22969.615944    2871.201993   3.352737\nLA NICOLASA   18.762564    289.3000    5428.009873     678.501234   2.345321\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "Pero la pregunta pide ver la **variación en el tiempo**, no solo el agregado total. Voy a complementar con una evolución de la tasa de crecimiento (proxy de producción por ha) por mes o fecha para ambos campos, comparándolos en el mismo gráfico.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

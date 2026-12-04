@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "P21",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:54:08.787777+00:00",
+  "duration_s": 9.231,
+  "dry_run": false,
+  "query": "Si cierro el Lote 8a durante 20 días desde hoy, ¿cuántas raciones estimadas voy a acumular según el histórico de este mes en Mis Hijos?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filter_col": "Campo",
+        "filter_val": "Mis Hijos",
+        "date_from": "2024-07-01",
+        "date_to": "2025-07-31"
+      },
+      "error": "El valor 'Mis Hijos' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "No encontré el campo **\"Mis Hijos\"** en el dataset. Los campos disponibles son:\n\n> *4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS*\n\nPodría ser que el nombre esté registrado de otra forma. ¿Podrías verificar cuál es el nombre exacto del campo? Una vez confirmado, también chequeo si el **Lote 8a** existe dentro de ese campo para poder hacer la estimación de raciones acumuladas en 20 días. 🙂",
+  "status": "no_tool"
+}

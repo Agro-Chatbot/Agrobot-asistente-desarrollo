@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "M036",
+  "grupo": "P08",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:56:41.194585+00:00",
+  "duration_s": 15.653,
+  "dry_run": false,
+  "query": "Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en el campo LA FRANCIA?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "date_from": "2019-01-01",
+        "date_to": "2026-03-31",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "LA FRANCIA"
+          },
+          {
+            "col": "Mes",
+            "vals": [
+              "Enero",
+              "Febrero",
+              "Marzo"
+            ]
+          }
+        ],
+        "group_by": "Recurso"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Recurso\nTasa media ponderada del conjunto: 26.02 kg MS/ha/día\nSuperficie total: 2638.5 ha\nMS disponible total: 68650.9 kg MS/día\nEV total del conjunto: 8581.4\nEV/ha promedio ponderado: 3.25\n\nDetalle por recurso:\n                      tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nRecurso                                                                              \nCampo natural          19.186906    177.7334    3410.154018     426.269252   2.398363\nPastura consociada     26.930947    708.5373   19081.580369    2385.197546   3.366368\nPastura de festuca     27.535701    106.8000    2940.812844     367.601605   3.441963\nPromocion de raigras   18.803780    977.1265   18373.671400    2296.708925   2.350472\nSilo de maiz          107.434362     18.0951    1944.035532     243.004441  13.429295\nVerdeo de avena        16.824651    260.9046    4389.628953     548.703619   2.103081\nVerdeo de maiz         55.696433    147.3695    8207.955449    1025.994431   6.962054\nVerdeo de raigras      34.167060     29.5000    1007.928281     125.991035   4.270883\nVerdeo de sorgo        43.750846    212.4571    9295.177964    1161.897246   5.468856\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## Raciones (EV soportados) entre enero y marzo — Campo LA FRANCIA (histórico)\n\nEl gráfico muestra la capacidad de soporte de cada recurso presente en LA FRANCIA durante los meses de enero, febrero y marzo, acumulando todos los años disponibles (2019–2026).\n\n### Ranking histórico por EV soportados (enero–marzo)\n\n| Recurso | Tasa media (kg MS/ha/día) | Superficie (ha) | EV soportados |\n|---|---|---|---|\n| **Pastura consociada** | 26,9 | 708 | **2.385** |\n| **Promoción de raigrás** | 18,8 | 977 | **2.297** |\n| Verdeo de maíz | 55,7 | 147 | 1.026 |\n| Verdeo de sorgo | 43,8 | 212 | 1.162 |\n| Verdeo de avena | 16,8 | 261 | 549 |\n| Campo natural | 19,2 | 178 | 426 |\n| Pastura de festuca | 27,5 | 107 | 368 |\n| Verdeo de raigrás | 34,2 | 30 | 126 |\n| Silo de maíz | 107,4 | 18 | 243 |\n\n### 🏆 Insight principal\n\n**La Pastura consociada es el recurso que más raciones genera en enero–marzo**, con **2.385 EV soportados**, seguida muy de cerca por la **Promoción de raigrás** (2.297 EV). Ambas dominan por volumen de superficie (708 y 977 ha respectivamente), ya que sus tasas de crecimiento en verano son moderadas.\n\nSin embargo, si mirás **eficiencia por hectárea**, el podio cambia radicalmente:\n- **Silo de maíz**: 13,4 EV/ha (tasa media de 107 kg MS/ha/día)\n- **Verdeo de maíz**: 7,0 EV/ha\n- **Verdeo de sorgo**: 5,5 EV/ha\n\nEstos tres recursos son los más productivos por unidad de superficie en ese período estival, consistente con el ciclo de los cultivos de verano.\n\n### Salvedades\n- Esta es una **estimación de capacidad potencial máxima**: no descuenta pérdidas por pisoteo, rechazo ni calidad nutritiva.\n- Los resultados acumulan todos los años con datos, y la cobertura de mediciones puede variar entre recursos y años.\n- El **Silo de maíz** tiene la tasa más alta pero muy poca superficie (18 ha): su EV total es menor.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,4 @@
+# Dependencias para la búsqueda semántica de la KB (scripts/kb_search.py).
+# Opcionales: solo se necesitan si se usa el índice de embeddings.
+sentence-transformers>=2.2
+numpy>=1.24

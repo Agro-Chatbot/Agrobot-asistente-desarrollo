@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "M032",
+  "grupo": "P06",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-14T22:06:44.611256+00:00",
+  "duration_s": 9.651,
+  "dry_run": false,
+  "query": "¿Qué rinde más el 2026-08-21: los verdeos de invierno o las pasturas consociadas en el campo La Verónica?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "La Verónica",
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural           22.863599\nPastura consociada      30.507275\nPastura de agropiro     31.980645\nPromocion de raigras    35.576199\nVerdeo de invierno      41.451543",
+  "explanation": "## Resultado para el 21/08/2026 – Campo La Verónica 🌿\n\nEn esa fecha, el campo **La Verónica** registra las siguientes tasas de crecimiento promedio:\n\n| Recurso | Kg MS/ha/día |\n|---|---|\n| 🏆 **Verdeo de invierno** | **41,5** |\n| Promoción de raigrás | 35,6 |\n| Pastura de agropiro | 32,0 |\n| Pastura consociada | 30,5 |\n| Campo natural | 22,9 |\n\n### 🔑 Insight principal\n\nLos **verdeos de invierno** superan claramente a las **pasturas consociadas**, con una tasa de **41,5 vs. 30,5 kg MS/ha/día**, es decir, un **36% más productivos** en esa fecha puntual. Esto es esperable para mediados de agosto, ya que los verdeos de invierno (como centeno, avena o triticale) están en pleno pico de producción otoño-invernal, mientras que las pasturas consociadas aún no han alcanzado su máximo de primavera.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

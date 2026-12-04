@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "M026",
+  "grupo": "P03",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:54:54.059504+00:00",
+  "duration_s": 15.656,
+  "dry_run": false,
+  "query": "Comparame la producción histórica del Lote 3c contra el Lote 4b durante la primavera en el campo Capandeguy.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Capandeguy"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "3c",
+              "4b"
+            ]
+          },
+          {
+            "col": "Estacion",
+            "vals": "Primavera"
+          }
+        ],
+        "group_by": "Lote"
+      }
+    }
+  ],
+  "summary": "-- Lote=3c --\n2019    14.31  (n=18, n_no_nulo=13)\n2020    20.61  (n=19, n_no_nulo=12)\n2021    26.09  (n=19, n_no_nulo=16)\n2022    10.16  (n=19, n_no_nulo=13)\n2023    29.95  (n=19, n_no_nulo=13)\n2024    29.78  (n=18, n_no_nulo=12)\n2025    39.7  (n=20, n_no_nulo=14)\n-- Lote=4b --\n2019    11.49  (n=18, n_no_nulo=13)\n2020    20.84  (n=19, n_no_nulo=11)\n2021    23.98  (n=19, n_no_nulo=16)\n2022    12.38  (n=19, n_no_nulo=12)\n2023    30.92  (n=19, n_no_nulo=13)\n2024    23.3  (n=18, n_no_nulo=11)\n2025    43.15  (n=20, n_no_nulo=12)",
+  "explanation": "Aquí está la comparación de producción primaveral histórica entre el **Lote 3c** y el **Lote 4b** en el campo **Capandeguy**, expresada en kg MS/ha/día promedio por año:\n\n---\n\n### Principales observaciones:\n\n- **Trayectoria general ascendente en ambos lotes:** Los dos lotes muestran una tendencia de mejora desde 2019 hacia 2025, con el punto más bajo compartido en **2022** (~10 y ~12 kg MS/ha/día respectivamente).\n\n- **2025 es el mejor año registrado** para ambos: el Lote 4b alcanza **43,15 kg MS/ha/día** y el Lote 3c **39,70 kg MS/ha/día** — siendo la única primavera donde el 4b supera claramente al 3c.\n\n- **En la mayoría de los años, el Lote 3c rinde igual o más que el 4b**, con diferencias notorias en **2021** (+2,1 kg), **2023** (-0,97 kg, leve ventaja para 4b) y **2024** (+6,5 kg a favor de 3c).\n\n- **2024 marca la mayor divergencia a favor del Lote 3c:** 29,78 vs. 23,30 kg MS/ha/día, lo que sugiere que respondieron de manera diferente en esa primavera.\n\n---\n\n### Salvedades:\n- Los `n_no_nulo` son sistemáticamente menores que los `n` en ambos lotes (aprox. 60–80% de registros tienen valor), lo que indica que hay mediciones sin dato cargado cada año. Los promedios se calculan sobre los registros con valor disponible.\n- El año **2026** no aparece con datos, ya que la cobertura del dataset es parcial hasta agosto de 2026 (la primavera aún no está completa).\n- 2019 también es una campaña parcial (datos desde enero).",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

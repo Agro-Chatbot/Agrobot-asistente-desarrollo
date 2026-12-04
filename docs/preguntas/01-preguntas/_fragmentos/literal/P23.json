@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "P23",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:55:43.579925+00:00",
+  "duration_s": 17.314,
+  "dry_run": false,
+  "query": "¿Qué pradera me conviene destinar a reserva (fardo/silaje) según las tasas de crecimiento de esta primavera?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Estacion",
+        "filter_val": "Primavera"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural                     21.512453\nPastura base alfalfa              31.675493\nPastura consociada                37.238122\nPastura de agropiro               32.520812\nPastura de agropiro y festuca     27.527843\nPastura de festuca                33.338299\nPromocion de raigras              34.951298\nPromocion intensiva de raigras    39.765589\nSilo de maiz                            NaN\nVerdeo de avena                   41.857793\nVerdeo de invierno                42.917280\nVerdeo de maiz                    83.044843\nVerdeo de sorgo                   40.010608\nVerdeo de verano                  28.925134",
+  "explanation": "## 🌱 Praderas con mayor potencial para reservas en Primavera\n\nAquí el ranking de tasas de crecimiento primaveral (kg MS/ha/día), ordenado de mayor a menor potencial para destinar a fardo o silaje:\n\n| Recurso | Tasa (kg MS/ha/día) |\n|---|---|\n| 🥇 Verdeo de maíz | **83.0** |\n| 🥈 Verdeo de invierno | **42.9** |\n| 🥉 Verdeo de sorgo | **40.0** |\n| Verdeo de avena | 41.9 |\n| Promoción intensiva de raigrás | 39.8 |\n| Pastura consociada | 37.2 |\n| Promoción de raigrás | 35.0 |\n| Pastura de festuca | 33.3 |\n| Pastura de agropiro | 32.5 |\n| Pastura base alfalfa | 31.7 |\n| Verdeo de verano | 28.9 |\n| Pastura agropiro + festuca | 27.5 |\n| Campo natural | 21.5 |\n\n---\n\n### 🔍 Insights principales\n\n1. **Verdeo de maíz** es ampliamente el mejor candidato para **silaje**: casi duplica al segundo recurso. Su alta tasa de crecimiento y masa acumulada hacen que exceda rápidamente la capacidad de consumo animal, generando excedente natural para ensilar.\n\n2. **Verdeos de invierno, de avena y de sorgo** (≈40–43 kg MS/ha/día) son excelentes para **fardos**: producen picos rápidos en primavera que conviene capitalizar antes de que se estiguen o encañen.\n\n3. **Promoción intensiva de raigrás y pasturas consociadas** (≈37–40 kg/ha/día) también tienen excedente primaveral significativo, ideales si no se dispone de verdeos anuales.\n\n4. **Campo natural** (21.5 kg/ha/día) queda descartado para reservas: su producción primaveral apenas cubre el consumo animal sin margen para conservación.\n\n> ⚠️ **Recomendación práctica**: priorizar el **verdeo de maíz para silo** y los **verdeos de avena/invierno para fardos**. El momento clave es atrasar el ingreso de animales en esas praderas durante 2–3 semanas para acumular masa suficiente.",
+  "status": "ok"
+}

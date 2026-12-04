@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P04",
+  "variant": "literal",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:08:43.843926+00:00",
+  "duration_s": 20.064,
+  "dry_run": false,
+  "query": "¿Qué lote con campo natural respondió mejor a las últimas lluvias del mes en La Familia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no contiene datos de precipitaciones** (lluvia, mm, ni temperatura): no existe esa columna ni de forma directa ni derivada, así que no es posible determinar cuándo llovió ni qué lote \"respondió\" a esas lluvias.\n\nTampoco es válido inferir las lluvias a partir de subas en la tasa de crecimiento: un aumento de `Kg MS ha/día` puede tener múltiples causas y el dataset no permite atribuirlo a un evento climático puntual.\n\n---\n\n**Lo que sí puedo mostrarte con los datos disponibles:**\n\n- 📊 **Tasa de crecimiento reciente de los lotes con Campo natural en La Familia**, por ejemplo en el último mes con datos (agosto 2026, hasta el 2026-08-21) o en la última estación.\n- 📈 **Evolución temporal** de esos lotes para ver si hay un repunte reciente visible en la serie.\n- 🏆 **Ranking de lotes** por tasa media de crecimiento en un período que vos elijas.\n\n¿Querés que muestre alguna de estas opciones? Si me decís el período que te interesa (ej: \"agosto 2026\", \"últimos 3 meses\", \"invierno 2026\") lo grafico de inmediato.",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

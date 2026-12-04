@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "M004",
+  "grupo": "E04",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "A. Tasas de crecimiento",
+  "timestamp": "2026-09-15T15:50:42.072176+00:00",
+  "duration_s": 14.859,
+  "dry_run": false,
+  "query": "¿Cómo se distribuyen las tasas de crecimiento en todo el establecimiento?",
+  "calls": [
+    {
+      "name": "histogram",
+      "input": {
+        "column": "Kg MS ha/día"
+      }
+    }
+  ],
+  "summary": "count    117753.000000\nmean         20.810311\nstd          16.849514\nmin           0.000000\n25%           9.397003\n50%          16.213117\n75%          27.261622\nmax         275.594671",
+  "explanation": "Aquí está la distribución de tasas de crecimiento en todo el establecimiento:\n\n## Distribución de Tasas de Crecimiento (Kg MS ha/día)\n\n📊 **Estadísticas clave:**\n\n| Estadístico | Valor |\n|---|---|\n| **Media** | 20,8 kg MS/ha/día |\n| **Mediana (P50)** | 16,2 kg MS/ha/día |\n| **P25** | 9,4 kg MS/ha/día |\n| **P75** | 27,3 kg MS/ha/día |\n| **Máximo** | 275,6 kg MS/ha/día |\n| **N registros** | 117.753 |\n\n## Principales hallazgos:\n\n1. **Distribución asimétrica hacia la derecha (sesgo positivo):** La gran mayoría de los registros se concentra en valores bajos (0–30 kg MS/ha/día), mientras que hay una cola larga de valores altos que estira el promedio por encima de la mediana.\n\n2. **La mediana (16,2) es más representativa que la media (20,8):** La diferencia entre ambas confirma el sesgo. El 50% de los registros cae entre 9,4 y 27,3 kg MS/ha/día.\n\n3. **Valores extremos aislados:** El máximo de 275,6 kg MS/ha/día está muy por encima del P75 (27,3). Estos picos probablemente corresponden a verdeos o momentos puntuales de alta producción, y **no representan el comportamiento típico del establecimiento**. No es posible atribuirles una causa (tipo de recurso, estación) sin filtrar el dato.\n\n4. **Valores en cero:** Hay registros con tasa = 0, que pueden corresponder a lotes sin crecimiento, barbechos o datos no cargados.\n\n> 💡 **¿Querés profundizar?** Puedo mostrar esta distribución separada por **Recurso** (campo natural, pasturas, verdeos), por **Estación** o por **Campo** para ver si el comportamiento varía entre subconjuntos.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

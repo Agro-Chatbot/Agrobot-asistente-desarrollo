@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P14",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:47:51.345752+00:00",
+  "duration_s": 20.127,
+  "dry_run": false,
+  "query": "¿Qué campo tiene el mejor promedio histórico de crecimiento de verdeos para el mes de octubre?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Promocion de raigras",
+        "date_from": "2000-10-01",
+        "date_to": "2099-10-31"
+      }
+    }
+  ],
+  "summary": "Campo\n4 Robles               26.376294\nBASARRI                24.909372\nEl Fortin              20.942743\nEl Puesto              20.549371\nLA FRANCIA             26.921835\nLA NICOLASA            24.753563\nLa Candelaria          25.902816\nLa Oración             16.529570\nLa Verónica            24.675522\nLos Ombues             19.498373\nMiramonte              25.771499\nMontenegro             20.819093\nQuinigua               20.192479\nRINCON DEL 18          14.503732\nSAN JOSÉ               21.031125\nSAN MIGUEL             19.154891\nSANTA ADELA            21.741274\nSANTA ROSA DE TRINO    24.271089\nSanta Maria            23.190078\nShaw                   23.051273\nTRES MARÍAS            22.704049",
+  "explanation": "El gráfico muestra el promedio histórico de crecimiento de **verdeos de raigrás** (Promoción de raigrás) en octubre para cada campo. 🌱\n\n### 🏆 Ranking de los mejores campos en octubre:\n\n| # | Campo | Kg MS/ha/día |\n|---|-------|-------------|\n| 1 | **LA FRANCIA** | 26.9 |\n| 2 | **4 Robles** | 26.4 |\n| 3 | **La Candelaria** | 25.9 |\n| 4 | **Miramonte** | 25.8 |\n| 5 | **BASARRI** | 24.9 |\n\n### 📌 Conclusiones clave:\n\n- **LA FRANCIA** lidera con **26.9 kg MS/ha/día**, siendo el campo con mayor productividad promedio de verdeos en octubre.\n- La diferencia entre el mejor (LA FRANCIA, 26.9) y el peor (RINCON DEL 18, 14.5) es de casi **12 kg MS/ha/día**, lo que refleja una marcada variabilidad entre campos.\n- Los campos en la cola (RINCON DEL 18, La Oración) probablemente enfrentan limitaciones de suelo, manejo o condiciones ambientales que reducen el potencial de los verdeos en primavera temprana.\n\n> **Nota:** El análisis considera solo la categoría *\"Promocion de raigras\"* como proxy de verdeos. Si deseas incluir otras especies (ej. avena, centeno), puedo repetir el análisis.",
+  "status": "ok"
+}

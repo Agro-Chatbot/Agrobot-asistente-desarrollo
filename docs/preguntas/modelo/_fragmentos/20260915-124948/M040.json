@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "M040",
+  "grupo": "P10",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:57:25.281284+00:00",
+  "duration_s": 19.491,
+  "dry_run": false,
+  "query": "¿Cuál es la brecha de crecimiento entre el Campo natural y las pasturas implantadas el 2026-08-21 en el campo SAN MIGUEL?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "SAN MIGUEL"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Campo natural",
+              "Pastura consociada",
+              "Pastura de festuca",
+              "Pastura de agropiro",
+              "Pastura de agropiro y festuca",
+              "Pastura base alfalfa"
+            ]
+          }
+        ],
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      },
+      "error": "El/los valor(es) 'Pastura consociada', 'Pastura de festuca', 'Pastura de agropiro y festuca' no existe(n) en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura base alfalfa', 'Pastura de agropiro', 'Promocion de raigras', 'Verdeo de avena']"
+    },
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "SAN MIGUEL"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Campo natural",
+              "Pastura base alfalfa",
+              "Pastura de agropiro"
+            ]
+          }
+        ],
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Campo natural    9.662  (n=7, n_no_nulo=7)\nPastura base alfalfa    13.91  (n=2, n_no_nulo=2)\nPastura de agropiro    12.78  (n=1, n_no_nulo=1)",
+  "explanation": "### Brecha de crecimiento – Campo SAN MIGUEL al 21/08/2026\n\n| Recurso | kg MS ha/día | n registros |\n|---|---|---|\n| **Pastura base alfalfa** | **13,91** | 2 |\n| **Pastura de agropiro** | **12,78** | 1 |\n| **Campo natural** | **9,66** | 7 |\n\n#### 🔍 Hallazgos principales\n\n- En ese día puntual, las **pasturas implantadas presentes en SAN MIGUEL** (alfalfa y agropiro) superan al campo natural en **+4,2 a +4,9 kg MS ha/día**, una brecha de entre el **43% y 50%** a favor de las implantadas.\n- La **Pastura base alfalfa** lidera con 13,91 kg MS ha/día, seguida del **Pastura de agropiro** con 12,78 kg MS ha/día.\n- El **Campo natural** es el recurso con mayor respaldo muestral (n=7), por lo que su promedio (9,66 kg MS ha/día) es el más confiable de los tres. Los valores de las pasturas implantadas se apoyan en n=2 y n=1 respectivamente, lo cual limita su representatividad.\n\n#### ⚠️ Aclaraciones importantes\n\n1. **Pasturas implantadas ausentes**: de las 5 que componen la categoría completa, solo dos estaban registradas ese día en SAN MIGUEL (`Pastura consociada`, `Pastura de festuca` y `Pastura de agropiro y festuca` no tienen datos).\n2. Esta es una **fotografía de un único día** (21/08/2026, dentro del período parcial 2026). Para una comparación más robusta, sería conveniente ampliar el rango a una ventana estacional (p.ej., toda la salida del invierno: agosto–septiembre 2026).",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M018",
+  "grupo": "E18",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "E. Demanda animal y raciones",
+  "timestamp": "2026-09-15T15:53:27.247190+00:00",
+  "duration_s": 5.498,
+  "dry_run": false,
+  "query": "¿Qué superficie de este recurso necesito para sostener N animales?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Necesito dos datos antes de poder calcular la superficie requerida:\n\n1. **¿Qué recurso?** Por ejemplo: Campo natural, Pastura base alfalfa, Verdeo de invierno, etc.\n\n2. **¿Cuántos animales (N)?** Y si podés indicarme la categoría animal, mejor aún, para usar el equivalente vaca (EV) correcto:\n   - Vaca de cría → 1,0 EV\n   - Vaquillona → 0,7 EV\n   - Novillo → 0,8 EV\n   - Ternero/a → 0,5 EV\n   - Toro → 1,3 EV\n\n   Si no sabés la categoría, tomamos 1 EV por animal como referencia.\n\n¿Me confirmás esos datos?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

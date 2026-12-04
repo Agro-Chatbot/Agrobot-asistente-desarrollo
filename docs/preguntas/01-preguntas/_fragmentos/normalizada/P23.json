@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "P23",
+  "variant": "normalizada",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:56:00.902265+00:00",
+  "duration_s": 20.839,
+  "dry_run": false,
+  "query": "¿Qué pradera me conviene destinar a reserva (fardo/silaje) según las tasas de crecimiento de septiembre-noviembre de 2025 (última primavera completa)?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "date_from": "2025-09-01",
+        "date_to": "2025-11-30"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural                     31.306945\nPastura base alfalfa              42.995136\nPastura consociada                48.021713\nPastura de agropiro               38.203552\nPastura de agropiro y festuca     45.930899\nPastura de festuca                44.346993\nPromocion de raigras              40.151746\nPromocion intensiva de raigras    43.770755\nSilo de maiz                            NaN\nVerdeo de avena                   41.857793\nVerdeo de invierno                42.917280\nVerdeo de maiz                    83.286573\nVerdeo de sorgo                   40.010608",
+  "explanation": "## 🌿 Tasas de crecimiento primaveral (sep–nov 2025) por tipo de pradera\n\n| Recurso | Kg MS/ha/día |\n|---|---|\n| 🥇 Verdeo de maíz | **83.3** |\n| 🥈 Pastura consociada | **48.0** |\n| 🥉 Pastura de agropiro y festuca | **45.9** |\n| Pastura de festuca | 44.3 |\n| Promoción intensiva de raigrás | 43.8 |\n| Pastura base alfalfa | 43.0 |\n| Verdeo de invierno | 42.9 |\n| Verdeo de avena | 41.9 |\n| Promoción de raigrás | 40.2 |\n| Verdeo de sorgo | 40.0 |\n| Pastura de agropiro | 38.2 |\n| Campo natural | 31.3 |\n\n---\n\n### 📌 Recomendación para reservas (fardos / silaje)\n\n**1. Verdeo de maíz → Silaje de maíz** 🏆\nCon **83 kg MS/ha/día** casi duplica al segundo. Es el candidato ideal para **silaje de planta entera**: alta producción de volumen, energía y muy buena aptitud de conservación. Si tenés superficie disponible, priorizalo.\n\n**2. Pastura consociada y Agropiro + Festuca → Fardos o rollos**\nCon tasas de **46–48 kg MS/ha/día**, son las pasturas perennes de mayor crecimiento primaveral. El pico de primavera suele superar la capacidad de carga, haciendo que el **diferimiento para henificación** sea muy conveniente. Cortarlas entre mediados de octubre y noviembre asegura buena calidad y cantidad.\n\n**3. Festuca y base alfalfa → Silaje de pastura o fardos**\nTasas de **43–44 kg MS/ha/día**. La **base alfalfa** tiene excelente valor nutritivo para fardo de alta calidad, aunque requiere manejo cuidadoso del punto de corte (% MS).\n\n**4. Campo natural → No recomendado para reserva**\nCon solo **31 kg MS/ha/día** es el recurso menos productivo en primavera. Mejor destinarlo a pastoreo directo.\n\n---\n\n> ⚠️ **Nota:** Estos valores son tasas medias registradas en el período. La decisión final debe considerar también la superficie disponible, la logística de cosecha y los requerimientos de reserva invernal del rodeo.",
+  "status": "ok"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M046",
+  "grupo": "P13",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:58:50.787938+00:00",
+  "duration_s": 7.146,
+  "dry_run": false,
+  "query": "¿En cuál de los dos campos impactó más la falta de lluvias del período 21 de mayo al 21 de agosto de 2026 (el campo Los Ombues o el campo BASARRI?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no contiene datos de lluvia ni precipitaciones**: no existe ninguna columna de mm, precipitación ni temperatura, por lo que no es posible medir ni comparar el impacto hídrico directamente.\n\nLo que **sí puedo hacer** es mostrarte la **evolución de la tasa de crecimiento de materia seca (Kg MS ha/día)** en ese período para ambos campos, que es la variable disponible más relacionada con el estado de la pastura. Sin embargo, hay una salvedad importante: **una caída en la tasa de crecimiento no es un proxy válido para confirmar sequía** — puede deberse a estacionalidad invernal, manejo, tipo de recurso u otros factores que el dataset no registra.\n\n¿Querés que grafique la tasa de crecimiento de Los Ombues vs. BASARRI entre el 21/05/2026 y el 21/08/2026 como referencia parcial? Así al menos tenés una comparación de comportamiento productivo en ese período, aunque no podamos atribuirlo causalmente a la falta de lluvias.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

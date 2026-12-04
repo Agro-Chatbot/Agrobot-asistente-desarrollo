@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "M063",
+  "grupo": "P22",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-14T22:10:48.551464+00:00",
+  "duration_s": 8.921,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero de Los Amigos que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Los Amigos"
+      },
+      "error": "El valor 'Los Amigos' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "El campo **\"Los Amigos\"** no existe en el dataset. Los campos disponibles son:\n\n> 4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS.\n\nAdemás, quiero aclararte que el dataset **no contiene datos de lluvias ni de respuesta post-lluvia**, por lo que no es posible relacionar directamente la tasa de crecimiento con eventos de precipitación.\n\nLo que **sí puedo hacer** es analizar la tasa de crecimiento promedio por recurso forrajero en el campo correcto para darte una idea del recurso con mayor productividad. ¿Querés que lo haga con alguno de los campos de la lista?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

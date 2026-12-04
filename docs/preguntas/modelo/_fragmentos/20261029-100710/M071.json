@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "M071",
+  "grupo": "P27",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Comparaciones Cruzadas Avanzadas (Lote vs. Recurso vs. Campo)",
+  "timestamp": "2026-10-29T13:23:03.629090+00:00",
+  "duration_s": 106.642,
+  "dry_run": false,
+  "query": "Comparame la tasa de crecimiento promedio histórica de los verdeos de 'Banchero' contra las pasturas de 'Casco'.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "group_by": "Campo",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "Banchero",
+              "Casco"
+            ]
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Verdeo de avena",
+              "Verdeo de maiz",
+              "Verdeo de triticale",
+              "Verdeo de sorgo",
+              "Verdeo de raigras",
+              "Verdeo de verano",
+              "Pastura consociada",
+              "Pastura de festuca",
+              "Pastura de agropiro",
+              "Pastura de agropiro y festuca",
+              "Pastura base alfalfa"
+            ]
+          }
+        ]
+      },
+      "error": "El/los valor(es) 'Verdeo de avena', 'Verdeo de maiz', 'Verdeo de sorgo', 'Verdeo de raigras', 'Verdeo de verano', 'Pastura de festuca', 'Pastura de agropiro y festuca' no existe(n) en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura base alfalfa', 'Pastura consociada', 'Pastura de agropiro', 'Promocion de raigras', 'Verdeo de invierno', 'Verdeo de triticale']"
+    },
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "group_by": "Campo",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "Banchero",
+              "Casco"
+            ]
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Verdeo de triticale",
+              "Pastura base alfalfa",
+              "Pastura consociada",
+              "Pastura de agropiro"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "summary": "-- Campo=Banchero --\nPastura base alfalfa    22.1  (n=347, n_no_nulo=188)\nPastura consociada    16.36  (n=166, n_no_nulo=89)\nPastura de agropiro    sin datos  (n=0, n_no_nulo=0)\nVerdeo de invierno    7.99  (n=25, n_no_nulo=12)\nVerdeo de triticale    23.94  (n=296, n_no_nulo=160)\n-- Campo=Casco --\nPastura base alfalfa    sin datos  (n=0, n_no_nulo=0)\nPastura consociada    26.31  (n=5834, n_no_nulo=4901)\nPastura de agropiro    20.01  (n=38, n_no_nulo=33)\nVerdeo de invierno    33.33  (n=172, n_no_nulo=149)\nVerdeo de triticale    sin datos  (n=0, n_no_nulo=0)",
+  "explanation": "## Verdeos de Banchero vs. Pasturas de Casco\n\nEl gráfico compara los tipos de recurso que existen en cada campo: en **Banchero** se encontraron verdeos (Triticale: **23,9 kg MS/ha/día** y Verdeo de invierno: **8,0**) más pasturas de alfalfa y consociada; mientras que **Casco** tiene principalmente pastura consociada (**26,3 kg MS/ha/día**, con el mayor respaldo muestral: n=5.834) y Verdeo de invierno (**33,3 kg MS/ha/día**, n=172).\n\n**Insight principal:** En los recursos comparables, **Casco supera consistentemente a Banchero**: su Verdeo de invierno casi cuadruplica al de Banchero (33,3 vs. 8,0 kg MS/ha/día), y su Pastura consociada es un 61% más productiva (26,3 vs. 16,4 kg MS/ha/día). El triticale de Banchero (23,9) es el recurso más parejo al rendimiento promedio de Casco.\n\n⚠️ **Salvedades importantes:**\n- **Recursos no comparables simétricamente**: Banchero tiene alfalfa pero Casco no; Casco tiene agropiro pero Banchero no; solo \"Verdeo de invierno\" y \"Pastura consociada\" son comparables directamente.\n- **Valores nulos elevados**: en varios grupos, `n_no_nulo` ronda el 50% de `n` (ej. Banchero alfalfa: 188 de 347 registros tienen valor cargado), lo que puede afectar los promedios.\n- Esta es una estimación de tasa promedio histórica; no descuenta manejo, carga animal ni estacionalidad.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P27.json"
+}

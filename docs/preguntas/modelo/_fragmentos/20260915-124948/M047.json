@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "M047",
+  "grupo": "P14",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:58:57.940582+00:00",
+  "duration_s": 14.38,
+  "dry_run": false,
+  "query": "¿Qué campo tiene el mejor promedio histórico de crecimiento de verdeos para el mes de octubre?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Verdeo de avena",
+              "Verdeo de maiz",
+              "Verdeo de triticale",
+              "Verdeo de sorgo",
+              "Verdeo de raigras",
+              "Verdeo de verano"
+            ]
+          },
+          {
+            "col": "Mes",
+            "vals": "Octubre"
+          }
+        ],
+        "order": "desc",
+        "reference_line": "mean"
+      }
+    }
+  ],
+  "summary": "4 Robles    81.58  (n=51, n_no_nulo=26)\nEl Recuerdo    49.62  (n=28, n_no_nulo=22)\nLA FRANCIA    69.36  (n=22, n_no_nulo=16)\nMiramonte    50.99  (n=35, n_no_nulo=25)\nMontenegro    36.3  (n=26, n_no_nulo=19)\nSanta Maria    45.28  (n=14, n_no_nulo=12)\nShaw    46.84  (n=7, n_no_nulo=5)\n\nLínea de referencia (promedio): 54.28\nPor encima del promedio: 4 Robles, LA FRANCIA\nPor debajo del promedio: El Recuerdo, Miramonte, Montenegro, Santa Maria, Shaw",
+  "explanation": "## Campo con mejor promedio histórico de verdeos en octubre\n\n### 🥇 **4 Robles** lidera con **81,6 kg MS/ha/día**\n\nEl gráfico muestra el promedio histórico de la tasa de crecimiento de **verdeos** (Verdeo de invierno, Verdeo de avena, Verdeo de maíz, Verdeo de triticale, Verdeo de sorgo, Verdeo de raigras y Verdeo de verano) durante el mes de octubre, agrupado por campo.\n\n| Campo | Promedio (kg MS/ha/día) | n registros | n con valor |\n|---|---|---|---|\n| **4 Robles** | **81,6** | 51 | 26 |\n| LA FRANCIA | 69,4 | 22 | 16 |\n| Miramonte | 51,0 | 35 | 25 |\n| El Recuerdo | 49,6 | 28 | 22 |\n| Shaw | 46,8 | 7 | 5 |\n| Santa Maria | 45,3 | 14 | 12 |\n| Montenegro | 36,3 | 26 | 19 |\n\n📊 **Promedio del grupo: 54,3 kg MS/ha/día**. Solo **4 Robles** y **LA FRANCIA** quedan por encima de esa media.\n\n---\n\n### Salvedades a considerar:\n- **4 Robles** tiene 51 registros pero solo **26 con valor cargado** (`n_no_nulo`), es decir, casi la mitad de los registros están vacíos — el promedio se calcula sobre los 26 con dato, no sobre los 51.\n- Algo similar ocurre en los demás campos: en promedio, entre un 20–50% de los registros no tienen valor de tasa cargado.\n- El promedio histórico mezcla distintos tipos de verdeos (invernales y estivales) y distintas campañas, por lo que diferencias entre campos pueden reflejar también diferencias en **qué tipo de verdeo** siembran habitualmente. Si querés afinar el análisis por tipo de verdeo específico, puedo hacerlo.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

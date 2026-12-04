@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "M052",
+  "grupo": "P16",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:00:04.142227+00:00",
+  "duration_s": 24.636,
+  "dry_run": false,
+  "query": "¿Cómo se compara el crecimiento de agosto de 2026 con agosto de 2022 (año seco de referencia) para el grupo de campos?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Mes",
+            "vals": "Agosto"
+          },
+          {
+            "col": "Anio",
+            "vals": [
+              "2022",
+              "2026"
+            ]
+          }
+        ],
+        "group_by": "Anio"
+      }
+    }
+  ],
+  "summary": "-- Anio=2022 --\n4 Robles    sin datos  (n=0, n_no_nulo=0)\nBASARRI    7.977  (n=60, n_no_nulo=50)\nCapandeguy    8.698  (n=18, n_no_nulo=9)\nEl Fortin    sin datos  (n=0, n_no_nulo=0)\nEl Puesto    7.851  (n=156, n_no_nulo=72)\nEl Recuerdo    9.251  (n=48, n_no_nulo=30)\nGRECIETTE    sin datos  (n=0, n_no_nulo=0)\nLA CELINA    6.062  (n=18, n_no_nulo=11)\nLA FRANCIA    19.48  (n=102, n_no_nulo=83)\nLA JULI    6.102  (n=6, n_no_nulo=5)\nLA NICOLASA    6.195  (n=60, n_no_nulo=59)\nLA TIGRA    6.08  (n=12, n_no_nulo=10)\nLOS TOJOS    5.601  (n=24, n_no_nulo=20)\nLa Candelaria    2.713  (n=24, n_no_nulo=20)\nLa Higuera    5.245  (n=30, n_no_nulo=15)\nLa Oración    6.519  (n=66, n_no_nulo=53)\nLa Verónica    8.442  (n=126, n_no_nulo=126)\nLos Ombues    19  (n=42, n_no_nulo=37)\nMiramonte    5.639  (n=66, n_no_nulo=42)\nMontenegro    7.397  (n=156, n_no_nulo=78)\nPichi Hue    8.426  (n=42, n_no_nulo=21)\nQuinigua    4.663  (n=114, n_no_nulo=93)\nRINCON DEL 18    4.871  (n=18, n_no_nulo=16)\nSAN BENITO    sin datos  (n=0, n_no_nulo=0)\nSAN JOSÉ    5.811  (n=42, n_no_nulo=35)\nSAN MIGUEL    8.74  (n=66, n_no_nulo=55)\nSANTA ADELA    9.471  (n=42, n_no_nulo=35)\nSANTA ROSA DE TRINO    9.279  (n=6, n_no_nulo=5)\nSan Luis    sin datos  (n=0, n_no_nulo=0)\nSanta Maria    6.433  (n=156, n_no_nulo=94)\nShaw    sin datos  (n=0, n_no_nulo=0)\nTRES MARÍAS    10.91  (n=18, n_no_nulo=15)\n-- Anio=2026 --\n4 Robles    21.78  (n=225, n_no_nulo=135)\nBASARRI    19.82  (n=90, n_no_nulo=71)\nCapandeguy    32.59  (n=50, n_no_nulo=28)\nEl Fortin    15.89  (n=81, n_no_nulo=48)\nEl Puesto    15.22  (n=135, n_no_nulo=81)\nEl Recuerdo    28.66  (n=80, n_no_nulo=48)\nGRECIETTE    14.83  (n=190, n_no_nulo=114)\nLA CELINA    7.058  (n=15, n_no_nulo=6)\nLA FRANCIA    27.16  (n=375, n_no_nulo=228)\nLA JULI    12.99  (n=5, n_no_nulo=4)\nLA NICOLASA    8.573  (n=60, n_no_nulo=38)\nLA TIGRA    10.86  (n=10, n_no_nulo=8)\nLOS TOJOS    11.73  (n=20, n_no_nulo=16)\nLa Candelaria    15.73  (n=85, n_no_nulo=17)\nLa Higuera    12.7  (n=25, n_no_nulo=15)\nLa Oración    14.93  (n=90, n_no_nulo=18)\nLa Verónica    31.96  (n=193, n_no_nulo=156)\nLos Ombues    31.16  (n=185, n_no_nulo=74)\nMiramonte    27.67  (n=271, n_no_nulo=114)\nMontenegro    23.97  (n=190, n_no_nulo=114)\nPichi Hue    27.49  (n=75, n_no_nulo=45)\nQuinigua    13.42  (n=140, n_no_nulo=26)\nRINCON DEL 18    16.83  (n=170, n_no_nulo=136)\nSAN BENITO    19.92  (n=70, n_no_nulo=56)\nSAN JOSÉ    15.42  (n=60, n_no_nulo=48)\nSAN MIGUEL    15.93  (n=80, n_no_nulo=50)\nSANTA ADELA    15.9  (n=50, n_no_nulo=40)\nSANTA ROSA DE TRINO    11.34  (n=35, n_no_nulo=28)\nSan Luis    11.06  (n=45, n_no_nulo=27)\nSanta Maria    15.3  (n=215, n_no_nulo=86)\nShaw    14.45  (n=65, n_no_nulo=39)\nTRES MARÍAS    13.48  (n=40, n_no_nulo=30)",
+  "explanation": "## Agosto 2026 vs. Agosto 2022 — Tasa de crecimiento por campo\n\n### Lo que muestra el gráfico\n\n**En todos los campos con datos en ambos años, agosto 2026 supera ampliamente a agosto 2022.** Las diferencias son consistentes y generalizadas, no puntuales:\n\n| Campo | Ago 2022 (kg MS/ha/día) | Ago 2026 (kg MS/ha/día) | Δ |\n|---|---|---|---|\n| Capandeguy | 8,7 | **32,6** | +23,9 |\n| La Verónica | 8,4 | **32,0** | +23,5 |\n| Los Ombues | 19,0 | **31,2** | +12,2 |\n| El Recuerdo | 9,3 | **28,7** | +19,4 |\n| LA FRANCIA | 19,5 | **27,2** | +7,7 |\n| Miramonte | 5,6 | **27,7** | +22,1 |\n| Pichi Hue | 8,4 | **27,5** | +19,1 |\n| Montenegro | 7,4 | **24,0** | +16,6 |\n| 4 Robles | s/d | **21,8** | — |\n| LA CELINA | 6,1 | 7,1 | +0,9 *(menor diferencia)* |\n\n### Caveats importantes\n\n1. **\"Año seco 2022\"**: el dataset no tiene datos climáticos, por lo que no puedo confirmar si 2022 fue efectivamente más seco. Lo uso como referencia que vos aportás.\n2. **Campos sin datos en 2022**: 4 Robles, El Fortín, GRECIETTE, SAN BENITO, San Luis y Shaw no tienen registros para agosto 2022 (n=0), por lo que no tienen barra comparativa.\n3. **Valores nulos**: en varios campos, una porción importante de registros no tiene valor cargado (por ejemplo, La Oración 2026: n=90 pero solo 18 no nulos; La Candelaria 2026: 85 registros pero solo 17 no nulos). Los promedios de esos campos son menos robustos.\n4. **2026 es parcial** según el esquema del dataset (hasta 2026-08-21), por lo que agosto 2026 puede no estar completo al momento de la carga.\n\n### Lectura agronómica\nLa diferencia es llamativa: agosto 2026 muestra tasas entre **2x y 4x mayores** que agosto 2022 en la mayoría de los campos. Si tomás 2022 como referencia de un invierno difícil, estos valores de 2026 sugieren una salida del invierno marcadamente más activa, aunque el dato climático de fondo deberías validarlo con fuentes externas.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

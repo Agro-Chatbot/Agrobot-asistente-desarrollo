@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "M008",
+  "grupo": "E08",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-15T15:51:29.554609+00:00",
+  "duration_s": 15.83,
+  "dry_run": false,
+  "query": "¿El campo natural rindió mejor en la campaña 2023 que en la 2024?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Estacion",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Campo natural",
+        "group_by": "Anio",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": "Campo natural"
+          },
+          {
+            "col": "Anio",
+            "vals": [
+              "2023",
+              "2024"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "summary": "-- Anio=2023 --\nInvierno    5.494  (n=2808, n_no_nulo=1496)\nOtoño    10.66  (n=2808, n_no_nulo=2094)\nPrimavera    18.79  (n=2964, n_no_nulo=2166)\nVerano    20.87  (n=2808, n_no_nulo=2165)\n-- Anio=2024 --\nInvierno    5.082  (n=3078, n_no_nulo=1566)\nOtoño    16.66  (n=2916, n_no_nulo=1369)\nPrimavera    22.51  (n=2916, n_no_nulo=1905)\nVerano    27.11  (n=2886, n_no_nulo=1871)",
+  "explanation": "### Campo natural: 2023 vs. 2024 por estación\n\n**En términos generales, el campo natural rindió mejor en 2024 que en 2023** en tres de las cuatro estaciones:\n\n| Estación | 2023 (kg MS/ha/día) | 2024 (kg MS/ha/día) | Diferencia |\n|---|---|---|---|\n| Verano | 20,87 | **27,11** | +30% |\n| Primavera | 18,79 | **22,51** | +20% |\n| Otoño | 10,66 | **16,66** | +56% |\n| Invierno | **5,49** | 5,08 | −7% |\n\nLa única excepción fue el **invierno**, donde 2023 superó a 2024 marginalmente (5,5 vs. 5,1 kg MS/ha/día), una diferencia prácticamente despreciable.\n\n#### ⚠️ Salvedades importantes\n\n- **Cobertura de datos no uniforme:** en ambos años hay una proporción considerable de registros sin valor cargado (`n_no_nulo` notablemente menor que `n`), especialmente en Otoño 2024 donde solo ~47% de los registros tienen valor. Esto puede afectar los promedios.\n- **Diferencias en lotes y campos medidos:** la comparación mezcla distintos lotes y establecimientos en cada año, por lo que parte de la diferencia podría deberse a composición del muestreo y no solo al rendimiento intrínseco del campo natural.\n- **No hay datos climáticos** en el dataset, por lo que no es posible atribuir estas diferencias a precipitaciones u otras variables ambientales.\n\nEn resumen: **2024 fue una mejor campaña para el campo natural**, al menos en las mediciones disponibles, y la diferencia más llamativa se observa en otoño y verano.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

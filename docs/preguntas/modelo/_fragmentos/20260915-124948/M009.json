@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M009",
+  "grupo": "E09",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-15T15:51:45.391479+00:00",
+  "duration_s": 15.312,
+  "dry_run": false,
+  "query": "Comparar el rendimiento de las pasturas consociadas entre campañas.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura consociada"
+      }
+    }
+  ],
+  "summary": "2019    7.544  (n=94, n_no_nulo=71)\n2020    17.48  (n=718, n_no_nulo=540)\n2021    26.2  (n=1329, n_no_nulo=1068)\n2022    23.93  (n=2524, n_no_nulo=1911)\n2023    24.34  (n=3719, n_no_nulo=2816)\n2024    29.45  (n=5284, n_no_nulo=3242)\n2025    33.56  (n=7125, n_no_nulo=5143)\n2026    20.66  (n=5464, n_no_nulo=3916)",
+  "explanation": "## Rendimiento de Pasturas Consociadas por Campaña\n\n### Resultados (Kg MS ha/día — promedio)\n\n| Campaña | Promedio | Registros (n) |\n|---------|----------|---------------|\n| 2019 | 7,5 | 94 |\n| 2020 | 17,5 | 718 |\n| 2021 | 26,2 | 1.329 |\n| 2022 | 23,9 | 2.524 |\n| 2023 | 24,3 | 3.719 |\n| 2024 | 29,5 | 5.284 |\n| 2025 | 33,6 | 7.125 |\n| 2026 | 20,7 | 5.464 |\n\n### Interpretación\n\n- **Tendencia general ascendente:** desde 2020 hacia 2025 se observa una mejora sostenida en la tasa de crecimiento promedio de las pasturas consociadas, pasando de ~17,5 a ~33,6 Kg MS/ha/día.\n- **Pico en 2025:** es la campaña con mejor rendimiento promedio registrado, con 33,6 Kg MS/ha/día y el mayor respaldo muestral (7.125 registros).\n- **2026 parcial:** la caída aparente a 20,7 Kg MS/ha/día en 2026 responde a que la cobertura es **parcial** (datos solo hasta el 21 de agosto de 2026), por lo que el promedio no incluye primavera ni verano, las estaciones típicamente de mayor crecimiento. No es comparable directamente con los años completos.\n- **2019 también parcial:** el valor de 7,5 de 2019 corresponde a datos desde enero de 2019, y el n bajo (94 registros) lo hace el menos representativo.\n\n> ⚠️ **Salvedad:** las medias anuales mezclan lotes, superficies y estaciones con cobertura variable entre campañas. Un año con más mediciones en invierno tenderá a mostrar un promedio más bajo. Se recomienda complementar con una comparación **por estación** si querés aislar ese efecto.\n\n¿Te gustaría ver la comparación por estación dentro de cada campaña, o focalizarte en alguna campaña en particular?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

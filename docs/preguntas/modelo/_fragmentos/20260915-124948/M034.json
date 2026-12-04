@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "M034",
+  "grupo": "P07",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:56:18.530741+00:00",
+  "duration_s": 12.493,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la Pastura base alfalfa comparada con la Pastura de festuca en agosto de 2026?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "agg": "mean",
+        "y": "Kg MS ha/día",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": [
+              "Pastura base alfalfa",
+              "Pastura de festuca"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "Pastura base alfalfa    15.47  (n=105, n_no_nulo=49)\nPastura de festuca    25.48  (n=220, n_no_nulo=107)",
+  "explanation": "### Tasa de crecimiento en agosto de 2026: Pastura base alfalfa vs. Pastura de festuca\n\nEn agosto de 2026 (período parcial, ya que el dataset llega al 21/08/2026), la **Pastura de festuca** muestra una tasa de crecimiento promedio de **25,5 kg MS/ha/día**, mientras que la **Pastura base alfalfa** se ubica bastante por debajo con **15,5 kg MS/ha/día** — una diferencia de aproximadamente 10 kg MS/ha/día.\n\n#### Algunos puntos a tener en cuenta:\n\n| Recurso | Promedio (kg MS/ha/día) | Registros totales | Con valor cargado |\n|---|---|---|---|\n| Pastura base alfalfa | 15,5 | 105 | 49 |\n| Pastura de festuca | 25,5 | 220 | 107 |\n\n- **El resultado de agosto es parcial**: los datos llegan hasta el 21/08/2026, por lo que el promedio puede moverse al cerrar el mes.\n- **Alta proporción de registros sin valor**: en ambos casos, aproximadamente la mitad de los registros no tienen dato cargado (`n_no_nulo` ≈ 50% del `n`). Los promedios se calcularon sobre los registros con valor, así que tomá estos números con precaución.\n- **Diferencia esperable para esta época**: agosto es salida del invierno, y la festuca —gramínea de estación fría— suele responder antes que la alfalfa (que arranca con más fuerza en primavera con temperaturas más altas). Esto es consistente con el patrón observado.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

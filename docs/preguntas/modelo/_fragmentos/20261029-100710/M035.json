@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "M035",
+  "grupo": "P08",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-10-29T13:10:52.763653+00:00",
+  "duration_s": 24.169,
+  "dry_run": false,
+  "query": "Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en Bunge?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Bunge"
+          },
+          {
+            "col": "Mes",
+            "vals": [
+              "Enero",
+              "Febrero",
+              "Marzo"
+            ]
+          }
+        ],
+        "group_by": "Recurso"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Recurso\nTasa media ponderada del conjunto: 22.02 kg MS/ha/día\nSuperficie total: 484.8 ha\nMS disponible total: 10678.1 kg MS/día\nEV total del conjunto: 1334.8\nEV/ha promedio ponderado: 2.75\n\nDetalle por recurso:\n                      tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nRecurso                                                                              \nCampo natural          24.062913    182.6000    4393.887953     549.235994   3.007864\nPromocion de raigras   20.791919    302.2406    6284.162057     785.520257   2.598990\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## Raciones enero–marzo en **Bunge**: Promoción de raigrás gana en volumen total\n\nEn el período enero–marzo, el campo **Bunge** tiene registros de solo dos recursos:\n\n| Recurso | Tasa media (kg MS/ha/día) | Superficie (ha) | **EV soportados** | EV/ha |\n|---|---|---|---|---|\n| Promoción de raigrás | 20.8 | 302 ha | **786 EV** | 2.60 |\n| Campo natural | 24.1 | 183 ha | 549 EV | 3.01 |\n\n**La Promoción de raigrás genera más raciones en total (786 EV vs. 549 EV)**, principalmente por su mayor superficie (302 ha vs. 183 ha), aunque tiene una tasa de crecimiento ligeramente inferior.\n\nSi el criterio es **eficiencia por hectárea**, el Campo natural resulta más productivo (3.0 EV/ha vs. 2.6 EV/ha): produce más raciones por unidad de superficie.\n\n> ⚠️ Estos valores son estimaciones de **capacidad potencial máxima** (ración de referencia: 8 kg MS/día por EV) y no descuentan pérdidas por pisoteo ni calidad nutritiva real de la pastura.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P08.json"
+}

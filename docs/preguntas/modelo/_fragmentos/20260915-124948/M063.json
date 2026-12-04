@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M063",
+  "grupo": "P22",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-15T16:02:21.460543+00:00",
+  "duration_s": 14.02,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero de Los Amigos que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Esta pregunta tiene dos limitaciones importantes que debo declarar antes de responder:\n\n1. **\"Los Amigos\" no es un campo que figure en el dataset.** Los campos disponibles son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI. Si el campo tiene otro nombre en el sistema, indicame cuál es.\n\n2. **El dataset no tiene variables climáticas.** No existe ninguna columna de lluvia, precipitación (mm), ni temperatura. Por lo tanto, es imposible analizar la \"recuperación de la tasa de crecimiento después de una lluvia\", ya que no hay forma de identificar cuándo ocurrió una lluvia ni de correlacionarla con la tasa de crecimiento.\n\n---\n\n**¿Qué sí puedo hacer?**\n\nPuedo mostrarte, para el campo correcto que me indiques, cosas como:\n\n- 📊 **La tasa de crecimiento promedio por recurso forrajero** (para ver cuál tiene mayor productividad general).\n- 📈 **La evolución temporal de la tasa de crecimiento por recurso** (para ver cuál recupera más rápido entre estaciones o meses).\n- 🌿 **Comparación entre recursos por estación** (para ver cuál tiene mejor respuesta en otoño o primavera, que suelen asociarse a lluvias).\n\n¿Querés que haga alguno de esos análisis? Indicame también el nombre correcto del campo si \"Los Amigos\" no coincide con ninguno de los listados.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

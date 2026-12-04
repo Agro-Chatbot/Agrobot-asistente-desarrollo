@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "P02",
+  "variant": "literal",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:10:02.234706+00:00",
+  "duration_s": 29.53,
+  "dry_run": false,
+  "query": "¿Cuál es el lote con mayor crecimiento activo este mes con pastura base alfalfa para mandar el rodeo de ordeñe en Banchero?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "order": "desc",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Banchero"
+          },
+          {
+            "col": "Recurso",
+            "vals": "Pastura base alfalfa"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "LOT 12    12.27  (n=5, n_no_nulo=3)\nLOT 15 B    10.84  (n=5, n_no_nulo=3)\nLOT 15 C    13.09  (n=5, n_no_nulo=3)\nLOT 15 PAST    13.38  (n=5, n_no_nulo=3)\nLOT 16/13    35.1  (n=5, n_no_nulo=3)\nLOT 23 A    10.31  (n=5, n_no_nulo=3)\nLOT 23 CALLE    9.196  (n=5, n_no_nulo=3)\nLOT 23 PAST 26    9.143  (n=5, n_no_nulo=3)\nLOT 7A PAST    10.19  (n=5, n_no_nulo=3)\nLOT 9    13.17  (n=5, n_no_nulo=3)\n\nLínea de referencia (promedio): 13.67\nPor encima del promedio: LOT 16/13\nPor debajo del promedio: LOT 12, LOT 15 B, LOT 15 C, LOT 15 PAST, LOT 23 A, LOT 23 CALLE, LOT 23 PAST 26, LOT 7A PAST, LOT 9",
+  "explanation": "## Lote con mayor crecimiento — Pastura base alfalfa, Banchero (agosto 2026 hasta el día 21)\n\nEl **LOT 16/13 es el candidato claro**: con **35,1 kg MS/ha/día** casi triplica al segundo lote más productivo (LOT 15 PAST, 13,38 kg MS/ha/día) y supera ampliamente el promedio del campo de **13,67 kg MS/ha/día**. Todos los demás lotes quedan por debajo del promedio, lo que hace que LOT 16/13 sea una elección destacada para destinar el rodeo de ordeñe.\n\n### Algunas consideraciones antes de decidir:\n\n| Lote | Tasa media (kg MS/ha/día) | n registros | n con valor |\n|---|---|---|---|\n| **LOT 16/13** | **35,1** | 5 | 3 |\n| LOT 15 PAST | 13,38 | 5 | 3 |\n| LOT 15 C | 13,09 | 5 | 3 |\n| LOT 9 | 13,17 | 5 | 3 |\n| Promedio campo | 13,67 | — | — |\n\n⚠️ **Respaldo muestral acotado**: todos los lotes tienen **3 mediciones efectivas sobre 5 posibles** en el período (2 valores no cargados por lote). El promedio de LOT 16/13 se apoya en solo 3 registros — el número es suficiente para identificarlo como líder, pero si hay dudas sobre esa tasa, conviene verificar si hay alguna medición atípica que esté inflando el promedio.\n\n📅 **Período parcial**: \"este mes\" se resolvió como **1 al 21 de agosto de 2026** (última fecha disponible en el dataset), en plena salida del invierno, momento en que la alfalfa suele retomar el crecimiento activo.\n\n> **Recomendación**: LOT 16/13 es el lote más productivo con diferencia. Si querés confirmar, podés pedirme la serie temporal de ese lote para ver si la tasa es sostenida o si es un pico puntual.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

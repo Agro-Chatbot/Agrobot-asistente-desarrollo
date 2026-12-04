@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "P36",
+  "variant": "literal",
+  "categoria": "Monitoreo y Comparativa de Tasa de Crecimiento",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:42:51.956017+00:00",
+  "duration_s": 30.982,
+  "dry_run": false,
+  "query": "¿Cuál fue el mes de mayor producción de pasto en el lote 4 el año pasado en el Bajito?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Mes",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "El Bajito"
+          },
+          {
+            "col": "Lote",
+            "vals": "4"
+          },
+          {
+            "col": "Anio",
+            "vals": "2025"
+          }
+        ],
+        "reference_line": "mean",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "Abril    19.12  (n=6, n_no_nulo=5)\nAgosto    20.7  (n=7, n_no_nulo=4)\nDiciembre    16.83  (n=7, n_no_nulo=6)\nEnero    10.54  (n=6, n_no_nulo=5)\nFebrero    7.495  (n=6, n_no_nulo=3)\nJulio    10.7  (n=6, n_no_nulo=1)\nJunio    12.35  (n=6, n_no_nulo=5)\nMarzo    23.75  (n=6, n_no_nulo=4)\nMayo    25.59  (n=6, n_no_nulo=1)\nNoviembre    40.78  (n=9, n_no_nulo=6)\nOctubre    48.75  (n=7, n_no_nulo=5)\nSeptiembre    28.47  (n=6, n_no_nulo=5)\n\nLínea de referencia (promedio): 22.09\nPor encima del promedio: Marzo, Mayo, Noviembre, Octubre, Septiembre\nPor debajo del promedio: Abril, Agosto, Diciembre, Enero, Febrero, Julio, Junio",
+  "explanation": "## Lote 4 — El Bajito, 2025\n\n**Octubre fue el mes de mayor tasa de crecimiento**, con un promedio de **48,75 kg MS/ha/día**, seguido de cerca por noviembre (40,78 kg MS/ha/día) y septiembre (28,47 kg MS/ha/día). Esto es típico del ciclo primaveral en la región: la curva de producción arranca a subir fuerte en septiembre y alcanza su pico en octubre.\n\nEl promedio anual del lote fue de **22,09 kg MS/ha/día**, y solo los cinco meses primavero-otoñales (septiembre a noviembre + marzo y mayo) quedaron por encima de esa línea.\n\n⚠️ **Salvedad sobre mayo y julio**: aunque mayo aparece con 25,59 kg MS/ha/día, ese promedio se apoya en **solo 1 registro con valor cargado** (n_no_nulo=1 sobre 6 observaciones), lo que lo hace poco confiable. Lo mismo para julio (n_no_nulo=1). Los valores de octubre y noviembre, en cambio, tienen mayor respaldo muestral (n_no_nulo=5 y 6, respectivamente) y son los más representativos.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

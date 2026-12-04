@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M025",
+  "grupo": "P03",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:54:44.872446+00:00",
+  "duration_s": 9.186,
+  "dry_run": false,
+  "query": "Comparame la producción histórica del Lote 3c contra el Lote 4b durante la primavera en La Armonia.",
+  "calls": [],
+  "summary": null,
+  "explanation": "Antes de graficar, necesito aclararte dos cosas:\n\n1. **\"La Armonía\"** no aparece en la lista de campos del dataset. Los campos disponibles son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI.\n\n   ¿Quisiste decir alguno de estos? Por ejemplo, **La Candelaria**, **La Higuera** o **La Oración** podrían ser candidatos cercanos.\n\n2. **Los lotes \"3c\" y \"4b\"** pertenecen a la lista de alta cardinalidad (622 valores), por lo que no puedo confirmar su existencia de antemano, pero sí los intentaría una vez que me confirmes el campo correcto.\n\n¿Podés indicarme cuál es el campo al que te referís?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

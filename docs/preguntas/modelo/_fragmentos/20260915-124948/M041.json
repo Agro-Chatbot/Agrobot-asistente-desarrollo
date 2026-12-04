@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M041",
+  "grupo": "P11",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:57:44.778105+00:00",
+  "duration_s": 14.329,
+  "dry_run": false,
+  "query": "¿Cuál de mis campos tiene hoy la mayor disponibilidad de raciones totales?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "group_by": "Campo",
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Campo\nTasa media ponderada del conjunto: 12.98 kg MS/ha/día\nSuperficie total: 28913.6 ha\nMS disponible total: 375366.3 kg MS/día\nEV total del conjunto: 46920.8\nEV/ha promedio ponderado: 1.62\n\nDetalle por campo:\n                     tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nCampo                                                                               \n4 Robles              18.216800    850.3888   15491.362660    1936.420332   2.277100\nBASARRI               16.688012    439.3451    7331.796319     916.474540   2.086002\nCapandeguy            25.196940    402.6445   10145.409134    1268.176142   3.149617\nEl Fortin             13.980285    818.8726   11448.072260    1431.009033   1.747536\nEl Puesto             13.872085    581.8000    8070.779268    1008.847408   1.734011\nEl Recuerdo           24.200963    342.9100    8298.752227    1037.344028   3.025120\nGRECIETTE             11.344537   1204.8733   13668.729165    1708.591146   1.418067\nLA CELINA              5.978265     65.8090     393.423617      49.177952   0.747283\nLA FRANCIA            24.476152   1824.8704   44665.805839    5583.225730   3.059519\nLA JULI               12.258374    210.1000    2575.484447     321.935556   1.532297\nLA NICOLASA            8.224555    289.3000    2379.363702     297.420463   1.028069\nLA TIGRA              11.728900    476.7032    5591.204134     698.900517   1.466112\nLOS TOJOS             10.474479   1010.4000   10583.413448    1322.926681   1.309310\nLa Candelaria         14.646085    907.2807   13288.110244    1661.013780   1.830761\nLa Higuera            11.872948    398.6000    4732.556947     591.569618   1.484118\nLa Oración            14.296502    706.9665   10107.148321    1263.393540   1.787063\nLa Verónica           31.316107   1545.6770   48404.586863    6050.573358   3.914513\nLos Ombues             0.000000   1449.7654       0.000000       0.000000   0.000000\nMiramonte              0.000000   1244.2689       0.000000       0.000000   0.000000\nMontenegro            20.921709   1985.7800   41545.911474    5193.238934   2.615214\nPichi Hue             25.695574    325.2858    8358.405363    1044.800670   3.211947\nQuinigua              12.928168    928.7000   12006.389686    1500.798711   1.616021\nRINCON DEL 18         16.365297   2020.2620   33062.186705    4132.773338   2.045662\nSAN BENITO            17.870997    816.3000   14588.094773    1823.511847   2.233875\nSAN JOSÉ              13.340405    529.9206    7069.355498     883.669437   1.667551\nSAN MIGUEL            12.246184    892.8759   10934.322435    1366.790304   1.530773\nSANTA ADELA           15.928621    484.8406    7722.842265     965.355283   1.991078\nSANTA ROSA DE TRINO   11.268937    313.1000    3528.304219     441.038027   1.408617\nSan Luis               8.973254    869.3412    7800.819296     975.102412   1.121657\nSanta Maria            0.000000   4188.5000       0.000000       0.000000   0.000000\nShaw                  16.539767    390.5769    6460.050828     807.506353   2.067471\nTRES MARÍAS           12.863570    397.5241    5113.578937     639.197367   1.607946\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "### Campo con mayor disponibilidad de raciones al 21 de agosto de 2026\n\n**La Verónica** es el campo con mayor disponibilidad, con **6.051 EV soportados** (48.405 kg MS/día sobre 1.546 ha), seguido de cerca por **LA FRANCIA** (5.583 EV, 44.666 kg MS/día sobre 1.825 ha) y **Montenegro** (5.193 EV, 41.546 kg MS/día sobre 1.986 ha).\n\n---\n\n#### Ranking top 5 por EV soportados (raciones totales):\n\n| Campo | MS disponible (kg/día) | EV soportados | Superficie (ha) |\n|---|---|---|---|\n| 🥇 La Verónica | 48.405 | 6.051 | 1.546 |\n| 🥈 LA FRANCIA | 44.666 | 5.583 | 1.825 |\n| 🥉 Montenegro | 41.546 | 5.193 | 1.986 |\n| RINCON DEL 18 | 33.062 | 4.133 | 2.020 |\n| 4 Robles | 15.491 | 1.936 | 850 |\n\n---\n\n#### Aclaraciones importantes:\n- **\"Hoy\"** se resolvió como el **21/08/2026**, última fecha con datos en el dataset.\n- **3 campos sin datos ese día**: Los Ombues, Miramonte y Santa Maria aparecen con **0 MS disponible** — no significa que no produzcan forraje, sino que no tienen mediciones cargadas en esa fecha.\n- La ración usada es de **8 kg MS/día por EV** (referencia INTA/CREA: vaca de 400 kg a mantenimiento).\n- Esta estimación es **capacidad potencial máxima**: no descuenta pérdidas por pisoteo, rechazo ni calidad nutritiva.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

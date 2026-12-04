@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "P22",
+  "variant": "normalizada",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:54:59.344244+00:00",
+  "duration_s": 12.674,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero del campo Pichi Hue que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Pichi Hue"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural         18.723214\nPastura consociada    29.615726\nVerdeo de invierno    31.316669",
+  "explanation": "## Respuesta sobre el campo **Pichi Hue**\n\n> ⚠️ **Aclaración metodológica importante:** El dataset contiene **tasas de crecimiento promedio por estación/período**, pero **no registra eventos de lluvia individuales** ni la evolución temporal de la tasa post-lluvia. Por lo tanto, **no es posible medir directamente la velocidad de recuperación después de una precipitación** con esta información.\n\n---\n\n### Lo que sí podemos inferir:\n\nCon los datos disponibles, los recursos forrajeros del campo **Pichi Hue** muestran estas tasas medias de crecimiento:\n\n| Recurso | Tasa media (Kg MS/ha/día) |\n|---|---|\n| 🌾 Verdeo de invierno | **31.3** |\n| 🌿 Pastura consociada | **29.6** |\n| 🌱 Campo natural | **18.7** |\n\n### Inferencia razonable:\n\nAunque no hay datos de respuesta post-lluvia, **agronómicamente** se puede señalar que:\n\n- El **Verdeo de invierno** tiene la mayor tasa de crecimiento promedio, lo que refleja su alta capacidad de respuesta al agua disponible, propia de especies anuales de ciclo rápido (avena, raigrás, etc.).\n- La **Pastura consociada** le sigue de cerca, con especies perennes que también responden bien a la humedad.\n- El **Campo natural** tiene la respuesta más lenta, por la diversidad de especies y menor potencial productivo individual.\n\n> 💡 Para un análisis real de recuperación post-lluvia sería necesario cruzar los datos de crecimiento con registros de precipitaciones diarias, algo que excede el dataset actual.",
+  "status": "ok"
+}

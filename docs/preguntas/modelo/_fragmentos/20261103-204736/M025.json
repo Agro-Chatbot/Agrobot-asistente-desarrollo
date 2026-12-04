@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "M025",
+  "grupo": "P03",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-11-03T23:10:37.536771+00:00",
+  "duration_s": 25.533,
+  "dry_run": false,
+  "query": "Comparame la producción histórica del Lote 3c contra el Lote 4b durante la primavera en La Armonia.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "group_by": "Lote",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "La Armonia"
+          },
+          {
+            "col": "Estacion",
+            "vals": "Primavera"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "3c",
+              "4b"
+            ]
+          }
+        ],
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "-- Lote=3c --\n2019    14.31  (n=18, n_no_nulo=13)\n2020    20.61  (n=19, n_no_nulo=12)\n2021    26.09  (n=19, n_no_nulo=16)\n2022    10.16  (n=19, n_no_nulo=13)\n2023    29.95  (n=19, n_no_nulo=13)\n2024    29.78  (n=18, n_no_nulo=12)\n2025    39.7  (n=20, n_no_nulo=14)\n-- Lote=4b --\n2019    11.49  (n=18, n_no_nulo=13)\n2020    20.84  (n=19, n_no_nulo=11)\n2021    23.98  (n=19, n_no_nulo=16)\n2022    12.38  (n=19, n_no_nulo=12)\n2023    30.92  (n=19, n_no_nulo=13)\n2024    23.3  (n=18, n_no_nulo=11)\n2025    43.15  (n=20, n_no_nulo=12)",
+  "explanation": "## Lote 3c vs. Lote 4b — Primavera histórica, Campo La Armonía\n\nEl gráfico compara la tasa media de crecimiento primaveral (kg MS ha/día) de ambos lotes entre 2019 y 2025. Los dos lotes siguen una trayectoria **muy similar año a año**, lo que sugiere condiciones de manejo y/o tipo de recurso parecidos: el piso común se dio en **2022** (10–12 kg MS ha/día), mientras que **2025 fue la mejor primavera registrada** para ambos (Lote 3c: 39,7 / Lote 4b: 43,2 kg MS ha/día).\n\nEl **insight principal** es que las diferencias entre lotes son menores que la variabilidad interanual: en la mayoría de los años las brechas son de 1–5 kg MS ha/día, con la excepción de **2024**, donde el Lote 3c superó al 4b por casi 6,5 kg MS ha/día (29,8 vs. 23,3), lo que merece indagar si hubo algún cambio de recurso o manejo ese año.\n\n> **Salvedad muestral:** en cada año el `n_no_nulo` ronda el 60–70% del total de registros (ej. 12–14 de 18–20), por lo que los promedios se apoyan en un subconjunto de las mediciones disponibles. No hay registros de primavera 2026 todavía (el dataset de tasas llega hasta agosto de 2026).\n\n¿Querés ver el recurso de cada lote para entender la diferencia de 2024, o preferís comparar por estación en vez de por año?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P03.json"
+}

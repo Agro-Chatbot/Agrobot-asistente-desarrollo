@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "P24",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:31:13.189566+00:00",
+  "duration_s": 29.984,
+  "dry_run": false,
+  "query": "¿Qué lotes de campo natural están creciendo por debajo del promedio del campo Las gaviotas y necesitan descanso?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Las Gaviotas"
+          },
+          {
+            "col": "Recurso",
+            "vals": "Campo natural"
+          }
+        ],
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "8pajosoA    14.61  (n=135, n_no_nulo=91)\n8pajosoB    14.15  (n=135, n_no_nulo=91)\n8pajosoC    15.72  (n=136, n_no_nulo=93)\n8pajosoD    19.4  (n=135, n_no_nulo=93)\n8pelado1    19.27  (n=135, n_no_nulo=94)\n8pelado2    21.42  (n=135, n_no_nulo=92)\n9paja    14.9  (n=136, n_no_nulo=97)\nTriangulo    16.37  (n=135, n_no_nulo=92)\nentrada    19.54  (n=135, n_no_nulo=95)\n\nLínea de referencia (promedio): 17.27\nPor encima del promedio: 8pajosoD, 8pelado1, 8pelado2, entrada\nPor debajo del promedio: 8pajosoA, 8pajosoB, 8pajosoC, 9paja, Triangulo",
+  "explanation": "## Campo natural – Las Gaviotas: lotes por debajo del promedio\n\nEl promedio del campo natural en Las Gaviotas es **17,27 kg MS ha/día**. Los **5 lotes por debajo** de ese umbral son:\n\n| Lote | Tasa media (kg MS ha/día) | Diferencia vs. promedio |\n|---|---|---|\n| **8pajosoB** | 14,15 | −3,12 |\n| **8pajosoA** | 14,61 | −2,66 |\n| **9paja** | 14,90 | −2,37 |\n| **8pajosoC** | 15,72 | −1,55 |\n| **Triangulo** | 16,37 | −0,90 |\n\nLos tres primeros (8pajosoB, 8pajosoA y 9paja) son los más rezagados, con tasas ~14–15 kg MS ha/día, casi 3 puntos por debajo del campo.\n\n### ⚠️ Salvedad sobre el respaldo de los datos\nEn todos los lotes, `n_no_nulo` es notablemente menor que `n` (alrededor del 65–70% de los registros tienen valor cargado). Esto significa que los promedios se apoyan en unos 90–97 registros efectivos sobre ~135 totales —no en todos los períodos relevados—, lo cual puede sesgar el promedio si las fechas sin dato coinciden con épocas de baja o alta tasa.\n\n### ⚠️ Sobre el diagnóstico de \"descanso\"\nLa tasa de crecimiento baja es una **señal de alerta**, pero la decisión de descansar un lote requiere información de manejo que el dataset no contiene: carga actual, remanente, historial de pastoreo, estación y estado de la pastura. Te recomiendo complementar este análisis con esos datos antes de tomar una decisión de manejo. ¿Querés ver la evolución temporal de alguno de estos lotes para identificar si la baja es estructural o puntual?",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

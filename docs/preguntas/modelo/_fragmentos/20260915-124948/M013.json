@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M013",
+  "grupo": "E13",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "C. Impacto de sequía en el crecimiento del recurso",
+  "timestamp": "2026-09-15T15:52:37.581646+00:00",
+  "duration_s": 8.628,
+  "dry_run": false,
+  "query": "¿Qué recursos fueron más resistentes a la caída de crecimiento en años secos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no contiene variables climáticas** (lluvia, precipitación, mm, temperatura ni ningún proxy de sequía). No es posible identificar \"años secos\" a partir de los datos disponibles, ni tampoco inferirlos a partir de la tasa de crecimiento, ya que esta puede variar por muchas razones agronómicas y de manejo además del clima.\n\n---\n\n**Lo que sí puedo analizar con los datos disponibles:**\n\nSi lo que te interesa es comparar cómo se comportó la tasa de crecimiento de cada recurso a lo largo de los años, puedo mostrarte, por ejemplo:\n\n1. **Tasa de crecimiento promedio por recurso y año** (`x='Recurso'`, `group_by='Anio'`) — para ver en qué años cada recurso cayó más o menos.\n2. **Evolución anual de un recurso específico** — para ver su tendencia interanual.\n3. **Comparación estacional por recurso** (`x='Estacion'`, `group_by='Anio'`) — para ver si algún recurso sostuvo mejor su crecimiento en ciertas estaciones en años de menor producción.\n\n¿Querés que genere alguna de estas vistas? Si tenés información externa sobre qué años fueron más secos (por ejemplo, datos INTA o registros propios), podés decirme qué años querés comparar y los filtro por esos períodos.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

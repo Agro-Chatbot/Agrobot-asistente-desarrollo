@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "M077",
+  "grupo": "P33",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Monitoreo y Comparativa de Tasa de Crecimiento",
+  "timestamp": "2026-10-29T13:28:52.352336+00:00",
+  "duration_s": 36.189,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la alfalfa este mes en comparación con el promedio histórico?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": "Pastura base alfalfa"
+          },
+          {
+            "col": "Mes",
+            "vals": "Agosto"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": "2019    12.23  (n=6, n_no_nulo=3)\n2020    15.58  (n=24, n_no_nulo=9)\n2021    8.527  (n=36, n_no_nulo=26)\n2022    9.274  (n=48, n_no_nulo=40)\n2023    11.68  (n=54, n_no_nulo=36)\n2024    11.21  (n=74, n_no_nulo=33)\n2025    20.22  (n=81, n_no_nulo=49)\n2026    15.47  (n=105, n_no_nulo=49)\n\nLínea de referencia (promedio): 13.02\nPor encima del promedio: 2020, 2025, 2026\nPor debajo del promedio: 2019, 2021, 2022, 2023, 2024",
+  "explanation": "## Tasa de crecimiento de Pastura base alfalfa — Agosto (todos los años)\n\nLa **fecha más reciente del dataset es el 21/08/2026**, por lo que \"este mes\" corresponde a **agosto 2026** (datos parciales, hasta el día 21).\n\n### Resultado principal\n\n**Agosto 2026: 15,47 kg MS ha/día**, por **encima del promedio histórico de agosto** (13,02 kg MS ha/día), aunque por debajo del pico de agosto 2025 (20,22 kg MS ha/día), que fue el más alto de la serie.\n\n### Contexto histórico de agostos\n\n| Año | Tasa media (kg MS ha/día) | n registros | con valor |\n|-----|--------------------------|-------------|-----------|\n| 2019 | 12,23 | 6 | 3 |\n| 2020 | 15,58 | 24 | 9 |\n| 2021 | 8,53 | 36 | 26 |\n| 2022 | 9,27 | 48 | 40 |\n| 2023 | 11,68 | 54 | 36 |\n| 2024 | 11,21 | 74 | 33 |\n| 2025 | **20,22** | 81 | 49 |\n| **2026** | **15,47** | 105 | 49 |\n\n### Salvedades importantes\n\n1. **Agosto 2026 es parcial**: solo cubre hasta el 21/08, por lo que el promedio puede moverse al cierre del mes.\n2. **Alta proporción de registros sin valor**: en 2026, 105 registros pero solo 49 tienen dato cargado (53% sin valor) — lo mismo ocurre en varios años anteriores. El promedio se calcula sobre los registros con valor (`n_no_nulo`).\n3. Los promedios mezclan distintos lotes y campos según la cobertura de cada año, por lo que un aumento interanual puede reflejar también cambios en qué lotes se miden, no solo en productividad.\n\n**Conclusión:** agosto 2026 arranca bien, con una tasa 19% por encima del promedio histórico de ese mes, aunque lejos del excepcional agosto 2025.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P33.json"
+}

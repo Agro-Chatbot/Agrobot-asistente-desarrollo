@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M033",
+  "grupo": "P07",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:56:13.943285+00:00",
+  "duration_s": 4.587,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la alfalfa comparada con la festuca este mes?",
+  "calls": [],
+  "summary": null,
+  "explanation": "\"Este mes\" → agosto 2026 (última fecha con datos: 2026-08-21), por lo que uso `date_from=\"2026-08-01\"` y `date_to=\"2026-08-21\"`.\n\n**\"Alfalfa\"** → `Pastura base alfalfa`\n**\"Festuca\"** → hay dos candidatos posibles:\n- `Pastura de festuca`\n- `Pastura de agropiro y festuca`\n\n¿Con cuál de las dos (o ambas) querés comparar la alfalfa? Decime y armo el gráfico al toque.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

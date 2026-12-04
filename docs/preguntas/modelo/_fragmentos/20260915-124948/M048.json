@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "M048",
+  "grupo": "P14",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:59:12.321636+00:00",
+  "duration_s": 14.122,
+  "dry_run": false,
+  "query": "¿Qué campo tiene el mejor promedio histórico de crecimiento de verdeos para el mes de octubre?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Verdeo de avena",
+              "Verdeo de maiz",
+              "Verdeo de triticale",
+              "Verdeo de sorgo",
+              "Verdeo de raigras",
+              "Verdeo de verano"
+            ]
+          },
+          {
+            "col": "Mes",
+            "vals": "Octubre"
+          }
+        ],
+        "order": "desc"
+      }
+    }
+  ],
+  "summary": "4 Robles    81.58  (n=51, n_no_nulo=26)\nEl Recuerdo    49.62  (n=28, n_no_nulo=22)\nLA FRANCIA    69.36  (n=22, n_no_nulo=16)\nMiramonte    50.99  (n=35, n_no_nulo=25)\nMontenegro    36.3  (n=26, n_no_nulo=19)\nSanta Maria    45.28  (n=14, n_no_nulo=12)\nShaw    46.84  (n=7, n_no_nulo=5)",
+  "explanation": "### 🥇 El campo con mejor promedio histórico de verdeos en octubre es **4 Robles**\n\nCon un promedio de **81,6 kg MS/ha/día**, **4 Robles** lidera claramente, superando al segundo campo (LA FRANCIA, con 69,4 kg MS/ha/día) por más de 12 puntos.\n\n---\n\n#### Ranking completo (verdeos en octubre):\n\n| Campo | Promedio (kg MS/ha/día) | n registros |\n|---|---|---|\n| 🥇 **4 Robles** | **81,6** | 51 (26 con valor) |\n| 🥈 LA FRANCIA | 69,4 | 22 (16 con valor) |\n| 🥉 Miramonte | 51,0 | 35 (25 con valor) |\n| El Recuerdo | 49,6 | 28 (22 con valor) |\n| Shaw | 46,8 | 7 (5 con valor) |\n| Santa Maria | 45,3 | 14 (12 con valor) |\n| Montenegro | 36,3 | 26 (19 con valor) |\n\n---\n\n#### ⚠️ Salvedades a tener en cuenta:\n\n- Los **verdeos** incluyen: Verdeo de invierno, Verdeo de avena, Verdeo de maíz, Verdeo de triticale, Verdeo de sorgo, Verdeo de raígrás y Verdeo de verano. El tipo de verdeo medido puede variar entre campos, lo que afecta la comparación directa.\n- Se nota que en varios campos **n_no_nulo < n**, lo que indica registros sin valor cargado para esa columna (por ejemplo, en 4 Robles: 26 valores sobre 51 registros). El promedio de 4 Robles se calcula solo sobre esos 26 registros con dato.\n- Solo **7 campos** tienen datos de verdeos en octubre; los campos restantes del dataset no tienen registros en esa combinación.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

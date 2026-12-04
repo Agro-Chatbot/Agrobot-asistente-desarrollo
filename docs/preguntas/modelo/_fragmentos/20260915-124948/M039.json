@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M039",
+  "grupo": "P10",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:57:15.589246+00:00",
+  "duration_s": 9.684,
+  "dry_run": false,
+  "query": "¿Cuál es la brecha de crecimiento entre el campo natural y las pasturas implantadas hoy en Casco?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Necesito aclarar dos puntos antes de proceder:\n\n1. **\"Hoy\"** → La última fecha con datos en el dataset es **2026-08-21**, así que tomaré ese mes (agosto 2026) como referencia, con el rango `date_from=\"2026-08-01\"` a `date_to=\"2026-08-21\"`.\n\n2. **\"Casco\"** → No encuentro un campo llamado exactamente \"Casco\" en la lista de valores conocidos de la columna `Campo`. Los valores disponibles son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI.\n\n⚠️ Ninguno de esos valores coincide con \"Casco\". Puede que el campo tenga otro nombre en el sistema. ¿Podrías indicarme cuál es el nombre exacto del campo que querés consultar? Podés buscarlo en la lista de arriba o verificar cómo aparece registrado en el dataset.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

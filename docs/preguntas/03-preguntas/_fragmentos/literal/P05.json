@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "P05",
+  "variant": "literal",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:11:57.664733+00:00",
+  "duration_s": 18.826,
+  "dry_run": false,
+  "query": "Decime cuáles son los 3 lotes con menor tasa de crecimiento en lo que va del mes para Barbados.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "top_n": 3,
+        "order": "asc",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Barbados"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "5 Lote    5.733  (n=5, n_no_nulo=3)\n3 Lote    13.09  (n=5, n_no_nulo=3)\n2 Lote    14.23  (n=5, n_no_nulo=3)",
+  "explanation": "**Período analizado: 1 al 21 de agosto de 2026** (última fecha con datos en el dataset).\n\nLos 3 lotes de **Barbados** con menor tasa media de crecimiento en lo que va de agosto son el **Lote 5** (5,7 kg MS/ha/día), el **Lote 3** (13,1 kg MS/ha/día) y el **Lote 2** (14,2 kg MS/ha/día). El Lote 5 se destaca como el más rezagado, con una tasa casi 3 veces menor que los otros dos, lo que podría justificar revisar su estado o diferir el ingreso del rodeo.\n\n⚠️ **Salvedad de respaldo muestral:** los tres lotes muestran `n=5` registros en el período pero solo `n_no_nulo=3` con valor cargado, es decir, 2 registros sin datos en cada lote. Los promedios se calculan sobre 3 observaciones, por lo que conviene tomar estos valores como orientativos y no definitivos.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

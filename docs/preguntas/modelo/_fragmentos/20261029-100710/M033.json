@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "M033",
+  "grupo": "P07",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-10-29T13:10:15.134966+00:00",
+  "duration_s": 32.204,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la alfalfa comparada con la festuca este mes?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": [
+              "Pastura base alfalfa",
+              "Pastura de festuca",
+              "Pastura de agropiro y festuca"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Pastura base alfalfa    15.47  (n=105, n_no_nulo=49)\nPastura de agropiro y festuca    17.21  (n=90, n_no_nulo=56)\nPastura de festuca    25.48  (n=220, n_no_nulo=107)",
+  "explanation": "## Tasa de crecimiento: Alfalfa vs. Festuca — Agosto 2026 (1–21 ago.)\n\nEl gráfico compara las tres pasturas relevantes para la consulta en lo que va de agosto de 2026 (período parcial, hasta el 21/8):\n\n- **Pastura de festuca pura**: 25,5 kg MS/ha/día — la más alta de las tres\n- **Pastura de agropiro y festuca**: 17,2 kg MS/ha/día\n- **Pastura base alfalfa**: 15,5 kg MS/ha/día — la más baja\n\n**Insight principal:** La festuca pura está creciendo a un ritmo notablemente superior (~65% más que la alfalfa) en este tramo de agosto, lo cual es esperable: la alfalfa suele mostrar sus tasas más bajas en invierno y recién despega con el calor de primavera, mientras que las festucas arrancan antes en la salida del invierno.\n\n**⚠️ Salvedad importante:** En todos los grupos, aproximadamente la mitad de los registros no tienen valor cargado (`n_no_nulo` es ~50% del `n` total: 49/105 en alfalfa, 107/220 en festuca, 56/90 en agropiro+festuca). Los promedios están calculados solo sobre los registros con dato, así que conviene verificar si hay lotes con medición pendiente que puedan modificar estos números.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P07.json"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M059",
+  "grupo": "P20",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-10-29T13:17:34.113421+00:00",
+  "duration_s": 17.872,
+  "dry_run": false,
+  "query": "¿Qué campo respondió mejor a la salida del invierno en los años fríos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos partes en esta pregunta, y necesito ser transparente sobre cada una:\n\n---\n\n### ❌ \"Años fríos\" — no determinable con este dataset\n\nEl dataset **no tiene columnas de temperatura ni precipitación**. No es posible identificar qué años fueron fríos a partir de los datos disponibles, ni inferirlo de la tasa de crecimiento: una caída en la tasa puede deberse a temperatura, déficit hídrico, manejo, densidad, entre otros factores, y el dataset no permite distinguirlos.\n\n---\n\n### ✅ Lo que sí puedo hacer\n\nPuedo mostrarte el rendimiento por campo en la **salida del invierno** (1 ago – 30 sep) usando:\n\n1. **Todos los años disponibles** → tasa media de `Kg MS ha/día` por campo, período 01/08 – 30/09, sin filtrar por año.\n2. **Años específicos que vos indiques como fríos** (por ejemplo, si sabés que 2022 y 2023 fueron años fríos en tu zona, puedo filtrar solo esos).\n3. **Comparación año a año** en ese período → `group_by='Anio'` por campo, para que veas en qué años cada campo rindió mejor o peor y vos determines cuáles fueron los más fríos.\n\n---\n\n¿Con cuál de estas opciones querés que avance? Si tenés los años en mente, decime cuáles y los filtro directamente.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P20.json"
+}

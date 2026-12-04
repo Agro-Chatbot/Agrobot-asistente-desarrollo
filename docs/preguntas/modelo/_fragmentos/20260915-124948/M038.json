@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M038",
+  "grupo": "P09",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:57:06.679747+00:00",
+  "duration_s": 8.909,
+  "dry_run": false,
+  "query": "En años secos, ¿qué recurso forrajero mantuvo mejor la producción de materia seca en el campo Miramonte?",
+  "calls": [],
+  "summary": null,
+  "explanation": "## Límite del dataset: \"años secos\" no es determinable\n\nEl dataset **no tiene columnas de lluvia ni precipitación**, por lo que no es posible identificar qué años fueron secos ni cuantificar la sequía. La tasa de crecimiento de MS tampoco es un proxy válido para clasificar un año como seco (puede bajar por temperatura, manejo, estación, etc.).\n\nPor lo tanto, **no puedo responder la pregunta tal como está formulada**: determinar qué recurso \"mantuvo mejor\" la producción *en años secos* requeriría saber cuáles son esos años, y eso no está en los datos.\n\n---\n\n## ¿Qué sí puedo hacer?\n\nPuedo mostrarte análisis equivalentes con las columnas disponibles para el campo **Miramonte**:\n\n1. **Producción media de MS por recurso, comparada por año** → para que vos identifiques, con tu conocimiento de las condiciones climáticas, cuáles fueron los años más difíciles y cómo se comportó cada recurso.\n\n2. **Producción media de MS por recurso y estación** → útil si la preocupación es el déficit estival o invernal.\n\n3. **Evolución temporal de la tasa de crecimiento por recurso** → línea de tiempo para ver comportamiento relativo.\n\n4. **Ranking de recursos por tasa media de MS** → para ver cuál tiene el mayor promedio histórico en Miramonte.\n\n¿Cuál de estas opciones te resulta más útil, o querés que combine alguna de ellas?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "P13",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:47:51.345764+00:00",
+  "duration_s": 8.89,
+  "dry_run": false,
+  "query": "¿En cuál de los dos campos impactó más la falta de lluvias del último trimestre (La cabrera o La escondida?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "La Cabrera",
+        "date_from": "2025-10-01",
+        "date_to": "2025-12-31"
+      },
+      "error": "El valor 'La Cabrera' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "Ninguno de los dos campos mencionados —**La Cabrera** ni **La Escondida**— existe en el dataset disponible. Los campos registrados son:\n\n> 4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS.\n\n¿Podrías verificar el nombre exacto de los campos que querés comparar? Una vez que los confirmes, con gusto analizo el impacto en la tasa de crecimiento de materia seca del último trimestre. 🌾",
+  "status": "no_tool"
+}

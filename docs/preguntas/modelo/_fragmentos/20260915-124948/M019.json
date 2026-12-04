@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M019",
+  "grupo": "E19",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "F. Estacionalidad y composición del recurso",
+  "timestamp": "2026-09-15T15:53:32.745741+00:00",
+  "duration_s": 11.808,
+  "dry_run": false,
+  "query": "¿Cómo varía la tasa de crecimiento según la estación del año?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Estacion",
+        "y": "Kg MS ha/día",
+        "agg": "mean"
+      }
+    }
+  ],
+  "summary": "Invierno    10.85  (n=47789, n_no_nulo=26042)\nOtoño    19.71  (n=48011, n_no_nulo=32179)\nPrimavera    27.64  (n=38733, n_no_nulo=28407)\nVerano    24.05  (n=41588, n_no_nulo=31125)",
+  "explanation": "## Tasa de crecimiento por estación del año\n\nHay una variación muy marcada a lo largo del año, con el siguiente patrón:\n\n| Estación | Tasa media (kg MS/ha/día) | Registros |\n|---|---|---|\n| 🥇 **Primavera** | 27,64 | 28.407 |\n| 🥈 **Verano** | 24,05 | 31.125 |\n| 🥉 **Otoño** | 19,71 | 32.179 |\n| ❄️ **Invierno** | 10,85 | 26.042 |\n\n### Insights principales\n\n- **Primavera es la estación de mayor crecimiento**, con una tasa media de **27,6 kg MS/ha/día**, casi el triple que en invierno.\n- **Invierno es el punto crítico**, con apenas **10,8 kg MS/ha/día**, lo que implica la mayor restricción de oferta forrajera en el año.\n- **El verano se mantiene alto** (24 kg MS/ha/día), cercano a la primavera, lo que refleja la contribución de verdeos de maíz, sorgo y pasturas estivales.\n- **El otoño se ubica en un nivel intermedio** (19,7 kg MS/ha/día): es la transición entre la producción alta del verano y la baja del invierno.\n\n### Salvedad metodológica\nLos promedios mezclan todos los recursos (campo natural, pasturas implantadas, verdeos) y todos los campos del CREA. La distribución real puede variar considerablemente si se desagrega por recurso o por campo particular. ¿Querés profundizar en alguna estación o tipo de recurso específico?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

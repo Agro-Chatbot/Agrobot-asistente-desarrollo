@@ -1,0 +1,105 @@
+%% Generado: 2026-09-10 14:24 ART
+%% Mapa del sistema — toolkit de agentes. Regenerable por scripts/system_map.py
+
+flowchart TD
+
+    classDef trigger    fill:#f97316,stroke:#c2410c,color:#fff,font-weight:bold
+    classDef actionable fill:#16a34a,stroke:#166534,color:#fff,font-weight:bold
+    classDef internal   fill:#94a3b8,stroke:#64748b,color:#1e293b
+    classDef playbook   fill:#f8fafc,stroke:#94a3b8,stroke-dasharray:6 4,color:#475569
+    classDef artifact   fill:#2563eb,stroke:#1d4ed8,color:#fff
+    classDef main       fill:#7c3aed,stroke:#5b21b6,color:#fff,font-weight:bold
+
+    subgraph TRIGGERS["Disparadores (lo que el usuario ejecuta)"]
+        SH_TICKET["run-ticket.sh"]
+        SH_PARALLEL["run-parallel.sh"]
+        SH_SANITY["run-sanity.sh"]
+        SH_DOCS["run-docs.sh"]
+        SK_INICIAR["/iniciar"]
+        SK_PROJECT_STATUS["/project-status"]
+        SK_MAPA["/mapa"]
+        SK_SANITY_CHECK["/sanity-check"]
+        SK_SCRUM["/scrum"]
+        SK_SALIR["/salir"]
+    end
+
+    MAIN["Main (routing)"]
+
+    subgraph ACTIONABLE["Agentes accionables (activador explícito)"]
+        AG_ARCHITECT["architect"]
+        AG_BACKLOG_MANAGER["backlog-manager"]
+        AG_COORDINATOR["coordinator"]
+        AG_COST_MONITOR["cost-monitor"]
+        AG_DATA_ANALYST["data-analyst"]
+        AG_DIAGRAM_DESIGNER["diagram-designer"]
+        AG_EVALUADOR_DOMINIO["evaluador-dominio"]
+        AG_GITHUB_SYNC["github-sync"]
+        AG_PLANNER["planner"]
+        AG_SECURITY_REVIEWER["security-reviewer"]
+        AG_TEST_WRITER["test-writer"]
+    end
+
+    subgraph INTERNAL["Agentes internos (solo dentro de loops)"]
+        AG_CODE_REVIEWER["code-reviewer"]
+        AG_CODER["coder"]
+        AG_SANITY_AUDITOR["sanity-auditor"]
+    end
+
+    AG_WORKFLOW_ORCHESTRATOR["workflow_orchestrator (playbook — solo lectura)"]
+
+    subgraph ARTIFACTS["Artefactos (estado persistente)"]
+        ART_TICKETS["02-System/tickets.json"]
+        ART_SANITY["SANITY.md + sanity.json"]
+        ART_SESSIONS["docs/sessions/"]
+        ART_DIAGRAMS["docs/diagrams/ (system_map)"]
+        ART_HISTORY["history/"]
+        ART_CHANGELOG["CHANGELOG.md"]
+    end
+
+    SH_TICKET --> AG_COORDINATOR
+    SH_PARALLEL --> AG_COORDINATOR
+    SH_SANITY --> AG_COORDINATOR
+    SH_DOCS --> AG_ARCHITECT
+
+    SK_INICIAR -.->|crea / restaura| ART_SESSIONS
+    SK_PROJECT_STATUS -. lee .-> ART_TICKETS
+    SK_PROJECT_STATUS -. lee .-> ART_SANITY
+    SK_PROJECT_STATUS -. lee .-> ART_CHANGELOG
+    SK_PROJECT_STATUS -. lee .-> ART_DIAGRAMS
+    SK_MAPA --> MAIN
+    SK_SANITY_CHECK --> MAIN
+    SK_SCRUM --> MAIN
+    SK_SALIR --> MAIN
+
+    MAIN -->|"planificá"| AG_PLANNER
+    MAIN -->|"analizá la estructura"| AG_ARCHITECT
+    MAIN -->|"revisá seguridad"| AG_SECURITY_REVIEWER
+    MAIN -->|"diagramá"| AG_DIAGRAM_DESIGNER
+    MAIN -->|"escribí tests"| AG_TEST_WRITER
+    MAIN -->|"agregá al backlog"| AG_BACKLOG_MANAGER
+    MAIN -->|"abrí un PR"| AG_GITHUB_SYNC
+    MAIN -->|"ejecutá TICKET-X"| AG_COORDINATOR
+    MAIN -->|"¿cuánto gastamos?"| AG_COST_MONITOR
+    MAIN -->|"hacé un EDA"| AG_DATA_ANALYST
+    MAIN -->|"evaluá esta respuesta"| AG_EVALUADOR_DOMINIO
+
+    AG_COORDINATOR -. lee .-> AG_WORKFLOW_ORCHESTRATOR
+    AG_COORDINATOR -->|IMPLEMENTING| AG_CODER
+    AG_COORDINATOR -->|REVIEWING| AG_CODE_REVIEWER
+    AG_CODER <-->|"fix ↔ re-review (máx 3)"| AG_CODE_REVIEWER
+    AG_COORDINATOR -->|"desde run-sanity"| AG_SANITY_AUDITOR
+    AG_SANITY_AUDITOR -->|paralelo| AG_ARCHITECT
+    AG_SANITY_AUDITOR -->|paralelo| AG_SECURITY_REVIEWER
+    AG_SANITY_AUDITOR -->|paralelo| AG_CODE_REVIEWER
+
+    AG_PLANNER --> ART_TICKETS
+    AG_SANITY_AUDITOR --> ART_SANITY
+    AG_DIAGRAM_DESIGNER --> ART_DIAGRAMS
+
+    class SH_TICKET,SH_PARALLEL,SH_SANITY,SH_DOCS,SK_INICIAR,SK_PROJECT_STATUS,SK_MAPA,SK_SANITY_CHECK,SK_SCRUM,SK_SALIR trigger
+    class AG_ARCHITECT,AG_BACKLOG_MANAGER,AG_COORDINATOR,AG_COST_MONITOR,AG_DATA_ANALYST,AG_DIAGRAM_DESIGNER,AG_EVALUADOR_DOMINIO,AG_GITHUB_SYNC,AG_PLANNER,AG_SECURITY_REVIEWER,AG_TEST_WRITER actionable
+    class AG_CODE_REVIEWER,AG_CODER,AG_SANITY_AUDITOR internal
+    class AG_WORKFLOW_ORCHESTRATOR playbook
+    class ART_TICKETS,ART_SANITY,ART_SESSIONS,ART_DIAGRAMS,ART_HISTORY,ART_CHANGELOG artifact
+    class MAIN main
+

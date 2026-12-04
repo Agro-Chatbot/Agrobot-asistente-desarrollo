@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "M061",
+  "grupo": "P21",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-14T22:10:32.698044+00:00",
+  "duration_s": 3.171,
+  "dry_run": false,
+  "query": "Si cierro el Lote 8a durante 20 días desde hoy, ¿cuántas raciones estimadas voy a acumular según el histórico de este mes en Mis Hijos?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filter_col": "Lote",
+        "filter_val": "8a",
+        "date_from": "2024-07-01",
+        "date_to": "2025-07-31"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nEV total del conjunto: 60.5\nEV/ha promedio ponderado: 2.39\n\nDetalle por lote:\n      ev_soportados  ev_por_ha\nLote                          \n8a        60.450341   2.391818\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M023",
+  "grupo": "P02",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:54:19.704985+00:00",
+  "duration_s": 9.527,
+  "dry_run": false,
+  "query": "¿Cuál es el lote con mayor crecimiento activo este mes con pastura base alfalfa para mandar el rodeo de ordeñe en Banchero?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos puntos que necesito aclarar antes de poder responder:\n\n1. **\"Este mes\"**: La última fecha con datos en el dataset es **2026-08-21**, por lo que \"este mes\" corresponde a **agosto de 2026** (rango: 2026-08-01 → 2026-08-21). ✅ Puedo aplicar ese filtro.\n\n2. **Campo \"Banchero\"**: El dataset **no tiene ningún campo con ese nombre**. Los campos disponibles son:\n> Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI.\n\n¿Podrías indicarme a cuál de estos campos corresponde \"Banchero\"? Una vez que lo confirmes, busco el lote con **Pastura base alfalfa** de mayor tasa de crecimiento en agosto de 2026.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "M074",
+  "grupo": "P30",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Cálculo de Raciones y Dinámica de Carga",
+  "timestamp": "2026-10-29T13:26:49.925483+00:00",
+  "duration_s": 62.518,
+  "dry_run": false,
+  "query": "Comparame las raciones acumuladas por hectárea durante los últimos 25 días entre el Lote 6 A y 16 A (festuca) de El Progreso.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "sum",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "El Progreso"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "6 A",
+              "16 A"
+            ]
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Pastura de festuca",
+              "Pastura de agropiro y festuca"
+            ]
+          }
+        ],
+        "date_from": "2026-07-28",
+        "date_to": "2026-08-21"
+      },
+      "error": "El/los valor(es) 'Pastura de festuca', 'Pastura de agropiro y festuca' no existe(n) en la columna 'Recurso'. Valores disponibles: ['Pastura de agropiro']"
+    },
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "sum",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "El Progreso"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "6 A",
+              "16 A"
+            ]
+          }
+        ],
+        "date_from": "2026-07-28",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Lote\n16 A    67.906882\n6 A     82.216040",
+  "explanation": "**Período analizado:** 2026-07-28 → 2026-08-21 (últimos 25 días, últimas fechas disponibles en el dataset).\n\n**⚠️ Aviso sobre el filtro de festuca:** En el campo **El Progreso**, los lotes 6 A y 16 A no tienen registros de \"Pastura de festuca\" ni \"Pastura de agropiro y festuca\" — el único recurso disponible en ese campo es **Pastura de agropiro**. El gráfico se generó sin filtro de recurso: incluye todos los registros disponibles de ambos lotes.\n\n---\n\n**Resultados (kg MS acumulados/ha en el período):**\n\n| Lote | kg MS/ha acumulado |\n|------|--------------------|\n| **6 A** | **82,2** |\n| 16 A | 67,9 |\n\nEl **Lote 6 A** acumuló aproximadamente un **21% más de kg MS/ha** que el Lote 16 A en los últimos 25 días (≈14,3 kg/ha de diferencia). Esta diferencia es moderada para el período de invierno/salida de invierno y puede reflejar distintas fechas de medición dentro del período, diferencias de implantación o variaciones puntuales de crecimiento. Como caveat: la suma de tasas diarias es una aproximación — si hay fechas sin medición en alguno de los lotes, el acumulado real podría diferir.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P30.json"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "P09",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:46:07.789535+00:00",
+  "duration_s": 4.508,
+  "dry_run": false,
+  "query": "En años secos, ¿qué recurso forrajero mantuvo mejor la producción de materia seca en el campo Miramonte?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Miramonte"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural           18.861355\nPastura consociada      15.832998\nPastura de agropiro     21.344582\nPastura de festuca      26.204333\nPromocion de raigras    25.771499\nVerdeo de avena         33.177585\nVerdeo de invierno      20.919061\nVerdeo de maiz          76.856594\nVerdeo de sorgo         42.758942",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

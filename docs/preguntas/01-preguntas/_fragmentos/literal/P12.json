@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "P12",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:46:57.764536+00:00",
+  "duration_s": 9.494,
+  "dry_run": false,
+  "query": "Comparame la tasa de crecimiento promedio de Bunge contra Don Julio este mes.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "date_from": "2025-07-01",
+        "date_to": "2025-07-31",
+        "filter_col": "Campo",
+        "filter_val": "Bunge"
+      },
+      "error": "El valor 'Bunge' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "No encontré los campos **\"Bunge\"** ni **\"Don Julio\"** en el dataset. Los campos disponibles son:\n\n> *4 Robles, BASARRI, Capandeguy, El Fortin, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS*\n\n¿Podrías verificar los nombres exactos de los campos que querés comparar? Una vez confirmados, hago la comparación de inmediato. 🙂",
+  "status": "no_tool"
+}

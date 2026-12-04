@@ -1,0 +1,32 @@
+# Lista de exclusión para publicar el proceso (no la solución) en
+# Agro-Chatbot/Agrobot-asistente-desarrollo. Uso:
+#   rsync -a --delete --exclude-from=export/Agrobot-asistente-desarrollo/EXCLUDE ./ ../Agrobot-asistente-desarrollo/
+# solución
+/src/
+/app.py
+/static/
+/.streamlit/
+/pyproject.toml
+/requirements.txt
+/tests/
+# datos y runtime
+/data/
+/knowledge/
+/docs/eda/
+/mlflow.db
+/mlartifacts/
+/output/
+/history/
+/export/AgroBot-Hank/
+# locales
+.git/
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+/.locks/
+/.toolkit-bak/
+.claude/settings.local.json
+*.bak

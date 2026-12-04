@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M068",
+  "grupo": "P24",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-14T22:11:52.488360+00:00",
+  "duration_s": 3.871,
+  "dry_run": false,
+  "query": "¿Qué lotes de Campo natural están creciendo por debajo del promedio del campo SAN JOSÉ y necesitan descanso?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "SAN JOSÉ"
+      }
+    }
+  ],
+  "summary": "Lote\nLT 1        21.038008\nLT 10       18.585816\nLT 11       20.231154\nLT 12       21.031125\nLT 13       20.481592\nLT 2 Y 3    21.064142\nLT 4        17.530793\nLT 5        16.787957\nLT 6        16.298854\nLT 7        16.311979\nLT 8        17.699656\nLT 9        17.389148",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

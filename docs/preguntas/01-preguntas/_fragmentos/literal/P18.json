@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "P18",
+  "variant": "literal",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:51:17.740236+00:00",
+  "duration_s": 16.688,
+  "dry_run": false,
+  "query": "¿A partir de cuántos milímetros de lluvia en el mes empiezo a ver un salto en la tasa de crecimiento del Lote 14agropiro de Mis Hijos?",
+  "calls": [
+    {
+      "name": "scatter_plot",
+      "input": {
+        "x": "Kg MS ha/día",
+        "y": "Kg MS ha/día",
+        "filter_col": "Lote",
+        "filter_val": "14agropiro"
+      }
+    }
+  ],
+  "summary": "n=254, correlación(Kg MS ha/día, Kg MS ha/día)=1.000",
+  "explanation": "Lamentablemente, **el dataset no contiene una columna de precipitaciones (mm de lluvia)**. Solo cuenta con estas variables:\n\n| Columna | Tipo |\n|---|---|\n| Fecha | categórica |\n| Campo, Lote, Recurso | categóricas |\n| **Kg MS ha/día** | numérica |\n| Superficie ha | numérica |\n| Año, Estación | derivadas |\n\n---\n\n### ¿Qué podés hacer con los datos disponibles?\n\nLo que **sí puedo mostrarte** es la **tasa de crecimiento del Lote 14agropiro a lo largo del tiempo y por estación**, lo que te da una señal indirecta de cuándo \"salta\" la producción (que suele correlacionar con las lluvias primaverales/otoñales):\n\n- 📊 **Evolución mensual/estacional de Kg MS ha/día** para el Lote 14agropiro de Mis Hijos\n- 📈 Comparación entre estaciones para detectar en qué período ocurre el mayor salto\n\n### Para cruzar con precipitaciones necesitarías:\n- Incorporar al dataset los registros de lluvia mensual (INTA, SMN, sensor del campo)\n- Luego sí podríamos hacer una **correlación lluvia vs. tasa de crecimiento**\n\n---\n\n¿Querés que genere el gráfico de evolución estacional del Lote 14agropiro para identificar visualmente en qué período se produce el salto? 🌱",
+  "status": "ok"
+}

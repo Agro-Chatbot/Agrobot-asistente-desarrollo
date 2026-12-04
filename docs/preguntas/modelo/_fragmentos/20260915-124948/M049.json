@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M049",
+  "grupo": "P15",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:59:26.448838+00:00",
+  "duration_s": 10.149,
+  "dry_run": false,
+  "query": "¿Cómo varió la producción de raciones por hectárea entre La Paz y La Loma en los últimos 3 años?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Antes de graficar, necesito aclararte dos puntos:\n\n1. **\"Producción de raciones por hectárea\"** no es una columna directa del dataset. La variable disponible más cercana es **Kg MS ha/día** (tasa de crecimiento de materia seca por hectárea y por día), que es la base para estimar raciones.\n\n2. **Los campos \"La Paz\" y \"La Loma\"** — revisando el esquema, los valores disponibles en la columna `Campo` son los siguientes:\n\n> Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI\n\n**Ninguno de los dos campos mencionados (\"La Paz\" y \"La Loma\") aparece en el dataset.** ¿Podrías verificar los nombres exactos? Quizás correspondan a alguno de los campos listados arriba, o puede tratarse de lotes dentro de un campo.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

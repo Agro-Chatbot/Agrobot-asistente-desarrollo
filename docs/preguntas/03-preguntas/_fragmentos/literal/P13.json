@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "P13",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:18:05.400093+00:00",
+  "duration_s": 28.885,
+  "dry_run": false,
+  "query": "¿En cuál de los dos campos impactó más la falta de lluvias del último trimestre (La cabrera o La escondida?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Precipitación mm",
+        "agg": "sum",
+        "dataset": "precipitaciones",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "La Cabrera",
+              "La Escondida"
+            ]
+          }
+        ],
+        "date_from": "2026-05-26",
+        "date_to": "2026-08-26",
+        "reference_line": "mean"
+      }
+    }
+  ],
+  "summary": "Campo\nLa Cabrera      226.216337\nLa Escondida    170.953892\n\nLínea de referencia (promedio): 198.6\nPor encima del promedio: La Cabrera\nPor debajo del promedio: La Escondida",
+  "explanation": "## Lluvias en el último trimestre (26 may – 26 ago 2026)\n\nEl gráfico muestra el acumulado de precipitaciones en los últimos tres meses para ambos campos:\n\n| Campo | mm acumulados |\n|---|---|\n| **La Escondida** | **170,9 mm** |\n| La Cabrera | 226,2 mm |\n\n**La Escondida fue el campo más afectado por la falta de lluvias**, acumulando ~55 mm menos que La Cabrera en el período — un 24% por debajo. Ambos campos están en pleno otoño-invierno (el trimestre más seco del año en la región), pero La Escondida quedó notablemente por debajo del promedio conjunto (198,6 mm).\n\n> ⚠️ **Dos aclaraciones importantes:**\n> - El período \"último trimestre\" se resolvió contra la última fecha disponible del dataset: **2026-05-26 → 2026-08-26** (año parcial).\n> - Este gráfico muestra *cuál campo llovió menos*, pero **no confirma en sí mismo si esa lluvia es anómala** respecto a años anteriores. Para eso habría que comparar con el histórico del mismo trimestre. ¿Querés que lo haga?",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

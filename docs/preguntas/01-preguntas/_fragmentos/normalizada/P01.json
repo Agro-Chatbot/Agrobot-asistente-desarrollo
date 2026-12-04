@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P01",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:41:34.755449+00:00",
+  "duration_s": 11.521,
+  "dry_run": false,
+  "query": "¿Qué diferencia de tasa de crecimiento tengo el 2026-08-21 entre el Lote 4 y el Lote 8 del campo Montenegro?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Montenegro",
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Lote\n1              32.547923\n10             20.068091\n11             26.769402\n12b            14.767267\n13             16.692626\n14             17.456317\n15a            27.288777\n15b            25.494800\n15c            23.456927\n16bajo          9.942709\n17             16.081114\n19bajo         23.184526\n2              29.066969\n20             28.430579\n21             35.196959\n22             21.985993\n23             17.840243\n24bajos        14.076081\n24c            20.491861\n24festupiro    25.878757\n27dc           34.019941\n3              32.402531\n4              17.057964\n5              24.269046\n6              15.540823\n7              19.139128\n8              12.543015\n9              22.496015\nA               0.000000\nB              14.620999\nC              14.667191\nDL1            20.351559\nDL2            13.324082\nDL3            10.482643\nDL4             8.555840\nDbajo          45.865930\nDloma          43.446098\nbajos 27-28    15.735305",
+  "explanation": "Para el **21 de agosto de 2026** en el campo **Montenegro**, los datos muestran lo siguiente:\n\n| Lote | Tasa de crecimiento (Kg MS ha/día) |\n|------|-----------------------------------|\n| **Lote 4** | 17.06 kg MS/ha/día |\n| **Lote 8** | 12.54 kg MS/ha/día |\n| **Diferencia** | **4.51 kg MS/ha/día** |\n\n### 📊 Interpretación\n\n- El **Lote 4 supera al Lote 8 en un 36%** aproximadamente en términos de tasa de crecimiento para esa fecha.\n- Siendo invierno (agosto), ambas tasas son relativamente bajas, lo cual es esperable para la estación.\n- Una diferencia de ~4.5 kg MS/ha/día puede ser significativa en términos de disponibilidad forrajera, especialmente si los lotes tienen superficies considerables.\n\n> ⚠️ **Nota**: los valores mostrados corresponden al promedio de registros disponibles para esa fecha exacta. Si hay un único registro por lote en esa fecha, el valor es directo; si hay varios, es el promedio de ese día.",
+  "status": "ok"
+}

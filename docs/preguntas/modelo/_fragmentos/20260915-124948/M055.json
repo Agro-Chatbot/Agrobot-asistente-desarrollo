@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M055",
+  "grupo": "P18",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:00:51.834565+00:00",
+  "duration_s": 8.964,
+  "dry_run": false,
+  "query": "¿A partir de cuántos milímetros de lluvia en el mes empiezo a ver un salto en la tasa de crecimiento del Lote 14agropiro de Mis Hijos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no contiene datos de lluvia ni precipitaciones** (en mm ni en ninguna otra unidad). No hay ninguna columna climática disponible: ni directa (lluvia, temperatura) ni derivada.\n\nPor lo tanto, no es posible responder la pregunta tal como está formulada, ya que el núcleo de la consulta es la relación lluvia → tasa de crecimiento, y uno de los dos términos no existe en los datos.\n\n---\n\n**Lo que sí puedo mostrarte con los datos disponibles:**\n\n- 📈 **Evolución temporal de la tasa de crecimiento** del Lote 14agropiro (si existe en el dataset), para que veas visualmente los saltos o picos sin asociarlos a lluvia.\n- 📊 **Comparación estacional** de la tasa de crecimiento de ese lote (primavera vs. otoño vs. invierno vs. verano), que suele correlacionar con el régimen de lluvias pero sin cuantificarlo.\n- 📅 **Comparación entre años** para ver si hay campañas con tasas notablemente más altas o más bajas.\n\n¿Querés que arme alguno de estos análisis? También podés cruzar los resultados con tus propios registros de lluvia por fuera de esta herramienta.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

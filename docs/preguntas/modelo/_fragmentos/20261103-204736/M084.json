@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M084",
+  "grupo": "P40",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Interacción con el Clima y Precipitaciones",
+  "timestamp": "2026-11-03T23:46:25.516328+00:00",
+  "duration_s": 25.793,
+  "dry_run": false,
+  "query": "Si el pronóstico da 50 mm para este mes, ¿qué crecimiento de pasto puedo esperar en las pasturas?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay tres limitaciones importantes que debo declarar antes de ofrecer cualquier gráfico:\n\n---\n\n### 1. 📅 \"Este mes\" (noviembre 2026) no tiene datos cargados\n\nLa última fecha con datos es **2026-08-21** en `tasas` y **2026-08-26** en `precipitaciones`. Noviembre 2026 está fuera del rango disponible, así que no hay registros con los que comparar el pronóstico.\n\n---\n\n### 2. ❌ No existe tool de cruce entre los dos datasets\n\nNo puedo correlacionar directamente \"X mm de lluvia → Y kg MS/ha/día\" en una sola consulta. Los datasets `tasas` y `precipitaciones` son independientes: puedo graficarte uno y otro por separado, pero no establecer una función de predicción entre ellos.\n\n---\n\n### 3. 🌡️ La temperatura no existe en ningún dataset\n\nEl crecimiento de las pasturas en primavera depende **tanto de la lluvia como de la temperatura** (y de la radiación solar). Sin datos de temperatura, cualquier estimación basada solo en mm de lluvia estaría incompleta y sería potencialmente engañosa.\n\n---\n\n### ¿Qué sí puedo hacer?\n\nTe puedo mostrar el **comportamiento histórico de las tasas de crecimiento de pasturas implantadas en noviembre** (primavera), como referencia del rango esperable para esta época del año, y por separado la **lluvia histórica de noviembre** para que veas si 50 mm está por encima o por debajo de lo típico. Eso no es una predicción, pero te da contexto.\n\n¿Querés que arme esos dos gráficos? ¿Y te referís a algún campo o conjunto de campos en particular?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P40.json"
+}

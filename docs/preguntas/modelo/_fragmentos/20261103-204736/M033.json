@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "M033",
+  "grupo": "P07",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-11-03T23:13:11.773987+00:00",
+  "duration_s": 33.706,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la alfalfa comparada con la festuca este mes?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": [
+              "Pastura base alfalfa",
+              "Pastura de festuca",
+              "Pastura de agropiro y festuca"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "Pastura base alfalfa    15.47  (n=105, n_no_nulo=49)\nPastura de agropiro y festuca    17.21  (n=90, n_no_nulo=56)\nPastura de festuca    25.48  (n=220, n_no_nulo=107)",
+  "explanation": "## Tasa de crecimiento: Alfalfa vs. Festuca — agosto 2026 (1 al 21)\n\n> **Período efectivo:** 2026-08-01 → 2026-08-21 (última fecha con datos en `tasas`). Agosto 2026 es un mes parcial.\n\n### Resultados\n\n| Recurso | Kg MS ha/día | Registros con valor |\n|---|---|---|\n| Pastura base alfalfa | **15,5** | 49/105 |\n| Pastura de agropiro y festuca | **17,2** | 56/90 |\n| Pastura de festuca (pura) | **25,5** | 107/220 |\n\n---\n\nLa **festuca pura** lidera claramente con 25,5 kg MS ha/día, casi el doble que la alfalfa (15,5 kg MS ha/día) en este período. Esto es esperable en la **salida del invierno**: las gramíneas de estación fría como festuca tienen su pico de actividad en agosto–septiembre, mientras que la alfalfa recién empieza a despertar. Vale aclarar que en todos los recursos **menos del 50–62% de los registros tienen valor cargado** (ej. alfalfa: solo 49 de 105 con dato), lo que añade incertidumbre a los promedios — especialmente el de alfalfa, que tiene el respaldo muestral más bajo. Si querés una comparación más robusta, podría convenir ampliar el rango al mes completo o a la estación \"Invierno\".",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P07.json"
+}

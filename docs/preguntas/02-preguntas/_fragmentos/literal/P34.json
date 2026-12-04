@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "P34",
+  "variant": "literal",
+  "categoria": "Monitoreo y Comparativa de Tasa de Crecimiento",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:29:34.213097+00:00",
+  "duration_s": 25.862,
+  "dry_run": false,
+  "query": "¿Qué lote es el que está creciendo más rápido esta semana en Ronald?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "order": "desc",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Ronald"
+          }
+        ],
+        "date_from": "2026-08-15",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "1 Avenida    37.2  (n=2, n_no_nulo=1)\n1 Canal    sin datos  (n=0, n_no_nulo=0)\n1 Loma    37.15  (n=2, n_no_nulo=1)\n1 Molino    18.65  (n=2, n_no_nulo=1)\n10 Loma    10.63  (n=2, n_no_nulo=1)\n10/11    sin datos  (n=0, n_no_nulo=0)\n10/Vecino    sin datos  (n=0, n_no_nulo=0)\n11 Bajo    sin datos  (n=0, n_no_nulo=0)\n11 Fondo    sin datos  (n=0, n_no_nulo=0)\n11 Laguna    10.74  (n=2, n_no_nulo=1)\n12    15.86  (n=2, n_no_nulo=1)\n12 Bajo    sin datos  (n=0, n_no_nulo=0)\n12 Laguna    sin datos  (n=0, n_no_nulo=0)\n12 Molino    sin datos  (n=0, n_no_nulo=0)\n12/4LM    sin datos  (n=0, n_no_nulo=0)\n12Loma    30.72  (n=2, n_no_nulo=1)\n13 Agricola    22.24  (n=2, n_no_nulo=1)\n13 Bajo    23.66  (n=2, n_no_nulo=1)\n13 Ganadero    28.86  (n=2, n_no_nulo=1)\n13 Molino    sin datos  (n=0, n_no_nulo=0)\n14 Calle    21.54  (n=2, n_no_nulo=1)\n14 Promo    22.78  (n=2, n_no_nulo=1)\n14/13    19.42  (n=2, n_no_nulo=1)\n14/16    16.34  (n=2, n_no_nulo=1)\n14/8 Promo    21.4  (n=4, n_no_nulo=2)\n15 Bajo    sin datos  (n=0, n_no_nulo=0)\n15/16    18.1  (n=4, n_no_nulo=2)\n16 Medio    60.15  (n=2, n_no_nulo=1)\n16 Molino    37.37  (n=2, n_no_nulo=1)\n16/15    34.1  (n=4, n_no_nulo=2)\n18 Canal    sin datos  (n=0, n_no_nulo=0)\n18 Natural    sin datos  (n=0, n_no_nulo=0)\n18/15    36.94  (n=2, n_no_nulo=1)\n19 A    sin datos  (n=0, n_no_nulo=0)\n19 Calle    sin datos  (n=0, n_no_nulo=0)\n19 Medio    sin datos  (n=0, n_no_nulo=0)\n1LM Calle    18.08  (n=4, n_no_nulo=2)\n1LM Monte    36.19  (n=2, n_no_nulo=1)\n2    22.65  (n=2, n_no_nulo=1)\n20 Calle    29.17  (n=2, n_no_nulo=1)\n20 Molino    sin datos  (n=0, n_no_nulo=0)\n2LM Bajo    20.28  (n=2, n_no_nulo=1)\n2LM Molino    31.3  (n=2, n_no_nulo=1)\n2LM Monte    sin datos  (n=0, n_no_nulo=0)\n2LM Rincon    sin datos  (n=0, n_no_nulo=0)\n3    21.16  (n=2, n_no_nulo=1)\n3 Calle    sin datos  (n=0, n_no_nulo=0)\n3/16    37.03  (n=4, n_no_nulo=2)\n3/4    sin datos  (n=0, n_no_nulo=0)\n3/4y7    20.74  (n=2, n_no_nulo=2)\n3LM Agricola    17.9  (n=2, n_no_nulo=1)\n3LM Bajo    22.52  (n=2, n_no_nulo=1)\n3LM Molino    19.82  (n=2, n_no_nulo=1)\n3LM/4    23.15  (n=4, n_no_nulo=2)\n3LM/4y13    sin datos  (n=0, n_no_nulo=0)\n4 A    35.85  (n=2, n_no_nulo=2)\n4 B    20.09  (n=2, n_no_nulo=2)\n4 C    40.12  (n=2, n_no_nulo=1)\n4LM Medio    13.94  (n=2, n_no_nulo=1)\n4LM/12    16.83  (n=2, n_no_nulo=1)\n4LM/3    18.85  (n=2, n_no_nulo=1)\n5 A    52.78  (n=2, n_no_nulo=1)\n5 Laguna    20.64  (n=2, n_no_nulo=1)\n5 Medio    26.99  (n=2, n_no_nulo=1)\n5 Molino    19.97  (n=2, n_no_nulo=1)\n5 Monte    36.3  (n=2, n_no_nulo=1)\n5/Maruja    39.12  (n=2, n_no_nulo=1)\n5LM Bajo    10.21  (n=2, n_no_nulo=1)\n6 Bajo    13.92  (n=2, n_no_nulo=1)\n6 Laguna    7.626  (n=2, n_no_nulo=1)\n6 Laguna Grande    12.75  (n=2, n_no_nulo=1)\n6 Loma    0  (n=4, n_no_nulo=2)\n6 Medio    29.92  (n=2, n_no_nulo=1)\n6 Molino    23.61  (n=2, n_no_nulo=1)\n6 Molino b    23.24  (n=2, n_no_nulo=1)\n7 Bajo    7.61  (n=2, n_no_nulo=1)\n7 Ensenada    19.01  (n=2, n_no_nulo=1)\n7 Loma    20.18  (n=2, n_no_nulo=1)\n7 Medio    sin datos  (n=0, n_no_nulo=0)\n7 Molino    24.02  (n=2, n_no_nulo=1)\n7 RG    sin datos  (n=0, n_no_nulo=0)\n7/8    sin datos  (n=0, n_no_nulo=0)\n8 Ensenada    23.3  (n=6, n_no_nulo=3)\n8/14    27.77  (n=2, n_no_nulo=1)\n8/7    24.67  (n=2, n_no_nulo=1)\n9 Bajo    17.03  (n=2, n_no_nulo=1)\n9 Laguna    sin datos  (n=0, n_no_nulo=0)\n9 Loma A    14.19  (n=2, n_no_nulo=1)\n9 Loma B    36.28  (n=2, n_no_nulo=1)\nLote 11/10    9.183  (n=2, n_no_nulo=1)\nLote 8/7    30.35  (n=2, n_no_nulo=1)\nLote 9/14  Promo    20.9  (n=2, n_no_nulo=1)",
+  "explanation": "## Lote con mayor crecimiento esta semana en Ronald\n\n**\"Esta semana\"** se resolvió como **2026-08-15 → 2026-08-21** (última semana con datos en el dataset, mitad de agosto de 2026 — salida del invierno en hemisferio sur).\n\n---\n\n### 🏆 Ranking de los lotes más activos\n\n| Puesto | Lote | Kg MS ha/día |\n|--------|------|--------------|\n| 1° | **16 Medio** | **60,15** |\n| 2° | **5 A** | 52,78 |\n| 3° | **4 C** | 40,12 |\n| 4° | **5/Maruja** | 39,12 |\n| 5° | **16 Molino** | 37,37 |\n\n---\n\n### Interpretación\n\nEl lote **16 Medio** lidera con **60 kg MS/ha/día**, casi el doble que el segundo (5 A con ~53 kg MS/ha/día). Ambos destacan notablemente sobre la mayoría del campo, que en esta semana ronda entre 15 y 37 kg MS/ha/día.\n\n### ⚠️ Salvedad importante\n\nTodos los valores se apoyan en **n=1 medición efectiva** por lote en esa ventana de 7 días — es decir, cada promedio refleja un único registro no nulo. Esto limita la confianza estadística: un valor puntual puede no ser representativo si hay variabilidad intraperiodo. Confirmá con la próxima medición antes de tomar decisiones de manejo sobre 16 Medio o 5 A.\n\nAdemás, varios lotes aparecen **sin datos** en esta semana (ej: 1 Canal, 11 Bajo, 19 A, etc.) — no están ausentes del campo, simplemente no tienen registro en ese período.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

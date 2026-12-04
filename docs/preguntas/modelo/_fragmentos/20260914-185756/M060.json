@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M060",
+  "grupo": "P20",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-14T22:10:29.116976+00:00",
+  "duration_s": 3.58,
+  "dry_run": false,
+  "query": "¿Qué campo respondió mejor a la salida del invierno en los años fríos?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Estacion",
+        "filter_val": "Primavera"
+      }
+    }
+  ],
+  "summary": "Campo\n4 Robles               44.896909\nBASARRI                20.273803\nCapandeguy             30.506450\nEl Fortin              48.904154\nEl Puesto              26.183200\nEl Recuerdo            30.196810\nLA CELINA              16.734119\nLA FRANCIA             38.036640\nLA JULI                20.177735\nLA NICOLASA            20.794003\nLA TIGRA               23.540056\nLOS TOJOS              17.461614\nLa Candelaria          21.350959\nLa Higuera             21.066770\nLa Oración             20.332942\nLa Verónica            30.780478\nLos Ombues             41.112012\nMiramonte              29.367264\nMontenegro             29.251629\nPichi Hue              28.536501\nQuinigua               19.641151\nRINCON DEL 18          25.159433\nSAN BENITO             22.211613\nSAN JOSÉ               23.367540\nSAN MIGUEL             22.371674\nSANTA ADELA            27.832782\nSANTA ROSA DE TRINO    24.386312\nSan Luis               30.473256\nSanta Maria            23.081837\nShaw                   37.603614\nTRES MARÍAS            28.449629",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

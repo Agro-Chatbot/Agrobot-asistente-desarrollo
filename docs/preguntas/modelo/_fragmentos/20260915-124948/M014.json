@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M014",
+  "grupo": "E14",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "D. Soporte animal",
+  "timestamp": "2026-09-15T15:52:46.211176+00:00",
+  "duration_s": 4.875,
+  "dry_run": false,
+  "query": "¿Cuántos animales puede soportar el lote X en este período?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Necesito dos datos antes de poder calcular el soporte animal:\n\n1. **¿Qué lote?** Mencionás \"lote X\" — ¿cuál es el nombre o número exacto del lote que querés consultar? (por ejemplo: \"Lote 1\", \"Lote 5\", \"1bajo\", etc.)\n\n2. **¿Qué período?** ¿A qué rango de fechas te referís con \"este período\"? Podés indicarlo como:\n   - Un rango de fechas (ej: \"enero a marzo 2025\")\n   - Una estación (ej: \"este invierno\", \"primavera 2024\")\n   - Un año completo (ej: \"2024\")\n\nCon esos datos te calculo la estimación de carga animal soportable.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

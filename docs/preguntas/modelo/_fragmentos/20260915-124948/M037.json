@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M037",
+  "grupo": "P09",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:56:56.848438+00:00",
+  "duration_s": 9.831,
+  "dry_run": false,
+  "query": "En años secos, ¿qué recurso forrajero mantuvo mejor la producción de materia seca en Carro Quemado?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos limitaciones importantes que debo declarar antes de responder:\n\n1. **Variables climáticas ausentes:** el dataset **no tiene columnas de lluvia, precipitación ni temperatura**, por lo que no es posible identificar cuáles fueron \"años secos\" a partir de los datos disponibles. No existe un proxy válido para inferirlo desde la tasa de crecimiento (una caída podría deberse a múltiples factores). Si tenés información externa sobre qué años fueron secos en tu zona, puedo filtrar por esos años específicos.\n\n2. **Campo \"Carro Quemado\" no identificado:** los campos disponibles en el dataset son los listados en el esquema (Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, etc.). **\"Carro Quemado\" no figura entre ellos.** Podría tratarse de un nombre alternativo o no estar cargado en este dataset.\n\n---\n\n**¿Qué puedo hacer en cambio?**\n\n- Si me indicás **qué años considerás secos** (por ejemplo, 2022 y 2023), puedo mostrarte la producción de MS por recurso forrajero en esos años para cualquiera de los campos disponibles.\n- Si \"Carro Quemado\" corresponde a otro nombre en el dataset, indicámelo y filtro por ese campo.\n- También puedo mostrarte la **evolución anual de la tasa de crecimiento por recurso** para todos los campos o uno en particular, y que vos identifiques visualmente los años de menor producción.\n\n¿Cómo querés proceder?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

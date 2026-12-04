@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "M030",
+  "grupo": "P05",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-14T22:06:27.704847+00:00",
+  "duration_s": 9.776,
+  "dry_run": false,
+  "query": "Decime cuáles son los 3 lotes con menor tasa de crecimiento entre el 1 y el 21 de agosto de 2026 para el campo El Puesto.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "El Puesto",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Lote\n10 Vecino Medio    13.305009\n10 Vecino Norte    18.677174\n10 Vecino Sur      14.435002\n11 Medio           16.582845\n11 Norte           25.147671\n11 Sur             14.610562\n5 Loma             31.251741\n5 Natural           6.837441\n6 Calle Norte       8.273599\n6 Calle Sur         7.155537\n6 Medio Norte      12.214726\n6 Medio Sur         7.876750\n6 Molino Norte     11.652166\n6 Molino Sur       25.904674\n7 Medio Norte      12.761422\n7 Medio Sur         9.177342\n7 Molino Norte     25.888083\n7 Molino Sur       20.555280\n7 Vecino Norte      9.799554\n7 Vecino Sur       10.401595\n8 Bajo              9.416977\n8 Monte            20.601927\n8 Vecino Norte     26.316397\n8 Vecino Sur       16.127903\n9 Manga            13.419392\n9 Medio            10.374618\n9 Vecino           12.108845",
+  "explanation": "Aquí están los **3 lotes con menor tasa de crecimiento** en el campo **El Puesto** entre el 1 y el 21 de agosto de 2026:\n\n| # | Lote | Tasa media (Kg MS ha/día) |\n|---|------|--------------------------|\n| 🥉 3° | **6 Calle Sur** | 7.16 |\n| 🥈 2° | **6 Medio Sur** | 7.88 |\n| 🥇 1° (menor) | **5 Natural** | **6.84** |\n\n---\n\n### Observaciones clave:\n- **5 Natural** es el lote con la tasa más baja de todo el campo, con apenas **6.84 kg MS ha/día**, probablemente asociado a recursos de campo natural o pasturas con baja respuesta invernal.\n- Los lotes **6 Calle Sur** y **6 Medio Sur** también muestran valores muy bajos y pertenecen todos al sector \"6\", lo que sugiere una **zona del campo con menor productividad** en este período.\n- En contraste, lotes como **5 Loma** (31.25) y **8 Vecino Norte** (26.32) muestran tasas 3-4 veces superiores, marcando una gran variabilidad interna en el campo durante el invierno.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

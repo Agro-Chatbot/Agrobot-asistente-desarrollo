@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "P16",
+  "variant": "normalizada",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:49:54.416775+00:00",
+  "duration_s": 5.059,
+  "dry_run": false,
+  "query": "¿Cómo se compara el crecimiento de agosto de 2026 con agosto de 2022 (año seco de referencia) para el grupo de campos?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "Campo\n4 Robles               21.776464\nBASARRI                19.821824\nCapandeguy             32.590881\nEl Fortin              15.888229\nEl Puesto              15.217564\nEl Recuerdo            28.656255\nGRECIETTE              14.828521\nLA CELINA               7.058224\nLA FRANCIA             27.160903\nLA JULI                12.990566\nLA NICOLASA             8.572773\nLA TIGRA               10.857202\nLOS TOJOS              11.731412\nLa Candelaria          15.731785\nLa Higuera             12.703284\nLa Oración             14.927455\nLa Verónica            31.957200\nLos Ombues             31.163009\nMiramonte              27.671515\nMontenegro             23.969022\nPichi Hue              27.492972\nQuinigua               13.420961\nRINCON DEL 18          16.828153\nSAN BENITO             19.916885\nSAN JOSÉ               15.419631\nSAN MIGUEL             15.930171\nSANTA ADELA            15.904566\nSANTA ROSA DE TRINO    11.342853\nSan Luis               11.056588\nSanta Maria            15.295614\nShaw                   14.449567\nTRES MARÍAS            13.484105",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M045",
+  "grupo": "P13",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-09-15T15:58:38.256996+00:00",
+  "duration_s": 12.53,
+  "dry_run": false,
+  "query": "¿En cuál de los dos campos impactó más la falta de lluvias del último trimestre (La cabrera o La escondida?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene columnas de lluvia ni precipitación**, por lo que no puedo medir el impacto de la falta de lluvias de forma directa.\n\nAdemás, antes de avanzar, debo señalar un punto adicional:\n\n> Los campos **\"La Cabrera\"** y **\"La Escondida\"** **no figuran en el listado de campos del dataset**. Los campos disponibles son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI.\n\n---\n\n**Lo que sí puedo hacer:**\n\nSi me confirmás los nombres exactos de los campos que querés comparar (o si algunos de los listados arriba corresponden a los que buscás), puedo mostrarte la **evolución de la tasa de crecimiento de materia seca (Kg MS ha/día)** en el último trimestre para ambos campos. Una caída marcada en ese indicador puede ser un indicio —aunque no una prueba directa— de estrés hídrico, siempre tomándolo como contexto que vos como productor/asesor podés validar con datos climáticos externos.\n\n¿Querés que lo haga con algún par de campos de la lista?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

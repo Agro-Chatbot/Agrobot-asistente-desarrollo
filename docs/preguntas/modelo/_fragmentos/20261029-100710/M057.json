@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "M057",
+  "grupo": "P19",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-10-29T13:16:28.543132+00:00",
+  "duration_s": 59.65,
+  "dry_run": false,
+  "query": "Comparame la producción del Lote 20b en este verano contra el verano del año pasado en Mis Hijos.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Mis Hijos"
+          },
+          {
+            "col": "Lote",
+            "vals": "20b"
+          },
+          {
+            "col": "Estacion",
+            "vals": "Verano"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": "2025    19.41  (n=18, n_no_nulo=13)\n2026    14.3  (n=16, n_no_nulo=14)",
+  "explanation": "## Lote 20b — Verano 2025 vs. 2026 | Campo Mis Hijos\n\nEl gráfico compara la tasa media de crecimiento del lote durante los veranos de los años calendario **2025** (enero–febrero 2025) y **2026** (enero–febrero 2026), que corresponden a los dos veranos más recientes con datos.\n\n**Insight principal:** El rendimiento bajó de **19,4 a 14,3 kg MS ha/día**, una caída de aproximadamente **26%** entre un verano y el otro. Hay que tomar el dato con cierta cautela: en el verano 2025, solo 13 de los 18 registros tenían valor cargado (5 sin dato), y en 2026, 14 de 16. Esa falta de cobertura puede afectar los promedios. \n\n**Salvedad metodológica:** La columna `Anio` es año calendario (enero–diciembre), por lo que cada \"verano\" aquí agrupa enero y febrero de ese año — diciembre del año anterior queda en el año previo y no se sumó a este cálculo. Si querés una comparación que incluya diciembre, lo puedo hacer con rangos de fecha explícitos.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P19.json"
+}

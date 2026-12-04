@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "P03",
+  "variant": "literal",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:08:13.514727+00:00",
+  "duration_s": 24.919,
+  "dry_run": false,
+  "query": "Comparame la producción histórica del Lote 3c contra el Lote 4b durante la primavera en La Armonia.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "group_by": "Lote",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "La Armonia"
+          },
+          {
+            "col": "Estacion",
+            "vals": "Primavera"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "3c",
+              "4b"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "summary": "-- Lote=3c --\n2019    14.31  (n=18, n_no_nulo=13)\n2020    20.61  (n=19, n_no_nulo=12)\n2021    26.09  (n=19, n_no_nulo=16)\n2022    10.16  (n=19, n_no_nulo=13)\n2023    29.95  (n=19, n_no_nulo=13)\n2024    29.78  (n=18, n_no_nulo=12)\n2025    39.7  (n=20, n_no_nulo=14)\n-- Lote=4b --\n2019    11.49  (n=18, n_no_nulo=13)\n2020    20.84  (n=19, n_no_nulo=11)\n2021    23.98  (n=19, n_no_nulo=16)\n2022    12.38  (n=19, n_no_nulo=12)\n2023    30.92  (n=19, n_no_nulo=13)\n2024    23.3  (n=18, n_no_nulo=11)\n2025    43.15  (n=20, n_no_nulo=12)",
+  "explanation": "## Producción primaveral: Lote 3c vs. Lote 4b — La Armonia\n\nAmbos lotes muestran una **trayectoria muy similar a lo largo del período 2019–2025**: caen pronunciadamente en 2022 (3c: 10,2 kg MS/ha·día; 4b: 12,4 kg MS/ha·día, el piso histórico de la serie) y alcanzan su **pico en 2025** (3c: 39,7; 4b: 43,2). La divergencia más notoria ocurre en **2024**, donde el Lote 3c superó al 4b por ~6,5 kg MS/ha·día, mientras que en el resto de los años las diferencias son menores a 3 unidades.\n\nEn términos globales, **ninguno de los dos lotes domina consistentemente al otro**: compiten cabeza a cabeza y responden de forma muy parecida a los años \"buenos\" y \"malos\" de primavera.\n\n### ⚠️ Salvedad muestral\nEn todos los años, el `n_no_nulo` representa **solo el 60–80 % de los registros** del grupo (ej. 2025: n=20 pero n_no_nulo=14 en 3c y 12 en 4b), lo que indica que entre 30 y 40 % de las observaciones no tienen valor cargado para `Kg MS ha/día`. Los promedios son orientativos pero podrían ajustarse si esos registros faltantes fueran completados.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

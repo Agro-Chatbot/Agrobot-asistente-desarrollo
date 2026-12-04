@@ -1,0 +1,40 @@
+{
+  "env": {
+    "PROJECT_SLUG": "chatbot",
+    "PROJECT_ROOT": "",
+    "SESSIONS_DIR": "docs/sessions",
+    "SESSIONS_INDEX": "docs/sessions.md",
+    "TZ_OFFSET_HOURS": "-3",
+    "TZ_LABEL": "ART",
+    "GITHUB_ENABLED": "false",
+    "GITHUB_REPO": "LichiReinoso/AgroBot-Hank",
+    "GIT_DEFAULT_BRANCH": "main",
+    "TICKET_PREFIX": "HANK"
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/close_session.py\""
+          },
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/extract_usage.py\""
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/close_session.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

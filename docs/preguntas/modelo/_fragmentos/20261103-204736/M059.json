@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M059",
+  "grupo": "P20",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-11-03T23:28:38.296182+00:00",
+  "duration_s": 16.379,
+  "dry_run": false,
+  "query": "¿Qué campo respondió mejor a la salida del invierno en los años fríos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "La pregunta tiene dos partes que puedo responder de distinta manera:\n\n**✅ \"Salida del invierno\"** → la traduzco al rango 01-ago al 30-sep de cada año: eso sí puedo graficarlo.\n\n**❌ \"Años fríos\"** → **no hay datos de temperatura en ningún dataset** (ni mínima, ni máxima, ni índice de frío). No puedo identificar cuáles años fueron fríos, ni usar un proxy sin que sea engañoso.\n\n---\n\n### ¿Qué te puedo ofrecer en cambio?\n\n**Opción A — Comparar todos los años en la salida del invierno**\nBar chart con `x=Campo`, `group_by=Anio`, `date_from=08-01` a `date_to=09-30` de cada año, para que veas qué campos crecieron más en ese período en cada campaña. Vos sabés cuáles años considerás \"fríos\" y podés leer los datos correspondientes.\n\n**Opción B — Usar lluvia como indicador de años secos/húmedos (no de frío)**\nPuedo mostrarte la lluvia acumulada en ago–sep por año (dataset `precipitaciones`), pero eso no es equivalente a \"años fríos\": seco ≠ frío.\n\n**Opción C — Que me indiques qué años considerás \"fríos\"**\nSi me decís \"los años fríos son 2020, 2022 y 2024\" (por ejemplo, según tu propia información climática), puedo filtrar exactamente esos años y comparar el desempeño de cada campo en la salida del invierno.\n\n¿Cuál de las tres opciones preferís, o combinamos A con C si ya tenés los años en mente?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P20.json"
+}

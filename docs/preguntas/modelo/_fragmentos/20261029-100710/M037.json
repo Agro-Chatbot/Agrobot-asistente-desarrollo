@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M037",
+  "grupo": "P09",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-10-29T13:11:22.446347+00:00",
+  "duration_s": 14.25,
+  "dry_run": false,
+  "query": "En años secos, ¿qué recurso forrajero mantuvo mejor la producción de materia seca en Carro Quemado?",
+  "calls": [],
+  "summary": null,
+  "explanation": "No puedo responder esa pregunta tal como está planteada, y te explico por qué:\n\n**\"Año seco\" no es determinable con este dataset.** El dataset no tiene columnas de lluvia, precipitación ni temperatura — ninguna variable climática. Eso significa que no tengo forma de identificar qué años fueron secos ni de inferirlo a partir de la tasa de crecimiento (una caída en la tasa puede deberse a sequía, pero también a cambios de manejo, edad de la pastura, estación del año, etc.).\n\n---\n\n**Lo que sí puedo mostrarte con los datos disponibles:**\n\n1. **Evolución anual de la tasa de crecimiento por recurso en Carro Quemado** — podés ver qué recursos tuvieron menor variabilidad interanual (más estables entre campañas).\n2. **Comparación estacional por recurso en Carro Quemado** — qué recurso mantuvo mejor producción en invierno/otoño (las estaciones típicamente más restrictivas).\n3. **Producción de MS total por recurso en Carro Quemado** — para ver cuál aportó más a lo largo de todo el período.\n\n¿Cuál de estas alternativas te resulta más útil, o tenés alguna otra pregunta concreta sobre Carro Quemado?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P09.json"
+}

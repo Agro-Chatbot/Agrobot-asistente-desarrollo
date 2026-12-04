@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "M023",
+  "grupo": "P02",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-14T22:05:20.670750+00:00",
+  "duration_s": 11.78,
+  "dry_run": false,
+  "query": "¿Cuál es el lote con mayor crecimiento activo este mes con pastura base alfalfa para mandar el rodeo de ordeñe en Banchero?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Banchero",
+        "date_from": "2025-07-01",
+        "date_to": "2025-07-31"
+      },
+      "error": "El valor 'Banchero' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "Hay un par de cosas que necesito aclararte antes de continuar:\n\n1. **\"Banchero\" no existe en el dataset.** Los campos disponibles son: *4 Robles, BASARRI, Capandeguy, El Fortín, El Puesto, El Recuerdo, GRECIETTE, LA CELINA, LA FRANCIA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, SANTA ROSA DE TRINO, San Luis, Santa Maria, Shaw, TRES MARÍAS*. ¿Podrías verificar el nombre exacto del campo?\n\n2. **\"Pastura base alfalfa\" no está registrada como recurso.** Los recursos disponibles son: *Campo natural, Pastura consociada, Promoción de raigras, Pastura de festuca, Pastura de agropiro y festuca*, entre otros. No figura un recurso específico con alfalfa. ¿Es posible que esté cargada bajo otro nombre?\n\n3. **\"Este mes\"**: para poder filtrar correctamente, necesito saber el mes exacto al que te referís (el dataset tiene datos desde 2022 hasta 2026, con fechas que parecen proyectadas).\n\n¿Me podés confirmar el **nombre exacto del campo** y el **recurso** que querés analizar? Así te armo el gráfico correctamente. 🐄",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

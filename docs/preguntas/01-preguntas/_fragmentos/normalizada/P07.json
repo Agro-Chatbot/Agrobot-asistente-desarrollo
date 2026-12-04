@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P07",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:45:10.644758+00:00",
+  "duration_s": 9.042,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la Pastura base alfalfa comparada con la Pastura de festuca en agosto de 2026?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura base alfalfa",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "Recurso\nPastura base alfalfa    15.46991",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

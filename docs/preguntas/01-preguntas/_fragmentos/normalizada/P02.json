@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P02",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:43:57.185331+00:00",
+  "duration_s": 18.61,
+  "dry_run": false,
+  "query": "¿Cuál es el lote con mayor crecimiento activo en agosto de 2026 con Pastura base alfalfa para mandar el rodeo de ordeñe en el campo Quinigua?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura base alfalfa",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "Lote\n15                28.887504\n2                 12.651693\n2loma             24.454181\n3                 14.315755\n3A                17.499752\n7                 17.099465\n7a                23.445618\n8loma              9.304954\nLOT 12            12.269330\nLOT 15 B          10.837066\nLOT 15 C          13.089678\nLOT 15 PAST       13.375446\nLOT 16/13         35.101886\nLOT 23 A          10.305886\nLOT 23 CALLE       9.195591\nLOT 23 PAST 26     9.143054\nLOT 7A PAST       10.191994\nLOT 9             13.172829\nLT 1              22.980368\nLT 25             17.123949\nLT 25 PP          13.300369",
+  "explanation": "⚠️ **Nota importante antes de responder:** Los datos filtrados corresponden a **Pastura base alfalfa** en **agosto de 2026**, pero el gráfico **no está filtrado por el campo \"Quinigua\"**, ya que ese campo **no aparece en el dataset** (los campos frecuentes registrados son: Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, entre otros). Es posible que el nombre exacto sea diferente o que no tenga registros en ese período.\n\n---\n\n## 📊 Resultado: Lote con mayor crecimiento en Pastura base alfalfa — Agosto 2026\n\nConsiderando **todos los campos con Pastura base alfalfa** en agosto de 2026, el ranking es:\n\n| 🏆 Posición | Lote | Kg MS ha/día |\n|---|---|---|\n| 🥇 1° | **LOT 16/13** | **35.1 kg MS/ha/día** |\n| 🥈 2° | **Lote 15** | 28.9 kg MS/ha/día |\n| 🥉 3° | **2loma** | 24.5 kg MS/ha/día |\n\n---\n\n### 💡 Insight principal\nEl **LOT 16/13** es claramente el lote con mayor tasa de crecimiento activo en agosto de 2026 con **35.1 kg MS/ha/día**, un valor muy destacado para invierno, ideal para recibir el rodeo de ordeñe.\n\n---\n\n### ⚠️ Dos advertencias importantes:\n\n1. **El campo \"Quinigua\" no existe en el dataset** con ese nombre exacto. Verificá si el campo está registrado con otro nombre o CREA antes de tomar decisiones operativas.\n2. Agosto es **invierno en el hemisferio sur**: las pasturas base alfalfa pueden tener crecimiento reducido, por lo que los valores altos como LOT 16/13 merecen validación en campo.\n\n¿Querés que calcule el **soporte animal** de alguno de estos lotes para dimensionar cuántas vacas en ordeñe puede recibir? 🐄",
+  "status": "ok"
+}

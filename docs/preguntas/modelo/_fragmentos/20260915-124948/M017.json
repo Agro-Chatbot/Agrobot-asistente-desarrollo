@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M017",
+  "grupo": "E17",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "E. Demanda animal y raciones",
+  "timestamp": "2026-09-15T15:53:20.755865+00:00",
+  "duration_s": 6.49,
+  "dry_run": false,
+  "query": "¿Cuánta materia seca produce por día el lote X para alimentar al rodeo? (Kg MS × Superficie)",
+  "calls": [],
+  "summary": null,
+  "explanation": "El mensaje tiene un **placeholder sin valor concreto**: \"lote X\" no identifica un lote real del dataset.\n\nPara poder calcular la producción diaria de materia seca (tasa × superficie) necesito que me indiques:\n\n1. **¿Cuál es el nombre o número del lote?** (ejemplos: \"Lote 1\", \"17\", \"1bajo\", etc.)\n2. **¿De qué campo?** (recomendado, ya que el mismo nombre de lote puede repetirse en distintos campos — por ejemplo, \"Lote 5\" existe en varios campos)\n3. **¿Para qué período?** (fecha desde / hasta, o año, o estación — si no se indica, uso todos los datos disponibles)\n\nCon esos datos te muestro la producción total de MS disponible y la capacidad de carga estimada (EV soportados).",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

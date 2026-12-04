@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "M036",
+  "grupo": "P08",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-14T22:07:19.470205+00:00",
+  "duration_s": 6.61,
+  "dry_run": false,
+  "query": "Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en el campo LA FRANCIA?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "sum",
+        "filter_col": "Campo",
+        "filter_val": "LA FRANCIA",
+        "date_from": "2000-01-01",
+        "date_to": "2099-03-31"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural             9251.436760\nPastura consociada      161893.341725\nPastura de festuca       49655.403327\nPromocion de raigras     67143.057279\nSilo de maiz              4372.212041\nVerdeo de avena           8870.118600\nVerdeo de maiz           14190.997611\nVerdeo de raigras         1120.982983\nVerdeo de sorgo           7783.503751",
+  "explanation": "Dado que el filtro de fecha por columna `Fecha` aplica el mes pero con año genérico, voy a refinar la consulta específicamente para los meses de enero a marzo usando `soporte_animal` y el filtro de período correcto. Antes, para asegurarme de capturar **solo enero-marzo** en todos los años históricos, usaré el tool de soporte animal por recurso principal. Pero primero veamos los datos ya disponibles orientados a raciones:",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

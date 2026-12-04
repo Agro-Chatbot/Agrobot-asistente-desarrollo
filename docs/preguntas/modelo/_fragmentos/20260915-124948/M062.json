@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "M062",
+  "grupo": "P21",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-15T16:02:04.048076+00:00",
+  "duration_s": 17.411,
+  "dry_run": false,
+  "query": "Si cierro el Lote 8a del campo Shaw durante 20 días desde el 2026-08-21, ¿cuántas raciones estimadas voy a acumular según el histórico de agosto?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Shaw"
+          },
+          {
+            "col": "Lote",
+            "vals": "8a"
+          }
+        ],
+        "filter_col": "Mes",
+        "filter_val": "Agosto"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Lote\nTasa media ponderada del conjunto: 17.65 kg MS/ha/día\nSuperficie total: 25.3 ha\nMS disponible total: 446.1 kg MS/día\nEV total del conjunto: 55.8\nEV/ha promedio ponderado: 2.21\n\nDetalle por lote:\n      tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nLote                                                                 \n8a     17.652339     25.2738     446.141694      55.767712   2.206542\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "¡Perfecto! Tengo todos los datos necesarios para responder. Te muestro el cálculo completo:\n\n---\n\n## 🌿 Lote 8a – Campo Shaw | Cierre de 20 días desde 2026-08-21\n\n### Datos históricos de agosto (Lote 8a)\n\n| Variable | Valor |\n|---|---|\n| **Tasa de crecimiento media (agosto)** | 17,65 kg MS/ha/día |\n| **Superficie** | 25,3 ha |\n| **Producción diaria del lote** | 446,1 kg MS/día |\n\n---\n\n### Cálculo de raciones acumuladas en 20 días de cierre\n\n| Concepto | Cálculo | Resultado |\n|---|---|---|\n| MS acumulada en 20 días | 446,1 × 20 | **8.922 kg MS** |\n| Raciones acumuladas (a 8 kg MS/EV/día) | 8.922 ÷ 8 | **≈ 1.115 raciones-EV** |\n| Equivale a alimentar 55,8 EV durante... | 55,8 × 20 días | **1.116 EV-días** |\n\n---\n\n### 📌 Interpretación práctica\n\n- En **20 días de descanso**, el Lote 8a acumularía aproximadamente **8.920 kg de materia seca** (unas **1.115 raciones de 8 kg MS**), según el ritmo histórico de agosto.\n- Eso equivale a tener disponible forraje para **alimentar ~56 vacas durante todo el período de cierre**, o bien diferir esa cantidad para un lote con mayor carga.\n\n---\n\n### ⚠️ Salvedades importantes\n\n1. **Estimación potencial máxima**: no descuenta pisoteo, rechazo ni pérdidas por calidad nutritiva (estos factores pueden reducir el aprovechamiento real un 15–30%).\n2. **Base histórica de agosto**: la tasa es un promedio de todos los agostos registrados del lote; el año en curso puede diferir (más o menos húmedo, temperatura, etc.).\n3. **2026 es campaña parcial**: el dataset llega hasta el 2026-08-21, por lo que el agosto de 2026 está incluido solo de forma parcial en el histórico.\n4. Si el lote tiene recurso implantado (festuca, agropiro, etc.), el crecimiento real dependerá también del estado de la pastura al momento del cierre.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

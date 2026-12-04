@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M064",
+  "grupo": "P22",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-15T16:02:35.482371+00:00",
+  "duration_s": 6.043,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero del campo Pichi Hue que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene columnas de lluvia ni precipitación**: no existen datos de mm caídos, fechas de lluvia ni ninguna variable climática, por lo que no es posible medir la \"recuperación post-lluvia\" de ningún recurso.\n\nLo que **sí puedo mostrarte** con los datos disponibles, y que puede ser útil para comparar la capacidad productiva de los recursos en Pichi Hue:\n\n1. **Tasa de crecimiento promedio por recurso** en Pichi Hue (general o por estación).\n2. **Evolución temporal de la tasa de crecimiento por recurso** en Pichi Hue (línea de tiempo para ver picos y recuperaciones).\n3. **Comparación estacional por recurso** (ej. qué recurso crece más rápido en otoño vs. primavera).\n\n¿Querés que genere alguno de estos análisis? Si tenés datos de lluvia externos podés usarlos como referencia temporal junto con los gráficos de tasa.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

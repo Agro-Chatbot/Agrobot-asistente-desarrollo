@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "M031",
+  "grupo": "P06",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-14T22:06:37.483357+00:00",
+  "duration_s": 7.127,
+  "dry_run": false,
+  "query": "¿Qué rinde más en este momento: los verdeos de invierno o las pasturas consociadas en La Familia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "La Familia"
+      },
+      "error": "El valor 'La Familia' no existe en la columna 'Campo'. Valores disponibles: ['4 Robles', 'BASARRI', 'Capandeguy', 'El Fortin', 'El Puesto', 'El Recuerdo', 'GRECIETTE', 'LA CELINA', 'LA FRANCIA', 'LA JULI', 'LA NICOLASA', 'LA TIGRA', 'LOS TOJOS', 'La Candelaria', 'La Higuera', 'La Oración', 'La Verónica', 'Los Ombues', 'Miramonte', 'Montenegro', 'Pichi Hue', 'Quinigua', 'RINCON DEL 18', 'SAN BENITO', 'SAN JOSÉ', 'SAN MIGUEL', 'SANTA ADELA', 'SANTA ROSA DE TRINO', 'San Luis', 'Santa Maria', 'Shaw', 'TRES MARÍAS']"
+    }
+  ],
+  "summary": null,
+  "explanation": "El campo **\"La Familia\"** no existe en el dataset. Los campos disponibles son, entre otros: *La Verónica, La Candelaria, La Higuera, La Oración, Montenegro, Santa Maria*, etc.\n\n¿Podrías verificar el nombre del campo que querés consultar? Quizás sea uno de estos:\n- **La Verónica**\n- **La Candelaria**\n- **La Higuera**\n- **La Oración**\n\nConfirmame cuál es el correcto y te genero la comparación entre verdeos de invierno y pasturas consociadas de inmediato. 🌾",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

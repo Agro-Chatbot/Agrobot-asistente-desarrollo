@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "M001",
+  "grupo": "E01",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "A. Tasas de crecimiento",
+  "timestamp": "2026-09-15T15:49:53.264755+00:00",
+  "duration_s": 18.084,
+  "dry_run": false,
+  "query": "¿Cuál es la tasa de crecimiento promedio (Kg MS/ha/día) por tipo de recurso forrajero?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "order": "desc"
+      }
+    }
+  ],
+  "summary": "Campo natural    16.53  (n=96311, n_no_nulo=64346)\nPastura base alfalfa    21.72  (n=4438, n_no_nulo=2839)\nPastura consociada    26.79  (n=26257, n_no_nulo=18707)\nPastura de agropiro    21.56  (n=4533, n_no_nulo=2944)\nPastura de agropiro y festuca    20.12  (n=9911, n_no_nulo=5942)\nPastura de festuca    24.91  (n=12643, n_no_nulo=7916)\nPromocion de raigras    23.13  (n=14480, n_no_nulo=10104)\nPromocion intensiva de raigras    27.66  (n=250, n_no_nulo=146)\nSilo de maiz    53.98  (n=112, n_no_nulo=81)\nVerdeo de avena    28.5  (n=1769, n_no_nulo=1196)\nVerdeo de invierno    28.58  (n=2209, n_no_nulo=1298)\nVerdeo de maiz    64.42  (n=2532, n_no_nulo=1786)\nVerdeo de raigras    20.02  (n=76, n_no_nulo=56)\nVerdeo de sorgo    44.47  (n=249, n_no_nulo=201)\nVerdeo de triticale    23.94  (n=296, n_no_nulo=160)\nVerdeo de verano    50.28  (n=55, n_no_nulo=31)",
+  "explanation": "## Tasa de crecimiento promedio por tipo de recurso forrajero\n\nAquí está el ranking completo de los 16 recursos, ordenados de mayor a menor tasa media:\n\n| Recurso | Kg MS/ha/día | n registros |\n|---|---|---|\n| 🥇 Verdeo de maíz | **64,4** | 2.532 |\n| 🥈 Verdeo de verano | **50,3** | 55 |\n| 🥉 Silo de maíz | **54,0** | 112 |\n| Verdeo de sorgo | 44,5 | 249 |\n| Verdeo de invierno | 28,6 | 2.209 |\n| Verdeo de avena | 28,5 | 1.769 |\n| Promoción intensiva de raigrás | 27,7 | 250 |\n| Pastura consociada | 26,8 | 26.257 |\n| Verdeo de triticale | 23,9 | 296 |\n| Promoción de raigrás | 23,1 | 14.480 |\n| Pastura de festuca | 24,9 | 12.643 |\n| Pastura base alfalfa | 21,7 | 4.438 |\n| Pastura de agropiro | 21,6 | 4.533 |\n| Pastura de agropiro y festuca | 20,1 | 9.911 |\n| Verdeo de raigrás | 20,0 | 76 |\n| **Campo natural** | **16,5** | 96.311 |\n\n---\n\n### Insights principales\n\n1. **Los verdeos de verano (maíz y sorgo) lideran ampliamente**, con tasas de 44–64 kg MS/ha/día, muy por encima del resto. Representan el techo productivo del sistema, aunque su respaldo muestral es menor (55 a 2.532 registros).\n\n2. **El Campo natural es el recurso de menor tasa** (16,5 kg MS/ha/día), pero es con diferencia el **más representativo del dataset** (96.311 registros, la gran mayoría del sistema).\n\n3. **Las pasturas implantadas** (festuca, agropiro, consociada, alfalfa) se ubican en un rango intermedio de **20–27 kg MS/ha/día**, aproximadamente un 20–60% más productivas que el campo natural.\n\n4. ⚠️ **Atención al respaldo muestral:** los promedios de *Verdeo de verano* (n=55), *Silo de maíz* (n=112), *Promoción intensiva de raigrás* (n=250) y *Verdeo de raigrás* (n=76) se apoyan en muy pocos registros comparados con el resto, por lo que deben interpretarse con cautela. Además, en todos los recursos existe una fracción considerable de registros sin valor cargado en `Kg MS ha/día` (el campo `n_no_nulo` es sistemáticamente menor que `n`).",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

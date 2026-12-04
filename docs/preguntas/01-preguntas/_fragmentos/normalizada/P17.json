@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "P17",
+  "variant": "normalizada",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:50:39.872357+00:00",
+  "duration_s": 11.536,
+  "dry_run": false,
+  "query": "`[IRREDUCIBLE: sin-columna-de-lluvia]` En un año con más de 800 mm acumulados, ¿cuál fue la tasa máxima que alcanzaron las alfalfas? — el dataset no tiene columna de lluvia/precipitación acumulada; no hay forma de identificar qué año del CSV superó los 800 mm.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura de alfalfa"
+      },
+      "error": "El valor 'Pastura de alfalfa' no existe en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura base alfalfa', 'Pastura consociada', 'Pastura de agropiro', 'Pastura de agropiro y festuca', 'Pastura de festuca', 'Promocion de raigras', 'Promocion intensiva de raigras', 'Silo de maiz', 'Verdeo de avena', 'Verdeo de invierno', 'Verdeo de maiz', 'Verdeo de raigras', 'Verdeo de sorgo', 'Verdeo de triticale', 'Verdeo de verano']"
+    }
+  ],
+  "summary": null,
+  "explanation": "Tu pregunta tiene **dos limitaciones** que impiden responderla con exactitud. Te las explico con transparencia:\n\n---\n\n### ⚠️ Problema 1 — Sin columna de precipitaciones\nEl dataset **no contiene ninguna columna de lluvia ni precipitación acumulada**. No es posible identificar qué año superó los 800 mm, por lo que no se puede condicionar el análisis a ese criterio.\n\n---\n\n### ⚠️ Problema 2 — No existe \"Alfalfa\" como recurso exacto\nEl dataset no tiene un recurso llamado `\"Alfalfa\"` ni `\"Pastura de alfalfa\"`. El recurso más cercano disponible es:\n\n> **`Pastura base alfalfa`**\n\n---\n\n### ✅ ¿Qué sí puedo hacer?\n\nPuedo mostrarte la **tasa máxima de `Pastura base alfalfa` por año**, y vos podés cruzarlo con el dato de precipitaciones que tengas externamente (registros INTA, estación meteorológica, etc.) para identificar el año con > 800 mm.\n\n¿Querés que genere ese gráfico con `Pastura base alfalfa`? También puedo filtrar por un año específico si ya sabés cuál fue el más lluvioso. 🌧️",
+  "status": "no_tool"
+}

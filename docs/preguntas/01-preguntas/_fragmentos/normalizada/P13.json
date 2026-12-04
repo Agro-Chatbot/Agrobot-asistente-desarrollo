@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P13",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:48:00.240408+00:00",
+  "duration_s": 8.766,
+  "dry_run": false,
+  "query": "¿En cuál de los dos campos impactó más la falta de lluvias del período 21 de mayo al 21 de agosto de 2026 (el campo Los Ombues o el campo BASARRI?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "date_from": "2026-05-21",
+        "date_to": "2026-08-21",
+        "filter_col": "Campo",
+        "filter_val": "Los Ombues"
+      }
+    }
+  ],
+  "summary": "Campo\nLos Ombues    17.905687",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

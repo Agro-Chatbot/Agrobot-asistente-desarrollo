@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M058",
+  "grupo": "P19",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:01:18.989272+00:00",
+  "duration_s": 10.872,
+  "dry_run": false,
+  "query": "Comparame la producción del Lote 20b del campo Shaw entre diciembre de 2025-febrero de 2026 y diciembre de 2024-febrero de 2025.",
+  "calls": [],
+  "summary": null,
+  "explanation": "La consulta pide comparar **dos ventanas de fecha discontinuas** (dic 2025–feb 2026 vs. dic 2024–feb 2025) para un mismo lote y campo. Esto **no es posible representarlo con `group_by`**, ya que `group_by` compara valores de una columna categórica del dataset (como `Anio` o `Estacion`), no dos rangos de fecha arbitrarios y discontinuos.\n\nSin embargo, puedo aproximar la comparación usando la columna **`Anio`** como agrupador, filtrando por el **Lote 20b del campo Shaw** y la **Estación Verano** (que en el hemisferio sur corresponde a diciembre–febrero). Esto me daría la tasa de crecimiento en verano para cada año calendario, lo cual es la representación más cercana disponible.\n\n¿Querés que lo haga así? Ten en cuenta que:\n- **\"Verano\"** en el dataset agrupa los registros de dic–feb, pero no garantiza que sean exactamente del 1/12 al 28/02 — depende de las fechas de muestreo reales.\n- Si los años de `Anio` en el dataset se asignan por año calendario (enero–diciembre), el verano 2024/2025 puede quedar repartido entre `Anio='2024'` y `Anio='2025'`, no en un único valor de `Anio`.\n\nLa alternativa más fiel sería mostrarte la **evolución temporal (línea de tiempo)** del Lote 20b de Shaw filtrando el período completo dic 2024–feb 2026, para que veas ambos veranos en el mismo gráfico cronológico. ¿Preferís esa opción?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

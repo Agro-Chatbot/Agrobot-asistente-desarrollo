@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M060",
+  "grupo": "P20",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-15T16:01:39.258655+00:00",
+  "duration_s": 10.653,
+  "dry_run": false,
+  "query": "¿Qué campo respondió mejor a la salida del invierno en los años fríos?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos limitaciones importantes que debo aclarar antes de responder:\n\n1. **\"Años fríos\" no es determinable con este dataset.** El dataset no tiene columnas de temperatura ni precipitaciones, y la tasa de crecimiento no es un proxy válido para inferir si un año fue frío o cálido — puede estar influenciada por manejo, tipo de recurso, superficie, etc.\n\n2. **\"Salida del invierno\"**, en cambio, sí puedo resolverla: corresponde al rango **1 de agosto – 30 de septiembre** (definición agronómica de dominio, no equivalente a `Estacion=Primavera`).\n\n---\n\n**Lo que sí puedo hacer:**\n\nMostrarte qué campo tuvo mayor tasa de crecimiento promedio en la salida del invierno (agosto–septiembre) para **todos los años disponibles**, o para un año específico que vos me indiques. Eso te permite comparar el comportamiento relativo entre campos en ese período, sin necesidad de clasificar años como \"fríos\".\n\n¿Querés que haga esa comparación para todos los años juntos, o te interesa un año en particular?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

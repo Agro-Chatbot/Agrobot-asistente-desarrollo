@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M028",
+  "grupo": "P04",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:55:20.227351+00:00",
+  "duration_s": 11.325,
+  "dry_run": false,
+  "query": "¿Qué lote con Campo natural respondió mejor a las últimas lluvias de agosto de 2026 en el campo La Verónica?",
+  "calls": [],
+  "summary": null,
+  "explanation": "La pregunta mezcla dos dimensiones:\n\n1. **Tasa de crecimiento** (disponible) → puedo mostrar cómo evolucionó cada lote de Campo natural en La Verónica durante agosto de 2026.\n2. **Lluvias / precipitaciones** (⚠️ **no disponibles**) → el dataset **no tiene columnas de lluvia, mm ni precipitación**. No puedo identificar \"las últimas lluvias de agosto de 2026\" ni correlacionar la respuesta de cada lote con un evento de lluvia específico.\n\n---\n\nLo que **sí puedo hacer** es mostrarte la **tasa de crecimiento promedio por lote** (Campo natural, La Verónica) durante agosto de 2026, que es la expresión observable de la productividad forrajera en ese período. Si un lote \"respondió mejor\", debería verse como un pico relativo en su tasa de crecimiento.\n\n¿Querés que grafique eso? Puedo mostrarlo como:\n- **Barras por lote** (promedio de Kg MS ha/día en agosto 2026), o\n- **Línea de tendencia** por fecha dentro de agosto 2026, con un lote por serie.\n\nDecime cuál preferís (o si querés ambos) y lo genero de inmediato.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

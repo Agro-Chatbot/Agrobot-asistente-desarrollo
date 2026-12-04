@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M031",
+  "grupo": "P06",
+  "variante": "literal",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:55:52.747740+00:00",
+  "duration_s": 10.695,
+  "dry_run": false,
+  "query": "¿Qué rinde más en este momento: los verdeos de invierno o las pasturas consociadas en La Familia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos puntos a aclarar antes de graficar:\n\n1. **\"Este momento\"** → la última fecha con datos en el dataset es **2026-08-21**, así que tomaré como período reciente el **mes en curso: agosto 2026** (`date_from=\"2026-08-01\"`, `date_to=\"2026-08-21\"`).\n\n2. **\"La Familia\"** → ese nombre no figura entre los valores de la columna `Campo` del dataset. Los campos disponibles son: *Montenegro, Santa Maria, LA FRANCIA, El Puesto, La Verónica, Quinigua, Miramonte, La Oración, Los Ombues, SAN MIGUEL, BASARRI, 4 Robles, LA NICOLASA, El Recuerdo, Pichi Hue, SAN JOSÉ, SANTA ADELA, La Candelaria, La Higuera, RINCON DEL 18, Capandeguy, LOS TOJOS, El Fortin, TRES MARÍAS, LA CELINA, SAN BENITO, GRECIETTE, Shaw, San Luis, LA TIGRA, SANTA ROSA DE TRINO, LA JULI.*\n\n¿Quisiste decir alguno de estos? Por ejemplo:\n- **LA FRANCIA**\n- **LA NICOLASA**\n- **LA CELINA**\n- **LA JULI**\n\nConfirmame el nombre exacto del campo y con gusto hago la comparación entre verdeos de invierno y pasturas consociadas. 🐄",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

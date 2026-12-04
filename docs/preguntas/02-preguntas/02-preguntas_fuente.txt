@@ -1,0 +1,91 @@
+Preguntas
+
+Comparación entre Lotes (Dentro del mismo campo)
+	•	"¿Qué diferencia de tasa de crecimiento tengo hoy entre el Lote 4 y el Lote 8 de mi campo (Il Garda)?"
+	•	"¿Cuál es el lote con mayor crecimiento activo este mes con pastura base alfalfa para mandar el rodeo de ordeñe en Banchero?"
+	•	"Comparame la producción histórica del Lote 3c contra el Lote 4b durante la primavera en La Armonia."
+	•	"¿Qué lote con campo natural respondió mejor a las últimas lluvias del mes en La Familia?"
+	•	"Decime cuáles son los 3 lotes con menor tasa de crecimiento en lo que va del mes para Barbados."
+	•	Comparación entre Recursos Forrajeros (Mismo campo)
+	•	"¿Qué rinde más en este momento: los verdeos de invierno o las pasturas consociadas en La Familia?"
+	•	"¿Cómo viene la tasa de crecimiento de la alfalfa comparada con la festuca este mes?"
+	•	"Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en Bunge?"
+	•	"En años secos, ¿qué recurso forrajero mantuvo mejor la producción de materia seca en Carro Quemado?"
+	•	"¿Cuál es la brecha de crecimiento entre el campo natural y las pasturas implantadas hoy en Casco?"
+	•	Comparación entre Campos (Misma empresa / administración)
+	•	"¿Cuál de mis campos tiene hoy la mayor disponibilidad de raciones totales?"
+	•	"Comparame la tasa de crecimiento promedio de ‘Bunge' contra 'Don Julio' este mes."
+	•	"¿En cuál de los dos campos impactó más la falta de lluvias del último trimestre (La cabrera o La escondida?"
+	•	"¿Qué campo tiene el mejor promedio histórico de crecimiento de verdeos para el mes de octubre?"
+	•	"¿Cómo varió la producción de raciones por hectárea entre La Paz y La Loma en los últimos 3 años?"
+
+	•	Sensibilidad Climática y Años Históricos
+	•	"¿Cómo se compara el crecimiento de este mes con el mismo mes de un año seco como el 2022/2023 para el grupo de campos?"
+	•	"En un año con más de 800 mm acumulados, ¿cuál fue la tasa máxima que alcanzaron las alfalfas?"
+	•	"¿A partir de cuántos milímetros de lluvia en el mes empiezo a ver un salto en la tasa de crecimiento del Lote 14agropiro de Mis Hijos?"
+	•	"Comparame la producción del Lote 20b en este verano contra el verano del año pasado en Mis Hijos."
+	•	"¿Qué campo respondió mejor a la salida del invierno en los años fríos?"
+	•	Toma de Decisiones de Manejo y Fertilización
+	•	"Si cierro el Lote 8a durante 20 días desde hoy, ¿cuántas raciones estimadas voy a acumular según el histórico de este mes en Mis Hijos?"
+	•	"¿Cuál es el recurso forrajero de Los Amigos que más rápido recupera la tasa de crecimiento después de una lluvia?"
+	•	"¿Qué pradera me conviene destinar a reserva (fardo/silaje) según las tasas de crecimiento de esta primavera?"
+	•	"¿Qué lotes de campo natural están creciendo por debajo del promedio del campo Las gaviotas y necesitan descanso?"
+	•	Comparaciones Cruzadas Avanzadas (Lote vs. Recurso vs. Campo)
+	•	"¿El lote de ryegrass del Campo Gabi está rindiendo más que el de ryegrass del Campo La Paz?"
+	•	"¿Qué campo tiene la brecha más grande entre sus lotes de mejor y peor producción hoy para campos naturales?"
+	•	"Comparame la tasa de crecimiento promedio histórica de los verdeos de 'Banchero' contra las pasturas de 'Casco'."
+	•	"¿Qué recurso forrajero me dio la producción más estable entre años a lo largo de los últimos 7 años en todos los campos?"
+	•	Cálculo de Raciones y Dinámica de Carga
+	•	"¿Cuántos kilos de materia seca por hectárea por día estoy produciendo en promedio en todo el establecimiento Casco?"
+	•	"Comparame las raciones acumuladas por hectárea durante los últimos 25 días entre el Lote 6 A y 16 A (festuca) de El Progreso."
+	•	"Ranking de campos según la cantidad de kilos de pasto generados por milímetro de lluvia caído."
+	•	Monitoreo y Comparativa de Tasa de Crecimiento
+	•	"¿Cuál es la tasa de crecimiento promedio de El Puesto este mes?"
+	•	"¿Cómo viene la tasa de crecimiento de la alfalfa este mes en comparación con el promedio histórico?"
+	•	"¿Qué lote es el que está creciendo más rápido esta semana en Ronald?"
+	•	"¿Qué lote es el que está creciendo más rápido esta semana en todos los campos del grupo?"
+	•	"¿Cuál fue el mes de mayor producción de pasto en el lote 4 el año pasado en el Bajito?"
+	•	Interacción con el Clima y Precipitaciones
+	•	"Con las lluvias de esta semana, ¿cuánto debería aumentar la tasa de crecimiento de los verdeos de Santa Fé?"
+	•	"¿Cómo afectó la sequía del año pasado a la producción de pasturas respecto al promedio histórico?"
+	•	"¿Cuánto cayó la producción de pasto respecto al histórico en los meses con menos de 30 mm de lluvia?"
+	•	"Si el pronóstico da 50 mm para este mes, ¿qué crecimiento de pasto puedo esperar en las pasturas?"
+	•	Diferencias entre Lotes y Recursos Forrajeros
+	•	"¿Qué diferencia de crecimiento tengo hoy entre el lote de ryegrass y el de festuca?"
+	•	"Ranking de los 3 mejores lotes en tasa de crecimiento este mes."
+	•	"¿Qué lote está rindiendo por debajo de su histórico para esta época?"
+	•	"¿Cuál es el recurso forrajero que mejor respondió al agua en los últimos 5 años?"
+	•	Disponibilidad de Raciones y Planificación de Pastoreo
+	•	"¿Cuántas raciones o kg de MS por hectárea tengo disponibles en total hoy?"
+	•	"Con la tasa de crecimiento actual, ¿cuántos días de pastoreo me quedan en el lote 2?"
+	•	"¿Llego a cubrir la demanda del rodeo de ordeñe solo con pasto durante los próximos 15 días?"
+	•	"¿Cuántas hectáreas tengo que asignar por día al lote de vacas secas según el crecimiento actual?"
+	•	"Si la tasa de crecimiento cae un 20% el mes que viene, ¿cuántas raciones me van a faltar?"
+	•	"¿Me alcanza el pasto disponible para mantener la carga actual o tengo que empezar a suplementar?"
+	•	Potreros más productivos y frecuencia de picos (Outliers)
+	•	"¿Cuáles son mis 5 potreros top en producción de materia seca de los últimos 7 años?"
+	•	"¿Con qué frecuencia el Lote 3 logra tasas de crecimiento un 30% por encima del promedio del campo?"
+	•	"¿Qué porcentaje de los lotes del Campo A supera los 40 kg MS/ha/día en primavera?"
+	•	"¿Cuál es el potrero más estable a lo largo de los años sin importar si el año es seco o llovedor?"
+	•	Presupuesto forrajero para el invierno y descansos
+	•	"Con el stock de pasto actual y la tasa de crecimiento estimada, ¿llego bien a cubrir la demanda del invierno?"
+	•	"¿Cuántas raciones me van a faltar entre junio y agosto si la tasa de crecimiento cae a niveles históricos mínimos?"
+	•	"¿Cómo se recuperó la biomasa del Lote 6 tras los 30 días de descanso en comparación con el histórico?"
+	•	"¿Cuántos días de descanso necesita hoy la festuca del Lote 2 para acumular 1.500 kg MS/ha?"
+	•	Tratamientos, fertilización y maíces de pastoreo
+	•	"¿Qué tratamiento de fertilización dio mayor tasa de respuesta en kg de MS por kg de Nitrógeno aplicado?"
+	•	"Comparame la tasa de crecimiento de los lotes refertilizados versus los no fertilizados este invierno."
+	•	"¿Cuál fue la tasa de crecimiento diaria y la producción total de raciones del maíz de pastoreo respecto al verdeo de verano?"
+	•	"¿Cuántas raciones por hectárea me aportó el maíz de pastoreo el año pasado frente al sorgo forrajero?"
+	•	Heterogeneidad, ambiente y limitantes (Napa, Tosca, "Lotes Overos")
+	•	"¿Cuál es la diferencia de crecimiento entre los lotes con napa cercana vs. los lotes con tosca alta en verano?"
+	•	"¿Cómo afecta la presencia de tosca a la tasa de crecimiento del Lote 4 en meses de menos de 40 mm?"
+	•	"¿Podemos cuantificar la pérdida de raciones por hectárea en los parches de suelo somero en el Campo B?"
+	•	"Comparame la productividad de los ambientes de media loma contra los bajos en años secos."
+	•	Degradación por edad de pastura y rotaciones
+	•	"¿Cuánto cayó la tasa de crecimiento de la pradera del Lote 1 a medida que pasó del año 1 al año 5 desde la implantación?"
+	•	"¿Qué pérdida porcentual de productividad tengo en pasturas de más de 4 años respecto a las de primer año?"
+	•	"Según la pérdida de tasa de crecimiento acumulada, ¿qué potrero conviene mandar a barbecho para renovación?"
+	•	
+	•	
+	•	

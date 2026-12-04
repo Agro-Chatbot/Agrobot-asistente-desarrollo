@@ -1,0 +1,219 @@
+ticket_id,titulo,fase,status,runs,input_tokens,output_tokens,cache_read,cache_creation,total_tokens,tokens_main_loop_usage,usd,usd_refine_est,usd_total,turns,duration_min,fuente
+HANK-TECH-001,Validar el flujo end-to-end con la API real de Claude,Agente/LLM,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-002,Decidir y consolidar el entorno Python,Entorno/Setup,done,1,57,13047,947728,98841,1059673,356536,0.9244,0,0.9244,19,14.56,history/*.json
+HANK-TECH-003,Reparar el entorno .venv (shebang con ruta incorrecta impide correr pytest),Entorno/Setup,done,1,48,10893,937717,67961,1016619,248478,0.7486,0,0.7486,14,7.93,history/*.json
+HANK-TECH-004,Configurar el pythonpath de pytest para resolver el import del paquete chatbot,Entorno/Setup,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-005,Corregir bug KeyError en _aggregate cuando y=None y agg!=count,Tests/Fixes,done,1,45,13371,780055,100917,894388,285211,0.8892,0,0.8892,13,7.07,history/*.json
+HANK-TECH-006,Agregar tool_choice=any en agent.answer y quitar tools de _explain,Agente/LLM,done,1,101,34161,1824951,179939,2039152,657684,1.8374,0,1.8374,21,15.78,history/*.json
+HANK-TECH-007,Eliminar history/ del tracking de git y agregarlo al .gitignore,Deploy/Export,done,1,26,6461,362452,52488,421427,222569,0.4495,0,0.4495,12,3.0,history/*.json
+HANK-TECH-008,Corregir fuga de memoria: serializar figuras matplotlib a bytes y cerrarlas,Gráficos/Tools,done,1,53,11059,927606,63182,1001900,219908,0.7434,0,0.7434,11,5.94,history/*.json
+HANK-TECH-009,Agregar límite de longitud y validación básica al input del usuario en app.py,UI Streamlit,done,1,45,14322,675383,88783,778533,253857,0.8146,0,0.8146,11,5.64,history/*.json
+HANK-TECH-010,Acotar la exposición de errores internos en la UI de Streamlit,UI Streamlit,done,1,67,27154,1273240,138910,1439371,593336,1.408,0,1.408,21,11.12,history/*.json
+HANK-TECH-011,Agregar tests para agent.py con mocks del SDK de Anthropic,Agente/LLM,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-012,Desacoplar tests de data/sample.csv usando DataFrames en memoria como fixtures,Datos/CSV,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-013,Agregar data/*.csv al .gitignore para prevenir commitear datasets reales,Deploy/Export,done,1,26,6035,342595,50452,399108,169867,0.4297,0,0.4297,9,3.11,history/*.json
+HANK-TECH-014,Consolidar dependencias: eliminar duplicación entre pyproject.toml y requirements.txt,Entorno/Setup,done,1,37,10903,495218,79670,585828,273633,0.6693,0,0.6693,14,4.62,history/*.json
+HANK-TECH-015,Documentar como ADR: tools de graficado predefinidas vs ejecución de código generado por LLM,Infra agéntica,done,1,26,10562,454428,63259,528275,201807,0.5882,0,0.5882,11,4.06,history/*.json
+HANK-TECH-016,Documentar como ADR: Streamlit como UI del chatbot,Infra agéntica,done,1,28,10960,434393,74580,519961,238771,0.6329,0,0.6329,10,4.52,history/*.json
+HANK-TECH-017,Documentar como ADR: acoplamiento directo al SDK de Anthropic sin abstracción de LLM,Infra agéntica,done,1,29,12709,490638,64892,568268,261619,0.6493,0,0.6493,13,4.59,history/*.json
+HANK-TECH-018,Cerrar la figura matplotlib cuando _explain lanza (fuga en el path de error),Gráficos/Tools,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-019,Endurecer charts.py/data.py: convertir errores de runtime a ChartError,Gráficos/Tools,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-020,Separar RuntimeError interno de ChartError en la UI,UI Streamlit,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-021,Clarificar el retry cuando tool_use is None,Agente/LLM,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-022,".gitignore: agregar output/, *.egg-info/, __pycache__/",Deploy/Export,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-023,Restringir CSV_PATH a un directorio permitido (path traversal),Otros,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-024,Mitigar prompt injection vía valores del dataset,Datos/CSV,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-025,Aislar output/ por sesión o trabajar solo en memoria,Otros,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-026,Límite de tamaño del historial en st.session_state (+ rate limiting),Otros,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-027,Thread-safety del singleton en llm.py (o documentar la limitación),Agente/LLM,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-028,Upper-bounds en dependencias + lockfile / pip-audit,Entorno/Setup,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-029,Reescribir el historial de git para eliminar history/,Deploy/Export,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-030,Actualización desde molde: decisiones-rule + system_map + routing de agentes,Docs/Presentación,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-031,Actualizar la zona de dominio de CLAUDE.md al dominio real y a GitHub,Deploy/Export,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-032,Diseñar la estructura del sistema y explicarla sin lenguaje técnico (Propuesta/PRD),Docs/Presentación,done,1,54,28155,1113264,145221,1286694,553635,1.4326,0,1.4326,19,11.41,history/*.json
+HANK-TECH-033,Reformatear 00-consignas_del_trabajo.md a markdown pleno sin cambiar palabras,Docs/Presentación,done,1,44,23123,860083,140427,1023677,388314,1.2446,0,1.2446,12,10.89,history/*.json
+HANK-TECH-034,Reformatear 01-primera_presentación.md a markdown pleno sin cambiar palabras,Docs/Presentación,done,1,18,4545,237423,68398,310384,155671,0.4606,0,0.4606,8,2.74,history/*.json
+HANK-TECH-035,Subir la solución chatbot-agro a GitHub,Deploy/Export,cancelled,4,116,68167,2378901,313030,2760214,541224,2.1752,0,2.1752,16,5.31,history/*.json
+HANK-TECH-036,Definir y documentar la fuente de datos real (reemplazar sample.csv),Datos/CSV,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-037,Soporte de tablas relacionadas / integración multi-tabla,RAG/Corpus (futuro),pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-038,Agente/tool de cálculos con validación de datos,Agente/LLM,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-039,Logging de preguntas del usuario + armar 20 FAQ,Evaluación/Golden set,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-040,Evaluación: batería de preguntas + juez (experto o LLM),Evaluación/Golden set,cancelled,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-041,Corregir referencias rotas/estancadas en CLAUDE.md,Agente/LLM,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-042,Consistencia menor de CLAUDE.md y referencias,Agente/LLM,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-043,ADR: proceso de documentación autogenerada por el architect,Infra agéntica,done,1,46,15252,761667,119923,896888,495093,0.9994,0,0.9994,18,6.42,history/*.json
+HANK-TECH-044,Script run-docs.sh: genera los dos MD vía architect headless,Docs/Presentación,done,1,73,29972,1779281,144503,1953829,686705,1.6292,0,1.6292,24,10.17,history/*.json
+HANK-TECH-045,Registrar el proceso de docs en el sistema (routing + system_map),Docs/Presentación,done,1,50,17275,1116380,132958,1266663,513159,1.1723,0,1.1723,19,6.02,history/*.json
+HANK-TECH-046,Chequeo de frescura de los docs autogenerados,Docs/Presentación,done,1,63,18951,1780193,99149,1898356,960322,1.286,0,1.286,26,7.18,history/*.json
+HANK-TECH-047,run-docs.sh: generar diagrama de flujo + doc narrativa del producto,Docs/Presentación,done,1,150,46823,4729981,256572,5033526,875201,3.2063,0,3.2063,21,17.12,history/*.json
+HANK-TECH-048,Registrar el diagrama/doc de flujo del producto en el sistema,Docs/Presentación,done,1,59,22004,1547205,173003,1742271,763275,1.5527,0,1.5527,19,8.95,history/*.json
+HANK-TECH-049,20 preguntas de ejemplo para el dataset Tapalque II,Evaluación/Golden set,done,1,45,15891,829227,127137,972300,420665,1.0565,0,1.0565,15,5.82,history/*.json
+HANK-TECH-050,"Binning temporal: campaña, año y estación",Lógica de dominio,done,1,108,41473,2725538,216347,2983466,619731,2.3649,0,2.3649,22,16.35,history/*.json
+HANK-TECH-051,Filtros por rango de fecha y por valor de categoría,Datos/CSV,done,1,71,28837,2016808,170428,2216144,510803,1.7662,0,1.7662,14,10.8,history/*.json
+HANK-TECH-052,Soporte animal y demanda como cálculo derivado,Lógica de dominio,done,1,82,32617,2735315,229786,2997800,1244417,2.3032,0,2.3032,26,13.82,history/*.json
+HANK-TECH-053,Bug: answer_trace no captura excepción de _explain y viola su contrato,Evaluación/Golden set,done,1,31,9818,701993,102594,814436,208644,0.8076,0,0.8076,9,4.47,history/*.json
+HANK-TECH-054,Conseguir preguntas reales de usuarios del dominio,Evaluación/Golden set,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-055,Generar docs/preguntas_ejemplo_v2.md a partir de preguntas reales,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-056,Evaluación manual de las preguntas/respuestas corridas,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-057,answer() rompe con HTTP 400 ante tool_use en paralelo,Agente/LLM,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-058,answer() rompe la UI cuando _explain no devuelve texto,UI Streamlit,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-059,"warehouse.py: DuckDB en memoria con tasas y precipitaciones, solo SELECT",Lógica de dominio,done,1,64,16539,1015392,203927,1235922,61713,0.8585,0.6237,1.4822,1,0.12,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-060,RAG sobre corpus agronómico propio (épico),RAG/Corpus (futuro),pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-061,Corpus agronómico y pipeline de ingesta,RAG/Corpus (futuro),blocked,4,2509280,171683,3885738,530018,7096719,453373,7.158,0,7.158,11,6.81,history/*.json
+HANK-TECH-062,Índice híbrido BM25 + denso y función de retrieval,RAG/Corpus (futuro),ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-063,Integrar el contexto recuperado al agente con citations,Agente/LLM,ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-064,Evaluación del retrieval separada de la generación,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-065,Perfilador determinista de datasets (eda_profile.py),Datos/CSV,done,1,206,107834,4729785,323863,5161688,147090,2.9287,0,2.9287,2,0.28,history/*.json
+HANK-TECH-066,Skill /eda: orquestación de perfilado + informe,Infra agéntica,done,1,106,45838,2507592,277677,2831213,635557,1.7416,0,1.7416,12,9.35,history/*.json
+HANK-TECH-067,Agente data-analyst + registro en el routing,Infra agéntica,done,1,146,51960,3643540,245381,3941027,691089,1.9547,0,1.9547,13,10.45,history/*.json
+HANK-TECH-068,EDA del dataset Tapalqué II,Datos/CSV,done,1,150,69239,4285200,270283,4624872,1019658,2.3238,0,2.3238,18,13.87,history/*.json
+HANK-TECH-069,Consolidar hallazgos del EDA en el chatbot,Datos/CSV,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-070,dedup_by y guarda de suma sobre atributos de entidad,Lógica de dominio,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-071,Lote_id: identidad física del lote (Campo / Lote),Lógica de dominio,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-072,Guarda de sum sobre tasas diarias,Lógica de dominio,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-073,schema_summary expone cobertura de datos (nulos),Datos/CSV,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-074,Regenerar respuestas y revotar el jurado,Evaluación/Golden set,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-075,Acumulación de MS ponderada por intervalo real,Lógica de dominio,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-076,Esquema del registro de validación + script de sincronización,Infra agéntica,done,1,170,86287,5034216,347792,5468465,845826,2.8399,0,2.8399,15,16.35,history/*.json
+HANK-TECH-077,Sembrar el registro con los errores detectados por el EDA,Infra agéntica,done,2,136,48063,3392417,290622,3731238,585024,2.0303,0,2.0303,12,4.96,history/*.json
+HANK-TECH-078,Agente evaluador-dominio + registro en el routing,Infra agéntica,done,1,130,47248,3764302,239706,4051386,1079748,1.9342,0,1.9342,19,3.81,history/*.json
+HANK-TECH-079,Orquestación del jurado: run-jurado.sh,Evaluación/Golden set,done,2,588,244765,19946300,938299,21129952,4614589,9.0909,0,9.0909,63,56.61,history/*.json
+HANK-TECH-080,Primera votación del jurado sobre las 20 preguntas,Evaluación/Golden set,done,3,626,275968,19228039,1438143,20942776,2101555,10.4446,0,10.4446,46,132.8,history/*.json
+HANK-TECH-081,Estructurar 01-preguntas.md como markdown parseable,Evaluación/Golden set,done,2,152,68112,3324416,298297,3690977,421169,2.2743,0,2.2743,9,6.92,history/*.json
+HANK-TECH-082,Variante normalizada de las preguntas al dataset real,Evaluación/Golden set,done,2,268,166099,7269121,478003,7913491,1200531,4.4249,0,4.4249,23,21.54,history/*.json
+HANK-TECH-083,Runner por pregunta y ensamblador de respuestas,Evaluación/Golden set,done,2,384,181362,13789597,596855,14568198,1659374,6.2064,0,6.2064,33,38.45,history/*.json
+HANK-TECH-084,Corrida de la ronda 2 con un subagente por pregunta,Evaluación/Golden set,done,3,520,237462,14069115,1615659,15922756,8611729,9.6835,0,9.6835,108,40.09,history/*.json
+HANK-TECH-085,Extender la votacion del jurado a las 24 preguntas de la ronda 2,Evaluación/Golden set,done,3,918,356557,34838080,1963633,37159188,440317,15.7237,0,15.7237,8,4.11,history/*.json
+HANK-TECH-086,Mapeo real de los campos nombrados en las preguntas,Evaluación/Golden set,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-087,Actualizar las referencias a los docs de preguntas movidos,Evaluación/Golden set,done,2,198,79298,4578847,375487,5033830,943320,2.8057,0,2.8057,19,15.17,history/*.json
+HANK-TECH-088,Acotar CATEGORIA_HEADER_RE en parse_respondidas,Otros,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-089,Contadores del header de VALIDACION.md deben excluir huérfanas,Tests/Fixes,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-090,Acotar el alcance del commit de cada ticket en ejecución paralela,Infra agéntica,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-091,Tests para el path de errores de build_respuestas.py y run_pregunta.py,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-092,Completar respuestas faltantes de las preguntas 12 y 14 y revotarlas,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-093,Investigar y reducir la tasa de error de boleta del jurado code-reviewer,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-094,Precisar errores_detectados contra el tool_call real de cada pregunta,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-095,Evaluar la estabilidad del veredicto del jurado entre corridas repetidas,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-096,bar_chart lanza excepción no capturada en lugar de ChartError ante rango de fechas datetime sin período,Gráficos/Tools,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-097,Relevar el estado visual actual del chatbot y crear el template de comparación,Infra agéntica,done,2,254,122414,10263006,493280,10878954,266376,4.6618,0,4.6618,5,2.72,history/*.json
+HANK-TECH-098,Comparar el estilo minimalista de Sue con la UI actual del chatbot,UI Streamlit,done,1,58,53167,1721345,225950,2000520,62695,1.5177,0,1.5177,1,0.28,history/*.json
+HANK-TECH-099,Comparar el estilo tecnologico de Sue con la UI actual del chatbot,UI Streamlit,done,1,66,41479,1900179,211250,2152974,61137,1.398,0,1.398,1,0.23,history/*.json
+HANK-TECH-100,Comparar el estilo empresarial de Sue con la UI actual del chatbot,UI Streamlit,done,1,70,55515,2361470,221197,2638252,453408,1.6538,0,1.6538,8,10.61,history/*.json
+HANK-TECH-101,Comparar el estilo editorial de Sue con la UI actual del chatbot,UI Streamlit,done,1,74,54648,2097395,235822,2387939,127475,1.6353,0,1.6353,2,0.36,history/*.json
+HANK-TECH-102,Comparar el estilo elegante de Sue con la UI actual del chatbot,UI Streamlit,done,1,50,55636,1538005,228239,1821930,310630,1.5074,0,1.5074,7,9.7,history/*.json
+HANK-TECH-103,Comparar el estilo creativo de Sue con la UI actual del chatbot,UI Streamlit,done,1,54,42496,1625720,215490,1883760,355175,1.3609,0,1.3609,7,7.96,history/*.json
+HANK-TECH-104,Comparar el estilo brutalista de Sue con la UI actual del chatbot,UI Streamlit,done,1,68,42128,2010726,220601,2273523,118683,1.4483,0,1.4483,2,0.35,history/*.json
+HANK-TECH-105,Evaluar los 7 tipos de página de Sue contra el chatbot y elegir el tipo de referencia,Otros,done,1,68,33545,2021047,208526,2263186,118959,1.3346,0,1.3346,2,0.32,history/*.json
+HANK-TECH-106,Consolidar las comparaciones de estilo y tipos y definir la lista final de cambios visuales,UI Streamlit,done,1,110,74235,3599894,315392,3989631,636499,2.3344,0,2.3344,12,14.43,history/*.json
+HANK-TECH-107,Capturar y ejecutar los cambios visuales de consolidado.md,UI Streamlit,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-108,Crear `.streamlit/config.toml` con el tema minimalista,UI Streamlit,done,1,50,8745,884024,119525,1012344,52223,0.6254,0,0.6254,1,0.15,history/*.json
+HANK-TECH-109,Crear `src/chatbot/ui_theme.py` con las 56 variables del contrato e inyectarlo desde `app.py`,UI Streamlit,done,1,54,14642,1197516,126430,1338642,476602,0.7687,0,0.7687,10,4.07,history/*.json
+HANK-TECH-110,Paleta de gráficos accesible en `charts.py` (reemplazar `tab10`),Gráficos/Tools,done,1,98,37631,3003764,191394,3232887,60365,1.523,0,1.523,1,0.19,history/*.json
+HANK-TECH-111,Anillo de foco visible en el input del chat,UI Streamlit,done,1,50,10835,884409,105368,1000662,53125,0.6121,0,0.6121,1,0.2,history/*.json
+HANK-TECH-112,Diferenciación visual entre turnos del historial de chat,UI Streamlit,done,1,48,10629,957995,126133,1094805,104947,0.6765,0,0.6765,2,0.23,history/*.json
+HANK-TECH-113,Colores de aviso/error alineados a AA en `stAlert`,Tests/Fixes,done,1,68,25553,1388182,153311,1567114,340666,0.9827,0,0.9827,8,5.45,history/*.json
+HANK-TECH-114,Jerarquía tipográfica del título del gráfico,Gráficos/Tools,done,1,70,23653,1597277,149553,1770553,123311,1.0075,0,1.0075,2,0.34,history/*.json
+HANK-TECH-115,Gráfico responsive (`use_container_width`) y `page_icon` del dominio,Gráficos/Tools,done,1,46,8862,841862,101531,952301,104865,0.574,0,0.574,2,0.29,history/*.json
+HANK-TECH-116,Tipografía monoespaciada acotada al caption del dataset,Datos/CSV,done,1,56,10184,1023793,104207,1138240,104709,0.6301,0,0.6301,2,0.37,history/*.json
+HANK-TECH-117,"No registrar sesiones para invocaciones headless ni /login, y limpiar las espurias",Otros,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-118,Filtro compuesto de dos columnas categóricas simultáneas,Datos/CSV,done,1,112,57962,3311084,208996,3578154,647337,1.8691,0,1.8691,11,11.56,history/*.json
+HANK-TECH-119,Ranking top/bottom-N nativo en las tools de graficado,Gráficos/Tools,done,1,174,62713,4847263,281300,5191450,1080969,2.3959,0,2.3959,19,13.13,history/*.json
+HANK-TECH-120,Columnas de clima (lluvia/temperatura) y mes calendario agregable multi-año ausentes,Lógica de dominio,cancelled,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-121,soporte_animal: permitir agrupar por Campo (no solo por Lote),Lógica de dominio,done,2,220,108243,5593618,402015,6104096,1073037,3.3924,0,3.3924,19,13.84,history/*.json
+HANK-TECH-122,Soporte para consultas que requieren dos o más series/tool calls,Gráficos/Tools,done,1,144,73230,4221420,342022,4636816,786584,2.5364,0,2.5364,17,13.84,history/*.json
+HANK-TECH-123,Bucketing de categorías agregadas no nativas (ej. pasturas implantadas),Lógica de dominio,done,1,104,26238,2597218,178250,2801810,138724,1.3163,0,1.3163,2,0.32,history/*.json
+HANK-TECH-124,Golden set: `scripts/preguntas_modelo.py` consolida las preguntas existentes en `preguntas_modelo.json`,Evaluación/Golden set,done,1,182,94582,6378056,343817,6816637,1415713,3.1208,0,3.1208,23,18.83,history/*.json
+HANK-TECH-125,"Agente `auditor-respuestas` (project-level, read-only) con boleta de completitud y `faltantes`",Evaluación/Golden set,done,1,58,28135,1602575,195642,1826410,298113,1.175,0,1.175,6,5.39,history/*.json
+HANK-TECH-126,Registro de auditoría: `scripts/auditoria_preguntas.py` + `auditoria.json` / `AUDITORIA.md` / `FALTANTES.md`,Evaluación/Golden set,done,1,118,86155,5569355,304194,5959822,210195,2.8258,0,2.8258,3,0.34,history/*.json
+HANK-TECH-127,Runner batch `scripts/run_modelo.py`: corre preguntas del golden set con `answer_trace` y escribe fragmentos por corrida,Evaluación/Golden set,done,1,164,60277,4159429,303495,4523365,75848,2.2906,0,2.2906,1,0.23,history/*.json
+HANK-TECH-128,Orquestador `run-auditoria.sh`: correr → auditar → reportar,Evaluación/Golden set,done,2,260,112412,11260303,538628,11911603,204172,4.892,0,4.892,3,0.86,history/*.json
+HANK-TECH-129,Skill `generar-preguntas-modelo`: de preguntas del usuario a entradas del golden set,Evaluación/Golden set,done,1,74,23615,1768855,150823,1943367,448190,1.0385,0,1.0385,9,6.58,history/*.json
+HANK-TECH-130,Captura de faltantes al backlog: `brief-backlog` + `run-auditoria.sh --capturar`,Evaluación/Golden set,done,1,214,86716,8235064,416793,8738787,63341,3.6345,0,3.6345,1,0.3,history/*.json
+HANK-TECH-131,Documentación del workflow de auditoría e inventario de exportables (README + CLAUDE.md),Evaluación/Golden set,done,1,106,31506,2651627,171706,2854945,271964,1.3474,0,1.3474,5,2.07,history/*.json
+HANK-TECH-132,Primera corrida del workflow sobre el golden set: línea de base y primer reporte de faltantes,Evaluación/Golden set,done,3,322,92098,8529557,704462,9326439,1396084,4.6283,0,4.6283,31,30.14,history/*.json
+HANK-TECH-133,Esqueleto del repo `chatbot_template` con el core copiado verbatim (baseline verde),Infra agéntica,done,1,118,38168,3764559,201822,4004667,417493,1.7267,0,1.7267,8,10.45,history/*.json
+HANK-TECH-134,Capa de dominio `chatbot.domain` y desacople de `data.py` / `charts.py` en el template,Infra agéntica,done,1,220,97817,7330416,397201,7825654,816953,3.5274,0,3.5274,15,18.92,history/*.json
+HANK-TECH-135,Agente unificado `run()` consumidor de `Domain` en el template (system prompt sin dominio),Infra agéntica,done,1,132,49819,4026436,207812,4284199,685218,1.8993,0,1.8993,13,10.95,history/*.json
+HANK-TECH-136,Dataset sintético forrajero versionado + script generador determinista en el template,Infra agéntica,done,1,76,31536,1534521,130702,1696835,457998,1.0219,0,1.0219,11,6.68,history/*.json
+HANK-TECH-137,CLI `python -m chatbot` (`ask` / `schema` / `tools`) + `examples/cli/` en el template,Infra agéntica,done,1,98,32857,2520377,162934,2716266,69522,1.3278,0,1.3278,1,0.16,history/*.json
+HANK-TECH-138,Ejemplo Streamlit en `examples/streamlit/` del template (app + ui_theme + config.toml) con smoke test `AppTest`,Infra agéntica,done,1,138,47131,3690630,230246,3968145,671871,1.8724,0,1.8724,12,11.27,history/*.json
+HANK-TECH-139,"Capa toolkit del template (agentes, hooks, reglas, registros, bootstrap, runners) desde `cyclops-template`",Infra agéntica,done,1,142,48772,4395380,209820,4654114,186994,1.973,0,1.973,4,4.07,history/*.json
+HANK-TECH-140,"`scripts/init.py` del template: instanciación (nombre, dominio, CSV) idempotente",Infra agéntica,done,1,88,43555,2329831,173889,2547363,426254,1.4125,0,1.4125,9,8.21,history/*.json
+HANK-TECH-141,Workflow de auditoría de preguntas en `evaluacion/` del template con frontera genérico/dominio,Evaluación/Golden set,done,1,392,193289,17793059,813383,18800123,1176002,7.6359,0,7.6359,18,35.12,history/*.json
+HANK-TECH-142,"README, CLAUDE.md del template y verificación de portabilidad end-to-end",Infra agéntica,done,2,222,119461,7977560,467463,8564706,862130,4.1469,0,4.1469,17,6.63,history/*.json
+HANK-TECH-143,Pruebas cruzadas: paridad de comportamiento template vs proyecto actual sobre `sample_forrajero.csv`,Infra agéntica,done,1,76,32482,1943755,185924,2162237,414311,1.256,0,1.256,9,7.94,history/*.json
+HANK-TECH-144,Backport de `run()` / `AgentResult` del template a `2026Q3_Chatbot` (opcional),Infra agéntica,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-145,"Test de regresión real para ""última ocurrencia"" en extraer_mapeo",Tests/Fixes,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-146,run-auditoria.sh --capturar debe persistir el brief aunque falte claude,Evaluación/Golden set,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-147,evaluacion/scripts/*.py del template rompe bajo Python < 3.10 (bloquea portabilidad de HANK-TECH-142),Evaluación/Golden set,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-148,Fecha de referencia del dataset y resolución de expresiones temporales relativas,Datos/CSV,done,3,198,60591,4349175,419938,4829902,261946,2.7833,0,2.7833,4,0.46,history/*.json
+HANK-TECH-149,"Transparencia sobre límites de las tools en la explicación (filtro no aplicado, sustitución, promesas no ejecutables)",Datos/CSV,done,2,120,32682,2506147,269586,2808535,530813,1.6558,0,1.6558,10,3.95,history/*.json
+HANK-TECH-150,Abstenerse de graficar cuando la variable central no está en el dataset (clima) y declarar la ausencia,Lógica de dominio,done,1,66,19982,1389311,138121,1547480,481554,0.9061,0,0.9061,12,4.16,history/*.json
+HANK-TECH-151,"Resolución de valores categóricos: valores completos en schema_summary, sinónimos y no negar existencia sin ChartError",Gráficos/Tools,done,1,108,24633,2467843,151720,2644304,593212,1.2006,0,1.2006,11,6.42,history/*.json
+HANK-TECH-152,filter_val multivalor (lista/isin) y regla para comparar valores de una misma columna,Datos/CSV,cancelled,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-153,Respaldo muestral por grupo (n) en el summary y salvedades de composición en la explicación,Agente/LLM,done,1,184,99820,5216856,362948,5679808,1069903,3.0782,0,3.0782,16,18.87,history/*.json
+HANK-TECH-154,"Reglas de dominio climáticas: campaña seca/fría, salida del invierno, evento de lluvia y proxy sin dato",Lógica de dominio,cancelled,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-155,"Guía de dominio ganadero en el system prompt: salvedades, equivalencias EV/raciones y ruteo de tools",Lógica de dominio,done,1,56,20436,1137609,133730,1291831,468260,0.8473,0,0.8473,9,3.96,history/*.json
+HANK-TECH-156,soporte_animal: exponer tasa_media/superficie/ms_disponible en el summary y modo inverso n_ev,Lógica de dominio,cancelled,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-157,Comparación contra baseline: línea de referencia en bar_chart y desvío estacional en line_chart,Lógica de dominio,cancelled,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-158,Convergencia de claves de faltantes en auditor-respuestas,Evaluación/Golden set,ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-159,Paquete `src/chatbot/prompt/`: extraer `_system_prompt` en secciones por archivo,Agente/LLM,done,1,102,40642,2591562,159409,2791715,422893,1.3987,0,1.3987,8,8.91,history/*.json
+HANK-TECH-160,"`data.py`: cobertura temporal, columna `Mes` y valores categóricos completos en `schema_summary`",Datos/CSV,done,1,98,41416,2448015,188729,2678258,519676,1.4561,0,1.4561,10,8.17,history/*.json
+HANK-TECH-161,"Paquete `src/chatbot/charts/`: separar filtros, agregación, tools básicas y soporte",Gráficos/Tools,done,1,120,47089,3566774,198868,3812851,642469,1.7609,0,1.7609,12,10.26,history/*.json
+HANK-TECH-162,"Flujo sin tool call: `tool_choice=auto`, `answer()` devuelve `(None, texto)` y `app.py` lo renderiza",UI Streamlit,done,1,112,35991,2907797,171803,3115703,716697,1.4622,0,1.4622,14,7.13,history/*.json
+HANK-TECH-163,Preparar la corrida de verificación post-refinamiento (sin API),Tests/Fixes,done,1,92,29066,2948341,206578,3184077,508312,1.4713,0,1.4713,10,6.51,history/*.json
+HANK-TECH-164,Corrida de verificación del golden set y comparación contra la línea de base `20260914-185756`,Evaluación/Golden set,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-165,Curar `respuesta_esperada` del golden set (68 entradas),Evaluación/Golden set,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-166,Correr el sanity check (vencido desde 2026-09-03),Infra agéntica,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-167,Regenerar el mapa del sistema,Docs/Presentación,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-168,Consolidar `## [Sin publicar]` del CHANGELOG en secciones fechadas,Deploy/Export,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-169,Protocolo de procesos largos en `workflow_orchestrator.md` / `coder.md`,Infra agéntica,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-170,`tickets.json` sin lock en `update_ticket_status.py` / `register_ticket.py`,Infra agéntica,blocked,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-171,Instrumentar el consumo pay-per-token del chatbot,Infra agéntica,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-172,Documentar los dos canales de facturación del proyecto,Infra agéntica,ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-173,`run_modelo.py`: abortar la corrida ante error de crédito o autenticación,Infra agéntica,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-174,Reapuntar la config GitHub a AgroBot-Hank y documentar el flujo de export,Deploy/Export,done,1,82,22792,1681809,150039,1854722,466350,1.0172,0,1.0172,9,4.01,history/*.json
+HANK-TECH-175,scripts/export_agrobot.py: export de la solución por lista blanca + overlay,Deploy/Export,done,1,144,69852,3840122,300751,4210869,1188805,2.3554,0,2.3554,18,13.9,history/*.json
+HANK-TECH-176,"Overlay export/AgroBot-Hank/: README, .gitignore, LICENSE y dataset sintético",Deploy/Export,done,1,168,52351,5183047,305081,5540647,159220,2.4419,0,2.4419,2,0.34,history/*.json
+HANK-TECH-177,"Crear el repo privado LichiReinoso/AgroBot-Hank, exportar, publicar y verificar",Deploy/Export,done,1,134,47444,3087164,220571,3355313,572854,1.7351,0,1.7351,10,11.31,history/*.json
+HANK-TECH-178,Corregir link roto a docs/arquitectura_sistema.md en el README publicado de AgroBot-Hank,Tests/Fixes,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-179,Sanitizar HANK-ADR-021/HANK-ADR-022: quitar ruta absoluta local y referencias colgantes a Sue,Infra agéntica,not_ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-180,Regenerar las docs autogeneradas y corregir las citas a charts.py en CLAUDE.md,Gráficos/Tools,ready,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-181,Convertir el xlsx a data/tasas_crecimiento_tapalqueii.csv y repuntar referencias,Lógica de dominio,done,1,38,11047,608213,129159,748457,58289,0.6407,0,0.6407,1,0.67,history/*.json
+HANK-TECH-182,"Estructura 02-preguntas: fuente, preguntas literales y pre-registro",Evaluación/Golden set,done,1,104,40306,2394960,270107,2705477,60847,1.6385,0,1.6385,1,0.16,history/*.json
+HANK-TECH-183,Parametrizar run_pregunta.py / build_respuestas.py por ronda,Evaluación/Golden set,done,1,46,14946,815586,152773,983351,54590,0.7746,0,0.7746,1,0.15,history/*.json
+HANK-TECH-184,Ronda 3 en el golden set + import de fragmentos a una corrida de auditoría,Evaluación/Golden set,done,1,78,23273,1582585,232511,1838447,68664,1.2227,0,1.2227,1,0.21,history/*.json
+HANK-TECH-185,Gráficos PNG desde la tool call + 02-respuestas.docx,Gráficos/Tools,done,1,48,13261,836711,138025,988045,58370,0.7223,0,0.7223,1,0.16,history/*.json
+HANK-TECH-186,Documentar el flujo preguntas → respuestas → auditoría,Evaluación/Golden set,done,1,42,11788,677321,136292,825443,53917,0.665,0,0.665,1,0.12,history/*.json
+HANK-TECH-187,"Corrida ronda 3: 40 respuestas, docx y auditoría",Evaluación/Golden set,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-188,Simular la solución con claude -p (suscripción) reusando answer_trace,Evaluación/Golden set,done,1,58,17568,1144132,169796,1331554,59484,0.9165,0,0.9165,1,0.14,history/*.json
+HANK-TECH-189,Tests de auditoria_preguntas esperan IDs sin prefijo HANK-,Evaluación/Golden set,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-190,Marcar obsoletas las preguntas normalizadas de ronda 2 del golden set,Evaluación/Golden set,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-191,Corrida espuria {S} en auditoria.json y history/auditoria,Evaluación/Golden set,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-192,Cargar el CSV de precipitaciones como segundo dataset,Datos/CSV,done,1,40,11031,631982,149459,792512,60717,0.6998,0,0.6998,1,0.19,history/*.json
+HANK-TECH-193,Parámetro dataset en las tools genéricas,Datos/CSV,done,1,48,10272,785653,127728,923701,56296,0.6622,0,0.6622,1,0.14,history/*.json
+HANK-TECH-194,System prompt para dos datasets (base + clima),Lógica de dominio,done,1,46,12347,786530,143823,942746,61729,0.7308,0,0.7308,1,0.27,history/*.json
+HANK-TECH-195,Cablear load_datasets() en la app y los scripts,Datos/CSV,done,1,54,11348,1028679,139191,1179272,59950,0.7471,0,0.7471,1,0.18,history/*.json
+HANK-TECH-196,Tool de cruce lluvia vs tasa de crecimiento,Lógica de dominio,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-197,Curar golden set: preguntas de lluvia que esperan no_tool,Evaluación/Golden set,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-198,Ronda 03 en ROUNDS + 03-preguntas.md + título por ronda,Evaluación/Golden set,done,1,38,11273,679250,154339,844900,57322,0.7101,0,0.7101,1,0.17,history/*.json
+HANK-TECH-199,Pre-registro de la ronda 03,Evaluación/Golden set,done,1,42,21113,769963,164644,955762,60334,0.8571,0,0.8571,1,0.24,history/*.json
+HANK-TECH-200,comparar_rondas.py + sección en FLUJO.md,Otros,done,1,42,11841,744208,133004,889095,60824,0.6807,0,0.6807,1,0.17,history/*.json
+HANK-TECH-201,"Corrida ronda 03: 40 simuladas, docx, auditoría y comparación",Evaluación/Golden set,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-202,Lluvia agregada con mean presentada como total anual (P17),Lógica de dominio,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-203,"Explicación afirma datos que no salieron de ninguna tool call (P09, P39)",Agente/LLM,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-204,answer() acepta historial multi-turno y devuelve la tool usada,Otros,done,1,54,11700,945545,139900,1097199,57459,0.646,0.4165,1.0625,1,0.12,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-205,Sección de prompt para interpretar seguimientos,Agente/LLM,done,1,48,8922,865063,143431,1017464,58386,0.6208,0.3256,0.9463,1,0.09,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-206,El chat Streamlit pasa el historial al agente; actualizar alcance en CLAUDE.md,UI Streamlit,done,1,44,6486,756752,117666,880948,57713,0.5109,0.4268,0.9376,1,0.1,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-207,Validación manual del multi-turno en el chat + modo SQL (HANK-TECH-059/208/209),Tests/Fixes,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-208,Sección prompt/sql.py adaptada al dominio y cableada al system prompt,Agente/LLM,done,1,70,17192,1239212,220920,1477394,70335,0.9423,0.7155,1.6578,1,0.16,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-209,consultar_sql en answer()/answer_trace() como complemento de las tools + app.py,Evaluación/Golden set,done,1,46,17173,856637,158489,1032345,65021,0.7404,1.0063,1.7467,1,0.11,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-210,Trazas de las llamadas al LLM con MLflow,Infra agéntica,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-211,Capa service.py entre la UI y la lógica de IA,UI Streamlit,done,1,46,12158,757645,184070,953919,59932,0.7366,0.4521,1.1886,1,0.12,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-212,"Estilo de gráficos del fork (paleta, valores, dona, ortografía)",Gráficos/Tools,done,1,64,15326,1408511,170759,1594660,177779,0.8098,0.9476,1.7574,3,0.2,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-213,Proveedores de LLM intercambiables,Agente/LLM,done,1,54,13891,1075111,159160,1248216,63198,0.7373,0.9147,1.6519,1,0.13,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-214,Lectura robusta de CSV/XLSX y ajustes del prompt SQL,Datos/CSV,done,1,48,12344,880088,149356,1041836,60166,0.6734,0.8326,1.5059,1,0.13,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-215,"UI nueva AgroBot: portada, accesos rápidos, FAQ y tema",Evaluación/Golden set,done,1,42,11888,773435,144157,929522,63205,0.6408,0.6532,1.294,1,0.11,"history/*.json+usage.csv(refine,est)"
+HANK-TECH-216,"Guarda SQL contra SUM(""Superficie ha"") en _sql_loop",Otros,done,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-217,Guardas SQL de dominio en _sql_loop: columnas calificadas y backtracking del regex de denominador,Datos/CSV,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato
+HANK-TECH-218,Guarda dedup_by eludible y aviso de rotación impreciso en gráficos,Lógica de dominio,pending,0,0,0,0,0,0,0,0,0,0,0,0,sin dato

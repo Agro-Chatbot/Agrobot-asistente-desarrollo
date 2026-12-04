@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "P14",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:13:46.934537+00:00",
+  "duration_s": 21.386,
+  "dry_run": false,
+  "query": "¿Qué campo tiene el mejor promedio histórico de crecimiento de verdeos para el mes de octubre?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "order": "desc",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Verdeo de avena",
+              "Verdeo de maiz",
+              "Verdeo de triticale",
+              "Verdeo de sorgo",
+              "Verdeo de raigras",
+              "Verdeo de verano"
+            ]
+          },
+          {
+            "col": "Mes",
+            "vals": "Octubre"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": "Carro Quemado    36.3  (n=26, n_no_nulo=19)\nEl Caminante    45.28  (n=14, n_no_nulo=12)\nEl Progreso    81.58  (n=51, n_no_nulo=26)\nEl Puesto    50.99  (n=35, n_no_nulo=25)\nLa Familia    49.62  (n=28, n_no_nulo=22)\nMis Hijos    46.84  (n=7, n_no_nulo=5)\nRonald    69.36  (n=22, n_no_nulo=16)\n\nLínea de referencia (promedio): 54.28\nPor encima del promedio: El Progreso, Ronald\nPor debajo del promedio: Carro Quemado, El Caminante, El Puesto, La Familia, Mis Hijos",
+  "explanation": "## Crecimiento promedio de verdeos en octubre — por campo\n\n**El Progreso lidera con 81,58 kg MS/ha/día**, seguido por Ronald con 69,36 kg MS/ha/día — ambos son los únicos campos por encima del promedio general de 54,28 kg MS/ha/día. El resto de los campos se ubica entre 36 y 51 kg MS/ha/día.\n\nAlgunas salvedades a tener en cuenta:\n\n- **El Progreso** tiene el mayor respaldo muestral (n=51 registros en octubre), aunque solo 26 tienen valor cargado — el otro 50% no tiene medición, lo que puede sesgar el promedio hacia arriba si se midió en los mejores momentos.\n- **Ronald** también tiene buen respaldo (n=22, con 16 valores), lo que da más confianza a su promedio.\n- **Mis Hijos** tiene muy pocos registros (n=7, solo 5 con valor), por lo que su promedio de 46,84 kg MS/ha/día debe tomarse con cautela.\n- Solo **7 de los 32 campos** del dataset tienen registros de verdeos en octubre — los demás no tienen datos para este recurso y mes.\n\n> Los verdeos considerados fueron: Verdeo de invierno, Verdeo de avena, Verdeo de maíz, Verdeo de triticale, Verdeo de sorgo, Verdeo de raigrás y Verdeo de verano.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

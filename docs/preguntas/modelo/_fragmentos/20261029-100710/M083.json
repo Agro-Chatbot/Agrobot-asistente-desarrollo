@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M083",
+  "grupo": "P39",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Interacción con el Clima y Precipitaciones",
+  "timestamp": "2026-10-29T13:31:54.710215+00:00",
+  "duration_s": 11.768,
+  "dry_run": false,
+  "query": "¿Cuánto cayó la producción de pasto respecto al histórico en los meses con menos de 30 mm de lluvia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene datos de lluvia ni precipitaciones** (mm): no existe ninguna columna de clima (temperatura, lluvia, humedad ni similares), ni de forma directa ni derivada.\n\nPor eso no es posible identificar qué meses tuvieron menos de 30 mm, y en consecuencia tampoco comparar la producción de pasto en esos meses con el histórico.\n\n---\n\n**¿Qué sí puedo mostrarte con los datos disponibles?**\n\nAlgunas alternativas que responden preguntas cercanas a la tuya:\n\n1. **Evolución mensual de la tasa de crecimiento** (`Kg MS ha/día` promedio por `Mes` o por `Fecha`) — sirve para ver en qué meses la producción suele ser más baja históricamente.\n2. **Comparación por estación** (`Estacion`) — ver si el verano o el invierno muestran caídas sistemáticas respecto al promedio anual.\n3. **Comparación año a año** por mes o estación — si tenés referencia externa de qué años fueron secos, podés pedirme que compare esos años contra el resto.\n4. **Producción total de MS por año** (`soporte_animal`) — para ver si hubo años con producción total notablemente menor al promedio histórico.\n\n¿Querés que arme alguna de estas consultas?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P39.json"
+}

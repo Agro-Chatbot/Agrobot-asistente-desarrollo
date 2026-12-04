@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "P12",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:12:55.194305+00:00",
+  "duration_s": 20.046,
+  "dry_run": false,
+  "query": "Comparame la tasa de crecimiento promedio de Bunge contra Don Julio este mes.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "Bunge",
+              "Don Julio"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Bunge    15.9  (n=50, n_no_nulo=40)\nDon Julio    14.93  (n=90, n_no_nulo=18)",
+  "explanation": "## Tasa de crecimiento promedio — Bunge vs. Don Julio | Agosto 2026 (1–21)\n\n> **Período efectivo:** 1 al 21 de agosto de 2026 (mes parcial, última fecha disponible en el dataset).\n\n| Campo | Kg MS ha/día | n registros | n con valor |\n|---|---|---|---|\n| **Bunge** | **15,9** | 50 | 40 (80%) |\n| Don Julio | 14,93 | 90 | 18 (20%) |\n\n**Bunge supera levemente a Don Julio** en la tasa de crecimiento promedio de agosto (15,9 vs 14,93 kg MS ha/día), una diferencia de ~1 kg MS ha/día.\n\nSin embargo, el dato más importante es la **cobertura de valores de Don Julio**: solo 18 de sus 90 registros tienen valor cargado (20%), lo que hace que su promedio sea muy poco representativo — hay que tomarlo con cautela. Bunge, en cambio, tiene un 80% de sus registros con valor, lo que da mayor confianza a su media.\n\n> ⚠️ Si querés un resultado más robusto para Don Julio, valdría la pena revisar si faltan cargas de datos en ese campo para el período.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "M021",
+  "grupo": "P01",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-11-03T23:09:26.142614+00:00",
+  "duration_s": 23.539,
+  "dry_run": false,
+  "query": "¿Qué diferencia de tasa de crecimiento tengo hoy entre el Lote 4 y el Lote 8 de mi campo (Il Garda)?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Il Garda"
+          },
+          {
+            "col": "Lote",
+            "vals": [
+              "4",
+              "8"
+            ]
+          }
+        ],
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "4    16.08  (n=1, n_no_nulo=1)\n8    24.16  (n=1, n_no_nulo=1)",
+  "explanation": "## Tasa de crecimiento — Il Garda, Lote 4 vs Lote 8 (21/08/2026)\n\n> \"Hoy\" se resolvió como el **21/08/2026**, última fecha con datos en el dataset `tasas`.\n\n| Lote | Kg MS ha/día | n |\n|------|-------------|---|\n| **4** | 16,08 | 1 |\n| **8** | 24,16 | 1 |\n| **Diferencia** | **+8,08** a favor del Lote 8 | — |\n\nEl **Lote 8 crece un 50% más rápido** que el Lote 4 en esta fecha: 24,16 vs 16,08 kg MS/ha/día, una diferencia de **8,08 kg MS/ha/día**. Ambos valores corresponden a un único registro (n=1 cada uno), típico de una medición puntual de tasa, por lo que no hay dispersión que ponderar. En el contexto de salida del invierno (agosto), ambas tasas son relativamente moderadas, lo que es esperable para la época; la diferencia puede reflejar distintos recursos forrajeros, estado del lote o manejo reciente — ¿querés ver el recurso de cada lote para contextualizarlo?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P01.json"
+}

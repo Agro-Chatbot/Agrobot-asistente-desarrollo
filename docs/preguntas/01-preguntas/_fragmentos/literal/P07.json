@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "P07",
+  "variant": "literal",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:44:46.938108+00:00",
+  "duration_s": 23.703,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la alfalfa comparada con la festuca este mes?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura de alfalfa",
+        "date_from": "2025-07-01",
+        "date_to": "2025-07-31"
+      },
+      "error": "El valor 'Pastura de alfalfa' no existe en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura base alfalfa', 'Pastura consociada', 'Pastura de agropiro', 'Pastura de agropiro y festuca', 'Pastura de festuca', 'Promocion de raigras', 'Promocion intensiva de raigras', 'Silo de maiz', 'Verdeo de avena', 'Verdeo de invierno', 'Verdeo de maiz', 'Verdeo de raigras', 'Verdeo de sorgo', 'Verdeo de triticale', 'Verdeo de verano']"
+    },
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "date_from": "2025-07-01",
+        "date_to": "2025-07-31"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural                      8.038885\nPastura base alfalfa              12.486946\nPastura consociada                13.851865\nPastura de agropiro               12.282825\nPastura de agropiro y festuca     10.970440\nPastura de festuca                10.616460\nPromocion de raigras              17.051740\nPromocion intensiva de raigras    25.016477\nVerdeo de avena                   19.001709\nVerdeo de invierno                18.019788\nVerdeo de maiz                     0.000000\nVerdeo de verano                   0.000000",
+  "explanation": "### Tasa de crecimiento de julio 2025: Pastura base alfalfa vs. Festuca\n\nEl gráfico muestra el promedio de **Kg MS ha/día** para todos los recursos en julio 2025. Aquí el detalle de lo que nos interesa:\n\n| Recurso | Kg MS ha/día promedio |\n|---|---|\n| 🟢 **Pastura base alfalfa** | **12,5 kg MS/ha/día** |\n| 🔵 **Pastura de festuca** | **10,6 kg MS/ha/día** |\n\n### Conclusión\n\n- La **pastura base alfalfa** supera a la festuca en este mes por **~1,9 kg MS/ha/día** (+18%), lo que es esperable en invierno ya que la alfalfa suele mostrar mayor actividad que la festuca incluso con frío moderado.\n- Ambas se ubican **por debajo de los verdeos de invierno y raigras** (17–25 kg MS/ha/día), que son las opciones de mayor producción en este momento del año.\n\n> ⚠️ **Nota:** En el dataset no existe una categoría \"alfalfa\" pura; el recurso más cercano es \"Pastura base alfalfa\". Si manejás lotes con pura alfalfa, los datos podrían estar registrados bajo otro nombre.\n\n¿Querés ver la evolución mes a mes de ambas pasturas o el detalle por campo?",
+  "status": "ok"
+}

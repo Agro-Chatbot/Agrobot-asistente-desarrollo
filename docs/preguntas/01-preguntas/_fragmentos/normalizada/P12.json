@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P12",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:47:07.266871+00:00",
+  "duration_s": 5.646,
+  "dry_run": false,
+  "query": "Comparame la tasa de crecimiento promedio del campo LA FRANCIA contra el campo La Oración en agosto de 2026.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "LA FRANCIA",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "Campo\nLA FRANCIA    27.160903",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

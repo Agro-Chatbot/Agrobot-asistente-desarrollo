@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "M011",
+  "grupo": "E11",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "C. Impacto de sequía en el crecimiento del recurso",
+  "timestamp": "2026-09-15T15:52:09.016809+00:00",
+  "duration_s": 19.039,
+  "dry_run": false,
+  "query": "¿Cómo impactó la sequía de 2022/2023 en el crecimiento del campo natural?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Estacion",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Campo natural",
+        "group_by": "Anio"
+      }
+    }
+  ],
+  "summary": "-- Anio=2019 --\nInvierno    5.889  (n=2430, n_no_nulo=1153)\nOtoño    15.24  (n=2565, n_no_nulo=1909)\nPrimavera    13.4  (n=2430, n_no_nulo=1777)\nVerano    23.58  (n=2430, n_no_nulo=1671)\n-- Anio=2020 --\nInvierno    7.194  (n=2772, n_no_nulo=1293)\nOtoño    13  (n=2772, n_no_nulo=1823)\nPrimavera    18.69  (n=2926, n_no_nulo=2028)\nVerano    15.98  (n=2692, n_no_nulo=2242)\n-- Anio=2021 --\nInvierno    7.338  (n=2790, n_no_nulo=1945)\nOtoño    13.88  (n=2790, n_no_nulo=2153)\nPrimavera    23.17  (n=2945, n_no_nulo=2319)\nVerano    22.35  (n=2788, n_no_nulo=1625)\n-- Anio=2022 --\nInvierno    4.745  (n=2808, n_no_nulo=1952)\nOtoño    17.95  (n=2808, n_no_nulo=1853)\nPrimavera    13.34  (n=2964, n_no_nulo=2025)\nVerano    21.86  (n=2806, n_no_nulo=2026)\n-- Anio=2023 --\nInvierno    5.494  (n=2808, n_no_nulo=1496)\nOtoño    10.66  (n=2808, n_no_nulo=2094)\nPrimavera    18.79  (n=2964, n_no_nulo=2166)\nVerano    20.87  (n=2808, n_no_nulo=2165)\n-- Anio=2024 --\nInvierno    5.082  (n=3078, n_no_nulo=1566)\nOtoño    16.66  (n=2916, n_no_nulo=1369)\nPrimavera    22.51  (n=2916, n_no_nulo=1905)\nVerano    27.11  (n=2886, n_no_nulo=1871)\n-- Anio=2025 --\nInvierno    10.09  (n=4223, n_no_nulo=2380)\nOtoño    17.63  (n=3978, n_no_nulo=2294)\nPrimavera    31.31  (n=4812, n_no_nulo=3759)\nVerano    23.09  (n=4114, n_no_nulo=3208)\n-- Anio=2026 --\nInvierno    9.763  (n=4265, n_no_nulo=2060)\nOtoño    15.14  (n=4869, n_no_nulo=3684)\nPrimavera    sin datos  (n=0, n_no_nulo=0)\nVerano    14.48  (n=3150, n_no_nulo=2535)",
+  "explanation": "### Lo que muestran los datos de Campo natural\n\nAquí un resumen por las estaciones más informativas:\n\n| Estación | 2021 | **2022** | **2023** | 2024 |\n|---|---|---|---|---|\n| Verano | 22,35 | 21,86 | 20,87 | 27,11 |\n| Primavera | 23,17 | 13,34 ⬇️ | 18,79 | 22,51 |\n| Otoño | 13,88 | 17,95 | 10,66 ⬇️ | 16,66 |\n| Invierno | 7,34 | 4,75 ⬇️ | 5,49 | 5,08 |\n\n**Observaciones principales:**\n\n- **Primavera 2022** registra la caída más marcada en toda la serie: 13,3 kg MS/ha/día, muy por debajo de 2021 (23,2) y 2023 (18,8). Esto coincide con lo que vos mencionás como período de sequía.\n- **Otoño 2023** también aparece como el más bajo de todos los otoños: 10,7 kg MS/ha/día.\n- El **verano fue relativamente estable** en 2022 y 2023, sin caídas tan pronunciadas.\n- **2024 y 2025 muestran una recuperación clara**, especialmente en primavera y verano.\n\n⚠️ **Salvedad clave:** estas diferencias pueden reflejar factores climáticos (como la sequía que mencionás), pero también cambios en la cantidad de lotes medidos, la distribución de mediciones por campo, o decisiones de manejo. El dataset no permite aislar el efecto climático de otros factores.\n\n¿Querés que profundice en algún campo o estación en particular?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

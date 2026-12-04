@@ -1,0 +1,53 @@
+{
+  "last_update": "2026-09-10 14:24",
+  "generated_by": "scripts/system_map.py",
+  "agents": [
+    "architect",
+    "backlog-manager",
+    "code-reviewer",
+    "coder",
+    "coordinator",
+    "cost-monitor",
+    "data-analyst",
+    "diagram-designer",
+    "evaluador-dominio",
+    "github-sync",
+    "planner",
+    "sanity-auditor",
+    "security-reviewer",
+    "test-writer",
+    "workflow_orchestrator"
+  ],
+  "agents_total": 15,
+  "actionable": 11,
+  "internal": 3,
+  "playbook": 1,
+  "unknown_agents": [],
+  "user_level_agents": [
+    "cost-monitor",
+    "data-analyst"
+  ],
+  "runners": [
+    "run-ticket.sh",
+    "run-parallel.sh",
+    "run-sanity.sh",
+    "run-docs.sh"
+  ],
+  "skills": [
+    "iniciar",
+    "project-status",
+    "mapa",
+    "sanity-check",
+    "scrum",
+    "salir"
+  ],
+  "rendered": [
+    "system_map.svg",
+    "system_map.png"
+  ],
+  "viewer": "system_map.html",
+  "inputs_fingerprint": {
+    "count": 20,
+    "max_mtime": 1789061026.8135757
+  }
+}

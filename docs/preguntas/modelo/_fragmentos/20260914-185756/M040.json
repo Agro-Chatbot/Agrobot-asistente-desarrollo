@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "M040",
+  "grupo": "P10",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-14T22:07:43.527814+00:00",
+  "duration_s": 11.425,
+  "dry_run": false,
+  "query": "¿Cuál es la brecha de crecimiento entre el Campo natural y las pasturas implantadas el 2026-08-21 en el campo SAN MIGUEL?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "SAN MIGUEL",
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural            9.661585\nPastura base alfalfa    13.905019\nPastura de agropiro     12.776209\nPromocion de raigras    24.241452\nVerdeo de avena         19.656555",
+  "explanation": "## Brecha de crecimiento – Campo SAN MIGUEL | 21 de agosto de 2026\n\nEl gráfico muestra la tasa de crecimiento media (kg MS/ha/día) de cada tipo de recurso forrajero en el campo SAN MIGUEL para esa fecha. A continuación, la comparación contra el **Campo natural (9,66 kg MS/ha/día)**:\n\n| Recurso | kg MS/ha/día | Brecha vs. Campo natural |\n|---|---|---|\n| **Campo natural** | 9,66 | — |\n| Pastura base alfalfa | 13,91 | **+4,24 kg (+44%)** |\n| Pastura de agropiro | 12,78 | **+3,11 kg (+32%)** |\n| Verdeo de avena | 19,66 | **+10,00 kg (+103%)** |\n| Promoción de raigrás | 24,24 | **+14,58 kg (+151%)** |\n\n### 🔑 Insight principal\n\n> La **Promoción de raigrás** es el recurso de mayor productividad, casi **2,5 veces** la tasa del Campo natural. En pleno invierno-inicio de primavera (agosto), los recursos implantados y semi-implantados muestran brechas muy significativas, lo que refuerza su rol estratégico para cubrir el bache forrajero invernal. La pastura base alfalfa y el agropiro, aunque más moderados, también superan ampliamente al campo natural.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

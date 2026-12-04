@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P25",
+  "variant": "literal",
+  "categoria": "Comparaciones Cruzadas Avanzadas (Lote vs. Recurso vs. Campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:20:44.826924+00:00",
+  "duration_s": 20.033,
+  "dry_run": false,
+  "query": "¿El lote de ryegrass del Campo Gabi está rindiendo más que el de ryegrass del Campo La Paz?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Antes de graficar, necesito aclarar un punto: el término **\"ryegrass\"** (raigrás) coincide con **tres valores distintos** de la columna `Recurso` en el dataset:\n\n1. **\"Verdeo de raigras\"** – siembra anual de raigrás como cultivo de invierno.\n2. **\"Promocion de raigras\"** – promoción de raigrás natural/espontáneo.\n3. **\"Promocion intensiva de raigras\"** – idem pero con manejo intensificado.\n\n¿A cuál te referís? ¿O querés que compare los tres tipos combinados entre Campo Gabi y Campo La Paz?",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

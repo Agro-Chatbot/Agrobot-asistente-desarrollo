@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M006",
+  "grupo": "E06",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-15T15:51:10.494210+00:00",
+  "duration_s": 14.895,
+  "dry_run": false,
+  "query": "¿Cómo se comparan las tasas de crecimiento promedio entre campañas (2019–2026)?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean"
+      }
+    }
+  ],
+  "summary": "2019    15.9  (n=12231, n_no_nulo=8006)\n2020    15.51  (n=15065, n_no_nulo=9866)\n2021    18.87  (n=16195, n_no_nulo=11501)\n2022    16.93  (n=18072, n_no_nulo=12569)\n2023    17.71  (n=19982, n_no_nulo=14078)\n2024    22.58  (n=22959, n_no_nulo=13173)\n2025    28.1  (n=39441, n_no_nulo=26912)\n2026    20.2  (n=32176, n_no_nulo=21648)",
+  "explanation": "### Tasa de crecimiento promedio por campaña (2019–2026)\n\nAquí el resumen de los resultados:\n\n| Campaña | Kg MS/ha/día | n registros |\n|---------|-------------|-------------|\n| 2019 | 15,9 | 12.231 |\n| 2020 | 15,5 | 15.065 |\n| 2021 | 18,9 | 16.195 |\n| 2022 | 16,9 | 18.072 |\n| 2023 | 17,7 | 19.982 |\n| 2024 | 22,6 | 22.959 |\n| **2025** | **28,1** | 39.441 |\n| 2026* | 20,2 | 32.176 |\n\n---\n\n#### 📌 Principales observaciones:\n\n1. **Tendencia general creciente:** se observa un aumento sostenido desde las campañas 2019–2020 (~15,5–15,9 kg MS/ha/día) hasta 2025, el año con la tasa más alta registrada (28,1 kg MS/ha/día).\n\n2. **2021 como primer repunte:** tras el piso de 2020, 2021 mostró una recuperación importante, aunque 2022 retrocedió levemente antes de retomar la senda ascendente.\n\n3. **Salto marcado en 2024–2025:** el promedio saltó de 22,6 en 2024 a 28,1 en 2025, el nivel más alto de toda la serie.\n\n4. **2026 es parcial** (datos hasta el 21/08/2026, aproximadamente hasta agosto): el promedio de 20,2 no debe compararse directamente con el resto de los años completos, ya que la primavera y el verano —estaciones de mayor crecimiento— aún no están incluidos.\n\n---\n\n#### ⚠️ Salvedad importante sobre la comparación entre campañas:\nLas medias anuales **mezclan lotes, recursos y estaciones con cobertura distinta año a año**: los años más recientes (2025, 2026) tienen notablemente más registros (`n`), lo que puede reflejar tanto mayor crecimiento real como mayor cantidad de lotes o pasturas relevadas. También, **2019 es parcial** (datos desde el 05/01/2019). Para un análisis más preciso, es recomendable comparar por **estación** dentro de cada año. ¿Querés verlo así?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

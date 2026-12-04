@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P31",
+  "variant": "literal",
+  "categoria": "Cálculo de Raciones y Dinámica de Carga",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:27:57.997953+00:00",
+  "duration_s": 11.19,
+  "dry_run": false,
+  "query": "Ranking de campos según la cantidad de kilos de pasto generados por milímetro de lluvia caído.",
+  "calls": [],
+  "summary": null,
+  "explanation": "El dataset **no tiene datos de precipitaciones** (lluvia, mm, etc.): esa variable no existe en ninguna columna, ni de forma directa ni derivada. Por lo tanto, no es posible calcular kg MS / mm de lluvia para ningún campo.\n\n---\n\n**Lo que sí puedo mostrarte con los datos disponibles:**\n\n1. **Ranking de campos por producción total de MS (kg MS):** cuántos kilos de pasto generó cada campo en un período dado.\n2. **Ranking de campos por tasa de crecimiento promedio (kg MS/ha/día):** eficiencia productiva relativa entre campos.\n3. **Ranking de campos por producción de MS por hectárea:** normalizado por superficie, para comparar campos de distinto tamaño.\n\n¿Querés que arme alguno de estos rankings? Si tenés los datos de lluvia por campo en otra fuente, podés cruzarlos vos con los valores que te devuelva cualquiera de estas consultas.",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

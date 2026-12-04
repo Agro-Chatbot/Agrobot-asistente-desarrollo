@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "P22",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:18:49.165619+00:00",
+  "duration_s": 10.512,
+  "dry_run": false,
+  "query": "¿Cuál es el recurso forrajero de Los Amigos que más rápido recupera la tasa de crecimiento después de una lluvia?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Esta pregunta no puedo responderla con los datos disponibles, por dos razones:\n\n1. **El dataset no tiene datos de lluvia.** No existe ninguna columna de precipitación, mm de lluvia ni temperatura. No hay forma de identificar cuándo ocurrió una lluvia ni de medir el tiempo de respuesta posterior de la tasa de crecimiento.\n\n2. **Inferir lluvia a partir de la tasa de crecimiento no es válido.** Un salto en `Kg MS ha/día` puede deberse a la estación, al tipo de recurso, al manejo del lote u otros factores. Usarlo como proxy de lluvia llevaría a conclusiones sin sustento.\n\n---\n\n**¿Qué sí puedo mostrarte sobre Los Amigos?**\n\nCon los datos disponibles podría responder preguntas como:\n\n- 📊 **¿Cuál es la tasa de crecimiento promedio por recurso en Los Amigos?** (para ver qué recurso tiene mayor productividad media)\n- 📈 **¿Cómo evoluciona la tasa de crecimiento por recurso a lo largo del año o por estación?** (para ver el comportamiento estacional de cada recurso)\n- 🔍 **¿Qué recurso tiene mayor variabilidad en su tasa de crecimiento?** (un histograma o dispersión por recurso)\n\n¿Te sirve alguna de estas alternativas?",
+  "status": "no_tool",
+  "modo": "simulado_claude_p"
+}

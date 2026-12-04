@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "M055",
+  "grupo": "P18",
+  "variante": "literal",
+  "corrida": "20260914-185756",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-14T22:09:47.776368+00:00",
+  "duration_s": 12.458,
+  "dry_run": false,
+  "query": "¿A partir de cuántos milímetros de lluvia en el mes empiezo a ver un salto en la tasa de crecimiento del Lote 14agropiro de Mis Hijos?",
+  "calls": [
+    {
+      "name": "scatter_plot",
+      "input": {
+        "x": "Kg MS ha/día",
+        "y": "Kg MS ha/día",
+        "filter_col": "Lote",
+        "filter_val": "14agropiro"
+      }
+    }
+  ],
+  "summary": "n=254, correlación(Kg MS ha/día, Kg MS ha/día)=1.000",
+  "explanation": "Hay un problema importante con tu pregunta: **el dataset no incluye datos de precipitaciones (lluvia en mm)**. Solo contiene:\n\n- `Fecha`, `Campo`, `Lote`, `Recurso`\n- `Kg MS ha/día` (tasa de crecimiento)\n- `Superficie ha`, `Año`, `Estación`\n\nPor lo tanto, **no es posible correlacionar la tasa de crecimiento del Lote 14agropiro de Mis Hijos con milímetros de lluvia** a partir de esta fuente de datos.\n\n---\n\n### ¿Qué sí puedo decirte con los datos disponibles?\n\nCon los **254 registros del Lote 14agropiro** puedo mostrarte:\n\n- 📅 **Estacionalidad**: cómo varía la tasa de crecimiento por estación/año (un proxy indirecto de lluvias y temperatura).\n- 📈 **Evolución temporal**: en qué fechas se observaron los mayores saltos en `Kg MS ha/día`.\n\n---\n\n### Para responder tu pregunta original necesitarías:\n\n| Dato faltante | Fuente sugerida |\n|---|---|\n| Lluvia mensual (mm) | Estación meteorológica del campo, INTA, SMN |\n| Cruzar con tasa de crecimiento | Excel/R/Python una vez integrado |\n\n¿Querés que analice la **variación estacional** de la tasa de crecimiento del Lote 14agropiro como aproximación? Eso puede darte una idea de en qué épocas se producen los \"saltos\" y correlacionarlo con las lluvias típicas de la zona. 🌱",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

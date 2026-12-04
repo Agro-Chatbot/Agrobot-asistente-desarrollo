@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M020",
+  "grupo": "E20",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "F. Estacionalidad y composición del recurso",
+  "timestamp": "2026-09-15T15:53:44.554992+00:00",
+  "duration_s": 15.026,
+  "dry_run": false,
+  "query": "¿Qué proporción de la superficie total corresponde a cada tipo de recurso?",
+  "calls": [
+    {
+      "name": "pie_chart",
+      "input": {
+        "category": "Recurso",
+        "value": "Superficie ha",
+        "agg": "sum"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural                     6.169676e+06\nPastura base alfalfa              1.561233e+05\nPastura consociada                8.970823e+05\nPastura de agropiro               1.429791e+05\nPastura de agropiro y festuca     2.099088e+05\nPastura de festuca                4.481514e+05\nPromocion de raigras              5.238809e+05\nPromocion intensiva de raigras    1.114434e+04\nSilo de maiz                      1.843058e+03\nVerdeo de avena                   5.772622e+04\nVerdeo de invierno                5.918380e+04\nVerdeo de maiz                    7.584306e+04\nVerdeo de raigras                 1.121000e+03\nVerdeo de sorgo                   7.022387e+03\nVerdeo de triticale               7.014314e+03\nVerdeo de verano                  4.037000e+03",
+  "explanation": "## Proporción de superficie por tipo de recurso\n\nEl gráfico muestra claramente el **enorme peso del Campo natural**, que concentra más de **6,17 millones de ha-registro** acumuladas, representando aproximadamente el **73–74% del total**. El resto se distribuye principalmente entre:\n\n| Recurso | Superficie acumulada (ha) | % aprox. |\n|---|---|---|\n| **Campo natural** | 6.169.676 | ~73,7% |\n| Pastura consociada | 897.082 | ~10,7% |\n| Pastura de festuca | 448.151 | ~5,4% |\n| Promoción de raigrás | 523.881 | ~6,3% |\n| Pastura de agropiro y festuca | 209.909 | ~2,5% |\n| Pastura base alfalfa | 156.123 | ~1,9% |\n| Pastura de agropiro | 142.979 | ~1,7% |\n| Verdeos (todos) | ~211.000 | ~2,5% |\n| Otros (Promo. intens., Silo) | ~13.000 | <0,2% |\n\n### Insights principales\n\n- 🌾 **El campo natural domina ampliamente** la base forrajera del CREA, representando casi las ¾ partes de toda la superficie registrada a lo largo del tiempo.\n- Las **pasturas implantadas** (festuca, agropiro, consociadas, alfalfa) suman en conjunto ~**11%**, siendo la pastura consociada la más relevante dentro de este grupo.\n- Las **promociones de raigrás** tienen un peso significativo (~6,3%), mientras que los **verdeos y silos** son recursos puntuales de menor superficie relativa (<3% entre todos).\n\n> ⚠️ Nota: los valores son **suma acumulada** de superficie a lo largo de todas las fechas registradas (2019–2026), por lo que un lote con muchas mediciones puede estar sumado varias veces. Reflejan peso relativo de cada recurso en el monitoreo, no superficie física única.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "P12",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:17:38.868261+00:00",
+  "duration_s": 21.16,
+  "dry_run": false,
+  "query": "Comparame la tasa de crecimiento promedio de Bunge contra Don Julio este mes.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "Bunge",
+              "Don Julio"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "reference_line": "mean",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "Bunge    15.9  (n=50, n_no_nulo=40)\nDon Julio    14.93  (n=90, n_no_nulo=18)\n\nLínea de referencia (promedio): 15.42\nPor encima del promedio: Bunge\nPor debajo del promedio: Don Julio",
+  "explanation": "## Tasa de crecimiento promedio — Bunge vs. Don Julio | Agosto 2026 (1 al 21)\n\n> **\"Este mes\"** se resolvió como **agosto 2026 hasta el 21/08/2026**, la última fecha con datos en `tasas` (mes y año parciales).\n\n**Bunge** lidera con **15,9 kg MS/ha/día** contra **14,93 kg MS/ha/día** de **Don Julio**, una diferencia de apenas ~1 kg MS/ha/día que los deja a ambos muy cerca del promedio conjunto (15,42 kg MS/ha/día).\n\n⚠️ **Salvedad importante sobre Don Julio:** sus 90 registros del período tienen solo **18 con valor cargado** (n_no_nulo=18 vs. n=90), lo que significa que **el 80% de sus registros no tiene dato**. El promedio de Don Julio se apoya en una base muy pequeña y debe tomarse con cautela — no es tan confiable como el de Bunge (n_no_nulo=40 sobre 50).\n\nEn resumen, **Bunge muestra un resultado ligeramente superior y con mucho mayor respaldo muestral**; para Don Julio sería recomendable revisar por qué tantos lotes no tienen tasa cargada en este período.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

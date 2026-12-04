@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "M065",
+  "grupo": "P23",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-11-03T23:30:05.588963+00:00",
+  "duration_s": 61.882,
+  "dry_run": false,
+  "query": "¿Qué pradera me conviene destinar a reserva (fardo/silaje) según las tasas de crecimiento de esta primavera?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "order": "desc",
+        "reference_line": "mean",
+        "filter_col": "Estacion",
+        "filter_val": "Primavera",
+        "date_from": "2025-09-01",
+        "date_to": "2025-11-30",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "Campo natural    31.31  (n=4812, n_no_nulo=3759)\nPastura base alfalfa    43  (n=288, n_no_nulo=218)\nPastura consociada    48.02  (n=2033, n_no_nulo=1584)\nPastura de agropiro    38.2  (n=573, n_no_nulo=431)\nPastura de agropiro y festuca    45.93  (n=387, n_no_nulo=273)\nPastura de festuca    44.35  (n=792, n_no_nulo=587)\nPromocion de raigras    40.15  (n=1891, n_no_nulo=1518)\nPromocion intensiva de raigras    43.77  (n=42, n_no_nulo=29)\nSilo de maiz    sin datos  (n=4, n_no_nulo=0)\nVerdeo de avena    41.86  (n=82, n_no_nulo=61)\nVerdeo de invierno    42.92  (n=129, n_no_nulo=98)\nVerdeo de maiz    83.29  (n=409, n_no_nulo=293)\nVerdeo de sorgo    40.01  (n=32, n_no_nulo=22)\nVerdeo de verano    sin datos  (n=0, n_no_nulo=0)\n\nLínea de referencia (promedio): 45.23\nPor encima del promedio: Pastura consociada, Pastura de agropiro y festuca, Verdeo de maiz\nPor debajo del promedio: Campo natural, Pastura base alfalfa, Pastura de agropiro, Pastura de festuca, Promocion de raigras, Promocion intensiva de raigras, Verdeo de avena, Verdeo de invierno, Verdeo de sorgo",
+  "explanation": "## 🌿 Tasas de crecimiento – Primavera 2025 (por recurso)\n\n> **Período efectivo:** 01/09/2025 – 30/11/2025 (Primavera 2025, la última completa disponible; la del dataset termina en 2026-08-21, por lo que la primavera 2026 aún no tiene datos). El filtro aplicado fue `Estacion = Primavera` + rango de fecha. El promedio general del subconjunto fue **45,2 kg MS ha/día**.\n\n---\n\n### 🎯 Recomendación de destino a reserva\n\n| Recurso | kg MS ha/día | n | Recomendación |\n|---|---|---|---|\n| **Verdeo de maíz** | **83,3** | 293 | 🌽 Destino natural a **silaje** – tasa excepcional |\n| **Pastura consociada** | **48,0** | 1.584 | ✂️ Primera candidata a **fardo o silaje de pradera** |\n| **Pastura de agropiro y festuca** | **45,9** | 273 | ✂️ Buena candidata a **fardo** |\n| Pastura de festuca | 44,4 | 587 | ✂️ Aceptable para fardo |\n| Pastura base alfalfa | 43,0 | 218 | ⚠️ Exige manejo cuidadoso (punto óptimo de corte) |\n| Promoción de raigrás | 40,2 | 1.518 | 🐄 Mejor aprovechamiento en pastoreo directo |\n\n---\n\n### 📌 Lectura del gráfico e insights\n\n1. **Verdeo de maíz** sobresale ampliamente (83 kg MS ha/día, casi el doble del promedio), pero su destino ya suele ser el silaje de maíz: no es una \"decisión nueva\", sino confirmar el manejo habitual.\n\n2. **Pastura consociada** es la **candidata más sólida a reserva entre las perennes**: es la de mayor tasa entre las pasturas implantadas, con buen respaldo muestral (n ≈ 1.584). En primavera tiende a crecer por encima de la carga del rodeo, generando excedente cortable sin comprometer la persistencia.\n\n3. **Pastura de agropiro y festuca** y **festuca pura** también superan o rozan el promedio y toleran bien el corte para fardo — útil cuando la consociada ya fue diferida.\n\n4. **Pastura base alfalfa** queda ligeramente por debajo del promedio (43 vs. 45 kg/ha/día): si se destina a fardo, el momento de corte es crítico (10% floración) para preservar calidad; una demora lo degrada rápidamente.\n\n---\n\n### ⚠️ Salvedades importantes\n\n- **Estos son promedios entre todos los campos y lotes**: el rendimiento individual de tu lote puede diferir. Antes de decidir, conviene ver la tasa de cada lote específico (podés pedirme ese desglose por campo o lote).\n- **Esta estimación no descuenta pisoteo, rechazo ni pérdidas de fardado/ensilado**: la decisión final requiere conocer la carga actual, el remanente disponible y el historial de cada potrero.\n- El **silo de maíz** y el **verdeo de verano** no tienen datos en primavera (esperado: son cultivos de otra estación).\n\n¿Querés que lo desagregue por **campo** o por **lote** específico para alguno de estos recursos?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P23.json"
+}

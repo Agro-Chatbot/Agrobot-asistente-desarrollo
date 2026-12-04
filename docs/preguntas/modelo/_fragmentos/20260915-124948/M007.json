@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "M007",
+  "grupo": "E07",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-15T15:51:25.390821+00:00",
+  "duration_s": 4.163,
+  "dry_run": false,
+  "query": "¿Qué campaña tuvo la mayor producción de materia seca acumulada?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "group_by": "Campo"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Campo\nTasa media ponderada del conjunto: 21.38 kg MS/ha/día\nSuperficie total: 30271.3 ha\nMS disponible total: 647118.6 kg MS/día\nEV total del conjunto: 80889.8\nEV/ha promedio ponderado: 2.67\n\nDetalle por campo:\n                     tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nCampo                                                                               \n4 Robles              26.821894    856.3756   22969.615944    2871.201993   3.352737\nBASARRI               21.455055    495.0451   10621.219694    1327.652462   2.681882\nCapandeguy            25.148268    402.6445   10125.811692    1265.726462   3.143533\nEl Fortin             26.408914    891.5943   23546.037346    2943.254668   3.301114\nEl Puesto             18.816601    620.6000   11677.582525    1459.697816   2.352075\nEl Recuerdo           26.665905    433.7800   11567.136347    1445.892043   3.333238\nGRECIETTE             15.058165   1204.8733   18143.180705    2267.897588   1.882271\nLA CELINA             15.405441     65.8090    1013.816653     126.727082   1.925680\nLA FRANCIA            28.950324   2600.8595   75295.725806    9411.965726   3.618791\nLA JULI               15.192089    210.1000    3191.857954     398.982244   1.899011\nLA NICOLASA           17.094376    289.3000    4945.402900     618.175363   2.136797\nLA TIGRA              16.590473    476.7032    7908.731530     988.591441   2.073809\nLOS TOJOS             13.895738   1010.4000   14040.253578    1755.031697   1.736967\nLa Candelaria         15.459394   1059.2803   16375.831297    2046.978912   1.932424\nLa Higuera            16.507146    398.6000    6579.748505     822.468563   2.063393\nLa Oración            18.404338    707.0865   13013.459285    1626.682411   2.300542\nLa Verónica           24.397572   1545.8012   37713.796114    4714.224514   3.049697\nLos Ombues            25.345542   1449.7654   36745.090493    4593.136312   3.168193\nMiramonte             26.764580   1321.1988   35361.330724    4420.166341   3.345572\nMontenegro            23.178370   2073.9300   48070.316328    6008.789541   2.897296\nPichi Hue             26.290904    325.2858    8552.057688    1069.007211   3.286363\nQuinigua              16.026424    929.0000   14888.547676    1861.068459   2.003303\nRINCON DEL 18         13.126423   2020.2620   26518.813501    3314.851688   1.640803\nSAN BENITO            18.070743    816.3000   14751.147898    1843.893487   2.258843\nSAN JOSÉ              18.674977    529.9206    9896.255018    1237.031877   2.334372\nSAN MIGUEL            19.925518    892.9234   17791.961346    2223.995168   2.490690\nSANTA ADELA           21.392248    484.8406   10371.830594    1296.478824   2.674031\nSANTA ROSA DE TRINO   38.399233    313.1000   12022.799972    1502.849997   4.799904\nSan Luis              16.811281    869.3412   14614.739344    1826.842418   2.101410\nSanta Maria           21.273456   4188.5000   89103.872422   11137.984053   2.659182\nShaw                  28.970447    390.5769   11315.187243    1414.398405   3.621306\nTRES MARÍAS           21.094091    397.5241    8385.409737    1048.176217   2.636761\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "Veo que la tool que usé agrupa por Campo, pero la pregunta pide por **campaña (año)**. Voy a consultarlo correctamente.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "P17",
+  "variant": "literal",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:50:27.168680+00:00",
+  "duration_s": 12.688,
+  "dry_run": false,
+  "query": "En un año con más de 800 mm acumulados, ¿cuál fue la tasa máxima que alcanzaron las alfalfas?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura de alfalfa"
+      },
+      "error": "El valor 'Pastura de alfalfa' no existe en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura base alfalfa', 'Pastura consociada', 'Pastura de agropiro', 'Pastura de agropiro y festuca', 'Pastura de festuca', 'Promocion de raigras', 'Promocion intensiva de raigras', 'Silo de maiz', 'Verdeo de avena', 'Verdeo de invierno', 'Verdeo de maiz', 'Verdeo de raigras', 'Verdeo de sorgo', 'Verdeo de triticale', 'Verdeo de verano']"
+    },
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura base alfalfa"
+      }
+    }
+  ],
+  "summary": "Anio\n2019    18.326633\n2020    17.898617\n2021    23.574822\n2022    18.148949\n2023    18.777014\n2024    21.261915\n2025    27.794140\n2026    19.941195",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

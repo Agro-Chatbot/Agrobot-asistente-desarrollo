@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "M079",
+  "grupo": "P35",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Monitoreo y Comparativa de Tasa de Crecimiento",
+  "timestamp": "2026-11-03T23:42:16.890973+00:00",
+  "duration_s": 29.773,
+  "dry_run": false,
+  "query": "¿Qué lote es el que está creciendo más rápido esta semana en todos los campos del grupo?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "top_n": 10,
+        "order": "desc",
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "16 Medio    60.15  (n=1, n_no_nulo=1)\nDR 6A    56.97  (n=1, n_no_nulo=1)\n5C    55.8  (n=1, n_no_nulo=1)\n5 A    52.78  (n=1, n_no_nulo=1)\n3a1    49.04  (n=1, n_no_nulo=1)\nLV 1N    48.1  (n=1, n_no_nulo=1)\nDbajo    45.87  (n=1, n_no_nulo=1)\n1c    44.34  (n=2, n_no_nulo=1)\nLT 10 B    43.92  (n=1, n_no_nulo=1)\nLOT 24 A    43.77  (n=1, n_no_nulo=1)",
+  "explanation": "## Lotes con mayor tasa de crecimiento — semana del 17 al 21 de agosto de 2026\n\n> ⚠️ **\"Esta semana\"** se resolvió como el último período con datos disponibles: **17 al 21 de agosto de 2026** (fecha máxima del dataset). Los datos de esta semana son parciales ya que 2026 es una campaña incompleta.\n\n### 🏆 Top 10 lotes más activos\n\n| Lote | Tasa (kg MS/ha/día) |\n|------|---|\n| **16 Medio** | **60.15** |\n| DR 6A | 56.97 |\n| 5C | 55.80 |\n| 5 A | 52.78 |\n| 3a1 | 49.04 |\n| LV 1N | 48.10 |\n| Dbajo | 45.87 |\n| 1c | 44.34 |\n| LT 10 B | 43.92 |\n| LOT 24 A | 43.77 |\n\n### Lectura\n\nEl lote **\"16 Medio\"** es el que creció más rápido en el período, con **60 kg MS/ha/día**, seguido de cerca por **DR 6A** (57) y **5C** (56). Los 10 primeros están todos por encima de los 43 kg MS/ha/día, lo que sugiere una buena actividad generalizada para finales de agosto (salida del invierno).\n\n**Importante:** cada lote tiene solo **n=1** medición en el período (excepto \"1c\" con n=2 pero solo 1 valor no nulo), por lo que estos valores son puntales únicos, no promedios de varios registros — no deben interpretarse como tendencia, sino como la última lectura disponible de esa semana.\n\n¿Querés ver a qué campo pertenece alguno de estos lotes, o comparar con la semana anterior?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P35.json"
+}

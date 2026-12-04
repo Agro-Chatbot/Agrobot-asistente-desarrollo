@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "M054",
+  "grupo": "P17",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "timestamp": "2026-09-14T22:09:35.264345+00:00",
+  "duration_s": 12.507,
+  "dry_run": false,
+  "query": "`[IRREDUCIBLE: sin-columna-de-lluvia]` En un año con más de 800 mm acumulados, ¿cuál fue la tasa máxima que alcanzaron las alfalfas? — el dataset no tiene columna de lluvia/precipitación acumulada; no hay forma de identificar qué año del CSV superó los 800 mm.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura de alfalfa"
+      },
+      "error": "El valor 'Pastura de alfalfa' no existe en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura base alfalfa', 'Pastura consociada', 'Pastura de agropiro', 'Pastura de agropiro y festuca', 'Pastura de festuca', 'Promocion de raigras', 'Promocion intensiva de raigras', 'Silo de maiz', 'Verdeo de avena', 'Verdeo de invierno', 'Verdeo de maiz', 'Verdeo de raigras', 'Verdeo de sorgo', 'Verdeo de triticale', 'Verdeo de verano']"
+    }
+  ],
+  "summary": null,
+  "explanation": "Tu pregunta tiene **dos restricciones que el dataset no puede resolver**. Te lo explico con detalle:\n\n---\n\n## ⚠️ Por qué no es posible responder esta pregunta con el CSV\n\n### 1. 🌧️ Sin columna de precipitación\nComo ya indicaste, el dataset **no tiene ninguna columna de lluvia ni precipitación acumulada**. Es imposible identificar qué año superó los 800 mm directamente desde los datos.\n\n### 2. 🌿 No existe \"alfalfa\" como recurso independiente\nAl intentar filtrar, el sistema confirmó que **no hay una categoría llamada \"alfalfa\" o \"Pastura de alfalfa\"**. Los recursos disponibles en el dataset son:\n\n| Recurso disponible |\n|--------------------|\n| Campo natural |\n| **Pastura base alfalfa** ← la más cercana |\n| Pastura consociada |\n| Pastura de agropiro |\n| Pastura de agropiro y festuca |\n| Pastura de festuca |\n| Promoción de raigras / intensiva |\n| Verdeos de avena, maíz, sorgo, triticale, verano |\n| Silo de maíz |\n\n---\n\n## ✅ ¿Qué sí puedo hacer?\n\nTe propongo **dos alternativas**:\n\n1. **Ver la tasa máxima de `Pastura base alfalfa` por año** (el recurso más cercano a \"alfalfa\"), y vos cruzás externamente qué año tuvo >800 mm.\n2. **Ver la tasa máxima por estación** para `Pastura base alfalfa`, que suele ser más informativo agronómicamente.\n\n¿Querés que grafique alguna de estas opciones? Solo decime cuál preferís (o si tenés el dato de qué año fue el más lluvioso, puedo filtrar directamente por ese año).",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

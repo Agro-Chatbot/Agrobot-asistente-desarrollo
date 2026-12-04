@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "P33",
+  "variant": "literal",
+  "categoria": "Monitoreo y Comparativa de Tasa de Crecimiento",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-11-03T23:41:04.029974+00:00",
+  "duration_s": 33.611,
+  "dry_run": false,
+  "query": "¿Cómo viene la tasa de crecimiento de la alfalfa este mes en comparación con el promedio histórico?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Recurso",
+            "vals": "Pastura base alfalfa"
+          },
+          {
+            "col": "Mes",
+            "vals": "Agosto"
+          }
+        ],
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "2019    12.23  (n=6, n_no_nulo=3)\n2020    15.58  (n=24, n_no_nulo=9)\n2021    8.527  (n=36, n_no_nulo=26)\n2022    9.274  (n=48, n_no_nulo=40)\n2023    11.68  (n=54, n_no_nulo=36)\n2024    11.21  (n=74, n_no_nulo=33)\n2025    20.22  (n=81, n_no_nulo=49)\n2026    15.47  (n=105, n_no_nulo=49)\n\nLínea de referencia (promedio): 13.02\nPor encima del promedio: 2020, 2025, 2026\nPor debajo del promedio: 2019, 2021, 2022, 2023, 2024",
+  "explanation": "## Tasa de crecimiento de Pastura base alfalfa — Agosto por año\n\n**\"Este mes\"** se resuelve contra la última fecha del dataset (`2026-08-21`), por lo que \"este mes\" = **agosto 2026**. El promedio histórico corresponde a todos los agostos registrados (2019–2026).\n\n---\n\n### Lectura del gráfico\n\n**Agosto 2026 está por encima del promedio histórico**: registra **15,47 kg MS/ha/día** contra un promedio histórico de agosto de **13,02 kg MS/ha/día**, lo que representa un rendimiento aproximadamente **19% superior** a la media. No obstante, queda lejos del pico de agosto 2025 (20,22 kg MS/ha/día), que fue el mejor agosto de la serie.\n\nLos augustos más flojos fueron **2021 (8,53)** y **2022 (9,27)**, ambos claramente por debajo del promedio; en contraste, **2020, 2025 y 2026** son los únicos años que superan la línea de referencia.\n\n---\n\n### Salvedades importantes\n\n| Año | n total | n con valor | Observación |\n|-----|---------|-------------|-------------|\n| 2019 | 6 | 3 | Muy pocos registros, poco representativo |\n| 2026 | 105 | 49 | La cobertura de lotes creció, pero solo la mitad tiene valor cargado |\n| 2025 | 81 | 49 | Ídem |\n\n- En **2026**, 56 de los 105 registros no tienen valor cargado (`n_no_nulo=49`): el promedio se calcula sobre los 49 con dato, no sobre todos los lotes.\n- Comparar medias anuales de agosto puede mezclar lotes distintos de un año a otro (la cobertura fue creciendo: de 6 registros en 2019 a 105 en 2026), así que el aumento observado podría reflejar parcialmente que se sumaron campos con mejor desempeño, no solo una mejora climática general.\n\nEn resumen: **la alfalfa en agosto 2026 viene bien por encima del promedio histórico**, aunque hay que tomar ese dato con cautela dado que casi la mitad de los registros de este año no tienen valor cargado todavía.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

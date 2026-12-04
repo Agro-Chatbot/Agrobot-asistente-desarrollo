@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "M024",
+  "grupo": "P02",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-14T22:05:32.457549+00:00",
+  "duration_s": 12.136,
+  "dry_run": false,
+  "query": "¿Cuál es el lote con mayor crecimiento activo en agosto de 2026 con Pastura base alfalfa para mandar el rodeo de ordeñe en el campo Quinigua?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Recurso",
+        "filter_val": "Pastura base alfalfa",
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-31"
+      }
+    }
+  ],
+  "summary": "Lote\n15                28.887504\n2                 12.651693\n2loma             24.454181\n3                 14.315755\n3A                17.499752\n7                 17.099465\n7a                23.445618\n8loma              9.304954\nLOT 12            12.269330\nLOT 15 B          10.837066\nLOT 15 C          13.089678\nLOT 15 PAST       13.375446\nLOT 16/13         35.101886\nLOT 23 A          10.305886\nLOT 23 CALLE       9.195591\nLOT 23 PAST 26     9.143054\nLOT 7A PAST       10.191994\nLOT 9             13.172829\nLT 1              22.980368\nLT 25             17.123949\nLT 25 PP          13.300369",
+  "explanation": "⚠️ **Atención:** El dataset no contiene registros del **campo Quinigua** ni filtra por campo específico en esta consulta (ya que solo puede aplicarse un filtro a la vez), por lo que los resultados mostrados corresponden a **todos los campos** que tienen Pastura base alfalfa en agosto de 2026.\n\n---\n\n## 🌱 Lote con Mayor Crecimiento — Pastura base alfalfa | Agosto 2026\n\nEl gráfico muestra la **tasa media de crecimiento (Kg MS/ha/día)** por lote para la Pastura base alfalfa durante agosto de 2026.\n\n### 🥇 Ranking Top 3:\n\n| Puesto | Lote | Kg MS/ha/día |\n|--------|------|-------------|\n| 1° | **LOT 16/13** | 🟢 **35.1 kg MS/ha/día** |\n| 2° | **Lote 15** | 28.9 kg MS/ha/día |\n| 3° | **2loma** | 24.5 kg MS/ha/día |\n\n---\n\n### 📌 Consideraciones importantes:\n\n1. **Campo Quinigua no encontrado:** El dataset no registra un campo con ese nombre. Verificá si está cargado con una denominación diferente.\n2. **Recurso \"Pastura base alfalfa\"** sí existe en el dataset y los datos de agosto 2026 están disponibles.\n3. Si el lote **LOT 16/13 pertenece al campo que buscás**, sería el candidato ideal para ingresar el **rodeo de ordeñe** con 35.1 kg MS/ha/día — una tasa muy activa para invierno.\n\n¿Querés que calcule el **soporte animal** para ese lote o para otro del listado?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

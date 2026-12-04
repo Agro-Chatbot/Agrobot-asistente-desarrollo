@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "M062",
+  "grupo": "P21",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-14T22:10:35.870247+00:00",
+  "duration_s": 12.675,
+  "dry_run": false,
+  "query": "Si cierro el Lote 8a del campo Shaw durante 20 días desde el 2026-08-21, ¿cuántas raciones estimadas voy a acumular según el histórico de agosto?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filter_col": "Campo",
+        "filter_val": "Shaw",
+        "date_from": "2026-08-21",
+        "date_to": "2026-09-09"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nEV total del conjunto: 807.5\nEV/ha promedio ponderado: 2.07\n\nDetalle por lote:\n             ev_soportados  ev_por_ha\nLote                                 \n12              283.865148   3.526236\n14agropiro      104.633968   2.522036\n16 agropiro      92.592090   4.017882\n16/20             0.000000   0.000000\n19agropiro      206.668161   2.810993\n20b              59.525920   3.680073\n6                 0.000000   0.000000\n6/7               0.000000   0.000000\n7                 0.000000   0.000000\n8a               43.734563   1.730431\n8b                0.000000   0.000000\n9a               16.486503   3.681009\n9b                0.000000   0.000000\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## Lote 8a – Campo Shaw | Clausura 20 días desde el 21/08/2026\n\nAquí te presento el cálculo detallado basado en el histórico de agosto para ese lote:\n\n---\n\n### 📊 Datos base del Lote 8a\n\n| Parámetro | Valor |\n|---|---|\n| Tasa de crecimiento histórica (agosto) | **1,73 kg MS/ha/día** |\n| Superficie del lote | **~25,3 ha** *(inferida: 43,73 EV ÷ 1,73 EV/ha × 8 kg/EV)* |\n| Días de clausura | **20 días** |\n| Ración de referencia | **8 kg MS/EV/día** |\n\n---\n\n### 🌱 Acumulación de MS durante la clausura\n\n**Forraje acumulado total:**\n> 1,73 kg MS/ha/día × 25,3 ha × 20 días = **~875 kg MS totales**\n\n**Raciones estimadas acumuladas:**\n> 875 kg MS ÷ 8 kg MS/EV/día = **≈ 109 raciones-día**\n\nEsto equivale a alimentar **~109 EV durante 1 día**, o por ejemplo **5 EV durante 22 días**, etc.\n\n---\n\n### ⚠️ Consideraciones importantes\n\n1. **La tasa de 1,73 kg MS/ha/día es de las más bajas del campo Shaw en agosto**, lo que sugiere que este lote tiene menor potencial de acumulación en invierno — quizás campo natural o pastura poco activa en esa época.\n2. La estimación **no descuenta pérdidas por pisoteo ni calidad nutritiva** al momento de apertura.\n3. Un período de clausura de 20 días en agosto puede ser insuficiente para lograr un rebrote significativo; evaluar extender la clausura o combinarla con otro recurso del campo.\n\n¿Querés comparar con otros lotes del campo Shaw o explorar otro período de clausura?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

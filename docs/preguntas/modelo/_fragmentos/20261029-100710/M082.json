@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M082",
+  "grupo": "P38",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Interacción con el Clima y Precipitaciones",
+  "timestamp": "2026-10-29T13:31:14.514538+00:00",
+  "duration_s": 34.755,
+  "dry_run": false,
+  "query": "¿Cómo afectó la sequía del año pasado a la producción de pasturas respecto al promedio histórico?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Hay dos dimensiones en tu pregunta que es importante separar:\n\n---\n\n### 🌧️ Lo que el dataset NO puede responder\n\nEl dataset **no tiene columnas de lluvia, precipitación ni temperatura** — ni en forma directa ni derivada. Por eso:\n\n- **No puedo confirmar, cuantificar ni fechar la sequía** desde los datos.\n- **\"Año seco\" no es determinable** a partir de la tasa de crecimiento de la pastura: una caída en `Kg MS ha/día` puede responder a sequía, pero también a cambios en el mix de recursos medidos, en la cobertura de lotes, o en la estación con más registros ese año.\n- Si mencionás \"la sequía del año pasado\" como contexto propio o de terceros, puedo citarla como tal, pero **no puedo presentarla como un hallazgo de los datos**.\n\n---\n\n### 📊 Lo que SÍ puedo mostrarte\n\nPuedo comparar la **tasa media de crecimiento de pasturas (`Kg MS ha/día`) en 2025 vs. el resto de los años** del dataset. Eso te daría una foto de si 2025 fue un año con valores bajos, altos o normales en relación al histórico disponible (2019–2026).\n\nPodría hacerlo para:\n- **Todas las pasturas implantadas** (Pastura consociada, de festuca, de agropiro, de agropiro y festuca, base alfalfa)\n- O para **un recurso o campo específico** si querés acotar la comparación\n\n**¿Querés que arme esa comparación?** Si es así, decime si preferís ver todos los recursos juntos o filtrar por alguno en particular.",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P38.json"
+}

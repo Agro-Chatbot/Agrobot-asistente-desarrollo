@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "M081",
+  "grupo": "P37",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Interacción con el Clima y Precipitaciones",
+  "timestamp": "2026-11-03T23:43:26.621894+00:00",
+  "duration_s": 17.037,
+  "dry_run": false,
+  "query": "Con las lluvias de esta semana, ¿cuánto debería aumentar la tasa de crecimiento de los verdeos de Santa Fé?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Esta pregunta tiene dos limitaciones que tengo que declarar antes de graficar nada:\n\n1. **No puedo cruzar lluvia con tasa de crecimiento.** No existe ninguna tool que combine ambos datasets ni que calcule una relación funcional entre `Precipitación mm` y `Kg MS ha/día`. Atribuir cuánto *debería aumentar* la tasa a partir de las lluvias implicaría asumir una causalidad cuantificada que los datos no me permiten establecer.\n\n2. **\"Esta semana\" no tiene datos cargados aún en ninguno de los dos datasets.** La última fecha con datos en `precipitaciones` es **2026-08-26** y en `tasas` es **2026-08-21**; hoy es 2026-11-03, así que hay más de dos meses sin cobertura en ambos datasets. No hay registros de lluvia ni de tasas de crecimiento para \"esta semana\" (semana del 27-oct al 3-nov de 2026).\n\n---\n\n**Lo que sí puedo mostrarte (por separado):**\n\n- 📊 **Lluvia reciente en Santa Fé**: acumulado por péntada hasta la última fecha disponible (2026-08-26), desde el dataset `precipitaciones`.\n- 📊 **Tasa de crecimiento de los verdeos en Santa Fé**: evolución temporal hasta 2026-08-21, desde el dataset `tasas`. Los verdeos incluyen: Verdeo de invierno, Verdeo de avena, Verdeo de maíz, Verdeo de triticale, Verdeo de sorgo, Verdeo de raigrás y Verdeo de verano.\n\n¿Querés que grafique uno o ambos de esos paneles para que puedas comparar visualmente el comportamiento histórico reciente?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P37.json"
+}

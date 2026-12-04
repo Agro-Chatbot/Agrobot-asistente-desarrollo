@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "M030",
+  "grupo": "P05",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Lotes (Dentro del mismo campo)",
+  "timestamp": "2026-09-15T15:55:41.710439+00:00",
+  "duration_s": 11.037,
+  "dry_run": false,
+  "query": "Decime cuáles son los 3 lotes con menor tasa de crecimiento entre el 1 y el 21 de agosto de 2026 para el campo El Puesto.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "El Puesto"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "top_n": 3,
+        "order": "asc"
+      }
+    }
+  ],
+  "summary": "5 Natural    6.837  (n=5, n_no_nulo=3)\n6 Calle Sur    7.156  (n=5, n_no_nulo=3)\n6 Medio Sur    7.877  (n=5, n_no_nulo=3)",
+  "explanation": "Aquí están los **3 lotes de El Puesto con menor tasa de crecimiento promedio** entre el 1 y el 21 de agosto de 2026:\n\n| # | Lote | Tasa media (kg MS/ha/día) | n registros |\n|---|------|--------------------------|-------------|\n| 1° | **5 Natural** | 6,84 | 5 (3 con valor) |\n| 2° | **6 Calle Sur** | 7,16 | 5 (3 con valor) |\n| 3° | **6 Medio Sur** | 7,88 | 5 (3 con valor) |\n\n---\n\n**Algunas salvedades importantes:**\n\n- **Respaldo muestral bajo:** cada lote tiene solo **3 registros con valor cargado** (de 5 totales), lo que significa que el promedio se apoya en pocos datos. Las diferencias entre los tres lotes son pequeñas (menos de 1 kg MS/ha/día de diferencia entre el primero y el tercero) y deben interpretarse con cautela.\n- El período consultado (1–21 de agosto de 2026) corresponde a la **campaña 2026, que es parcial** según el dataset (los datos llegan hasta el 21 de agosto de 2026).\n- Agosto se ubica en el marco temporal de la **salida del invierno**, donde las tasas de crecimiento suelen ser bajas, lo que es consistente con los valores observados.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

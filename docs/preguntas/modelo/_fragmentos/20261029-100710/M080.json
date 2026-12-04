@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "M080",
+  "grupo": "P36",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Monitoreo y Comparativa de Tasa de Crecimiento",
+  "timestamp": "2026-10-29T13:30:34.781445+00:00",
+  "duration_s": 19.737,
+  "dry_run": false,
+  "query": "¿Cuál fue el mes de mayor producción de pasto en el lote 4 el año pasado en el Bajito?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Mes",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "El Bajito"
+          },
+          {
+            "col": "Lote",
+            "vals": "4"
+          }
+        ],
+        "date_from": "2025-01-01",
+        "date_to": "2025-12-31",
+        "order": "desc"
+      }
+    }
+  ],
+  "summary": "Abril    19.12  (n=6, n_no_nulo=5)\nAgosto    20.7  (n=7, n_no_nulo=4)\nDiciembre    16.83  (n=7, n_no_nulo=6)\nEnero    10.54  (n=6, n_no_nulo=5)\nFebrero    7.495  (n=6, n_no_nulo=3)\nJulio    10.7  (n=6, n_no_nulo=1)\nJunio    12.35  (n=6, n_no_nulo=5)\nMarzo    23.75  (n=6, n_no_nulo=4)\nMayo    25.59  (n=6, n_no_nulo=1)\nNoviembre    40.78  (n=9, n_no_nulo=6)\nOctubre    48.75  (n=7, n_no_nulo=5)\nSeptiembre    28.47  (n=6, n_no_nulo=5)",
+  "explanation": "## Producción de pasto — Lote 4, El Bajito (2025)\n\n**Octubre fue el mes de mayor producción**, con una tasa media de **48,75 kg MS/ha/día** (n=7, 5 con valor), seguido de cerca por **noviembre con 40,78 kg MS/ha/día** (n=9, 6 con valor). Esto es consistente con el pico primaveral típico del hemisferio sur.\n\nEn el otro extremo, **febrero fue el mes más bajo** (7,5 kg MS/ha/día), aunque ese promedio se apoya en solo 3 registros con valor — igual que julio (1 registro) y mayo (1 registro), que deben interpretarse con cautela por su muy bajo respaldo muestral.\n\n> ⚠️ **Atención:** Los promedios de **mayo** (25,59) y **julio** (10,7) se calcularon sobre **1 solo registro con valor** cada uno: no son representativos del mes.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P36.json"
+}

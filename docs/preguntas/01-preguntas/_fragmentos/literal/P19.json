@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P19",
+  "variant": "literal",
+  "categoria": "Sensibilidad Climática y Años Históricos",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:52:16.457053+00:00",
+  "duration_s": 5.139,
+  "dry_run": false,
+  "query": "Comparame la producción del Lote 20b en este verano contra el verano del año pasado en Mis Hijos.",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Estacion",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Lote",
+        "filter_val": "20b",
+        "date_from": "2025-12-01",
+        "date_to": "2026-02-28"
+      }
+    }
+  ],
+  "summary": "Estacion\nVerano    17.728042",
+  "explanation": "_(El agente generó el gráfico; no devolvió texto explicativo: Claude no devolvió texto en la explicación.)_",
+  "status": "ok_sin_texto"
+}

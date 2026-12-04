@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P29",
+  "variant": "literal",
+  "categoria": "Cálculo de Raciones y Dinámica de Carga",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:26:23.994203+00:00",
+  "duration_s": 20.642,
+  "dry_run": false,
+  "query": "¿Cuántos kilos de materia seca por hectárea por día estoy produciendo en promedio en todo el establecimiento Casco?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "Casco",
+        "reference_line": "mean"
+      }
+    }
+  ],
+  "summary": "CV 1 S    21.18  (n=575, n_no_nulo=467)\nCV 2S    20.41  (n=576, n_no_nulo=476)\nCV 3    26.28  (n=199, n_no_nulo=164)\nCV 4    29.32  (n=41, n_no_nulo=35)\nCV 5N    25.53  (n=126, n_no_nulo=105)\nCV 5S    16.3  (n=39, n_no_nulo=33)\nCV 6    19.37  (n=126, n_no_nulo=106)\nDR 1    22.09  (n=523, n_no_nulo=434)\nDR 2    19.06  (n=575, n_no_nulo=478)\nDR 4 N    20.83  (n=575, n_no_nulo=477)\nDR 4S    19.88  (n=575, n_no_nulo=478)\nDR 5A    19.21  (n=523, n_no_nulo=445)\nDR 5B    17.23  (n=575, n_no_nulo=485)\nDR 6A    33.34  (n=41, n_no_nulo=35)\nDR 7BS    18.43  (n=575, n_no_nulo=486)\nDR 8A    31.14  (n=356, n_no_nulo=308)\nLM 19    28.01  (n=344, n_no_nulo=294)\nLM 20N    25.55  (n=488, n_no_nulo=402)\nLM 20S    25.36  (n=270, n_no_nulo=226)\nLM 21    18.88  (n=574, n_no_nulo=474)\nLM 23    26.5  (n=415, n_no_nulo=345)\nLM 24 S    20.01  (n=38, n_no_nulo=33)\nLM 24C    32.64  (n=489, n_no_nulo=403)\nLM 26    33.2  (n=41, n_no_nulo=36)\nLM 27    21.69  (n=197, n_no_nulo=164)\nLM 28    26.73  (n=343, n_no_nulo=294)\nLM 30S    26.51  (n=198, n_no_nulo=165)\nLP 11    22.36  (n=417, n_no_nulo=353)\nLP 13    31.71  (n=271, n_no_nulo=224)\nLP 16    24.68  (n=137, n_no_nulo=114)\nLP 22    25.94  (n=343, n_no_nulo=293)\nLV 10 S    23.28  (n=125, n_no_nulo=104)\nLV 1N    35.32  (n=41, n_no_nulo=35)\nLV 1S    24.67  (n=199, n_no_nulo=164)\nLV 2S    23.04  (n=345, n_no_nulo=295)\nLV 4 B    24.71  (n=272, n_no_nulo=230)\nLV 6    17.29  (n=576, n_no_nulo=481)\nLV 7    25.76  (n=272, n_no_nulo=229)\nLV 9 B    18.37  (n=576, n_no_nulo=490)\n\nLínea de referencia (promedio): 24.15\nPor encima del promedio: CV 3, CV 4, CV 5N, DR 6A, DR 8A, LM 19, LM 20N, LM 20S, LM 23, LM 24C, LM 26, LM 28, LM 30S, LP 13, LP 16, LP 22, LV 1N, LV 1S, LV 4 B, LV 7\nPor debajo del promedio: CV 1 S, CV 2S, CV 5S, CV 6, DR 1, DR 2, DR 4 N, DR 4S, DR 5A, DR 5B, DR 7BS, LM 21, LM 24 S, LM 27, LP 11, LV 10 S, LV 2S, LV 6, LV 9 B",
+  "explanation": "## Producción media de MS en Campo **Casco**\n\nEl promedio general del establecimiento es **24,15 kg MS ha/día**, con los 39 lotes distribuidos a ambos lados de esa referencia. Los lotes de mayor producción son **LV 1N** (35,3 kg MS ha/día), **DR 6A** (33,3) y **LM 26** (33,2), mientras que los de menor producción son **CV 5S** (16,3), **DR 5B** (17,2) y **LV 6** (17,3).\n\n**Salvedad importante:** los tres lotes con mayor promedio (LV 1N, DR 6A, LM 26) tienen apenas **n=41 registros** (frente a los ~575 del grueso del establecimiento), por lo que sus medias son menos robustas y pueden estar capturando solo un período particular con condiciones favorables. Interpretá esos valores con cautela.\n\nEn total, **20 lotes superan el promedio** y **19 quedan por debajo**, lo que sugiere una distribución bastante heterogénea dentro del campo.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

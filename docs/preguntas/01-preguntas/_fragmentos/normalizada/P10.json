@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "P10",
+  "variant": "normalizada",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-09-10T19:46:07.947203+00:00",
+  "duration_s": 19.51,
+  "dry_run": false,
+  "query": "¿Cuál es la brecha de crecimiento entre el Campo natural y las pasturas implantadas el 2026-08-21 en el campo SAN MIGUEL?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filter_col": "Campo",
+        "filter_val": "SAN MIGUEL",
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural            9.661585\nPastura base alfalfa    13.905019\nPastura de agropiro     12.776209\nPromocion de raigras    24.241452\nVerdeo de avena         19.656555",
+  "explanation": "## Brecha de crecimiento — Campo SAN MIGUEL · 21 de agosto de 2026\n\nEl gráfico compara la tasa media de crecimiento (kg MS ha/día) de cada recurso forrajero en esa fecha puntual.\n\n| Recurso | kg MS ha/día | Brecha vs Campo natural |\n|---|---|---|\n| **Campo natural** | 9,7 | — |\n| Pastura de agropiro | 12,8 | **+3,1 kg (+32%)** |\n| Pastura base alfalfa | 13,9 | **+4,2 kg (+44%)** |\n| Verdeo de avena | 19,7 | **+10,0 kg (+104%)** |\n| **Promoción de raigrás** | **24,2** | **+14,6 kg (+151%)** |\n\n### Insights principales\n\n1. **La brecha más grande la marca la Promoción de raigrás**: con 24,2 kg MS ha/día prácticamente **triplica** al Campo natural (9,7 kg), una diferencia de +14,6 kg/ha/día.\n2. **El Verdeo de avena** también supera ampliamente al campo natural (+10 kg, +104%), siendo la segunda opción más productiva para ese invierno.\n3. **Las pasturas perennes** (agropiro y base alfalfa) muestran brechas más moderadas (+32–44%), lo cual es esperable en agosto, donde los verdeos anuales de invierno están en pleno pico.\n4. En conjunto, **cualquier recurso implantado supera al Campo natural**, lo que refuerza el valor de la implantación forrajera en este campo durante el período invernal.",
+  "status": "ok"
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "P11",
+  "variant": "literal",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:12:20.454265+00:00",
+  "duration_s": 29.211,
+  "dry_run": false,
+  "query": "¿Cuál de mis campos tiene hoy la mayor disponibilidad de raciones totales?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "group_by": "Campo",
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Campo\nTasa media ponderada del conjunto: 12.98 kg MS/ha/día\nSuperficie total: 28913.6 ha\nMS disponible total: 375366.3 kg MS/día\nEV total del conjunto: 46920.8\nEV/ha promedio ponderado: 1.62\n\nDetalle por campo:\n               tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nCampo                                                                         \nBanchero        11.344537   1204.8733   13668.729165    1708.591146   1.418067\nBarbados        11.872948    398.6000    4732.556947     591.569618   1.484118\nBelu            12.863570    397.5241    5113.578937     639.197367   1.607946\nBunge           15.928621    484.8406    7722.842265     965.355283   1.991078\nCarro Quemado   20.921709   1985.7800   41545.911474    5193.238934   2.615214\nCasco           31.316107   1545.6770   48404.586863    6050.573358   3.914513\nDon Julio       14.296502    706.9665   10107.148321    1263.393540   1.787063\nDon Matias      13.340405    529.9206    7069.355498     883.669437   1.667551\nEl Bajito       12.928168    928.7000   12006.389686    1500.798711   1.616021\nEl Caminante     0.000000   4188.5000       0.000000       0.000000   0.000000\nEl Progreso     18.216800    850.3888   15491.362660    1936.420332   2.277100\nEl Puesto        0.000000   1244.2689       0.000000       0.000000   0.000000\nEl Refugio      13.872085    581.8000    8070.779268    1008.847408   1.734011\nGabi             8.224555    289.3000    2379.363702     297.420463   1.028069\nIl Garda        13.980285    818.8726   11448.072260    1431.009033   1.747536\nLa Armonia      25.196940    402.6445   10145.409134    1268.176142   3.149617\nLa Cabrera      11.728900    476.7032    5591.204134     698.900517   1.466112\nLa Escondida     5.978265     65.8090     393.423617      49.177952   0.747283\nLa Familia      24.200963    342.9100    8298.752227    1037.344028   3.025120\nLa Gamba        12.258374    210.1000    2575.484447     321.935556   1.532297\nLa Italia       14.646085    907.2807   13288.110244    1661.013780   1.830761\nLa Loma         25.695574    325.2858    8358.405363    1044.800670   3.211947\nLa Paz          11.268937    313.1000    3528.304219     441.038027   1.408617\nLas Gaviotas     8.973254    869.3412    7800.819296     975.102412   1.121657\nLos Amigos      12.246184    892.8759   10934.322435    1366.790304   1.530773\nLos Hermanos    16.688012    439.3451    7331.796319     916.474540   2.086002\nMiguelito       16.365297   2020.2620   33062.186705    4132.773338   2.045662\nMis Hijos       16.539767    390.5769    6460.050828     807.506353   2.067471\nPampas          10.474479   1010.4000   10583.413448    1322.926681   1.309310\nRonald          24.476152   1824.8704   44665.805839    5583.225730   3.059519\nSan Felipe      17.870997    816.3000   14588.094773    1823.511847   2.233875\nSanta Fé         0.000000   1449.7654       0.000000       0.000000   0.000000\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## 🏆 Mayor disponibilidad de raciones totales — 21 de agosto de 2026\n\n> **\"Hoy\"** se resolvió como la **última fecha con datos del dataset: 2026-08-21**.\n\nEl campo con mayor disponibilidad de raciones totales es **Casco**, con **6.051 EV soportados** (48.405 kg MS/día sobre 1.546 ha), gracias a una tasa de crecimiento media de **31,3 kg MS/ha/día** — la más alta de toda la cartera ese día. Lo siguen **Ronald** (5.583 EV) y **Carro Quemado** (5.193 EV), que compensan tasas más moderadas con superficies considerablemente mayores.\n\n### Top 5 por raciones totales (EV soportados):\n\n| Campo | Tasa (kg MS/ha/día) | Superficie (ha) | EV soportados |\n|---|---|---|---|\n| 🥇 **Casco** | 31,3 | 1.546 | **6.051** |\n| 🥈 Ronald | 24,5 | 1.825 | 5.583 |\n| 🥉 Carro Quemado | 20,9 | 1.986 | 5.193 |\n| Miguelito | 16,4 | 2.020 | 4.133 |\n| El Progreso | 18,2 | 850 | 1.936 |\n\n⚠️ **Tres campos sin datos ese día:** El Caminante (4.189 ha), Santa Fé (1.450 ha) y El Puesto (1.244 ha) reportan tasa 0 — no hay medición cargada para esa fecha, por lo que quedaron excluidos del ranking efectivo.\n\n> **Salvedad:** estos valores son una estimación de capacidad potencial máxima (ración de 8 kg MS/EV/día). No descuentan pérdidas por pisoteo ni calidad nutritiva.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

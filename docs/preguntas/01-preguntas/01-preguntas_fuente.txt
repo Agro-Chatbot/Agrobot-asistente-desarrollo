@@ -1,0 +1,32 @@
+Preguntas
+
+Comparación entre Lotes (Dentro del mismo campo)
+"¿Qué diferencia de tasa de crecimiento tengo hoy entre el Lote 4 y el Lote 8 de mi campo (Il Garda)?"
+"¿Cuál es el lote con mayor crecimiento activo este mes con pastura base alfalfa para mandar el rodeo de ordeñe en Banchero?"
+"Comparame la producción histórica del Lote 3c contra el Lote 4b durante la primavera en La Armonia."
+"¿Qué lote con campo natural respondió mejor a las últimas lluvias del mes en La Familia?"
+"Decime cuáles son los 3 lotes con menor tasa de crecimiento en lo que va del mes para Barbados."
+Comparación entre Recursos Forrajeros (Mismo campo)
+"¿Qué rinde más en este momento: los verdeos de invierno o las pasturas consociadas en La Familia?"
+"¿Cómo viene la tasa de crecimiento de la alfalfa comparada con la festuca este mes?"
+"Históricamente, ¿cuál recurso me da más raciones entre enero y marzo en Bunge?"
+"En años secos, ¿qué recurso forrajero mantuvo mejor la producción de materia seca en Carro Quemado?"
+"¿Cuál es la brecha de crecimiento entre el campo natural y las pasturas implantadas hoy en Casco?"
+Comparación entre Campos (Misma empresa / administración)
+"¿Cuál de mis campos tiene hoy la mayor disponibilidad de raciones totales?"
+"Comparame la tasa de crecimiento promedio de ‘Bunge' contra 'Don Julio' este mes."
+"¿En cuál de los dos campos impactó más la falta de lluvias del último trimestre (La cabrera o La escondida?"
+"¿Qué campo tiene el mejor promedio histórico de crecimiento de verdeos para el mes de octubre?"
+"¿Cómo varió la producción de raciones por hectárea entre La Paz y La Loma en los últimos 3 años?"
+
+Sensibilidad Climática y Años Históricos
+"¿Cómo se compara el crecimiento de este mes con el mismo mes de un año seco como el 2022/2023 para el grupo de campos?"
+"En un año con más de 800 mm acumulados, ¿cuál fue la tasa máxima que alcanzaron las alfalfas?"
+"¿A partir de cuántos milímetros de lluvia en el mes empiezo a ver un salto en la tasa de crecimiento del Lote 14agropiro de Mis Hijos?"
+"Comparame la producción del Lote 20b en este verano contra el verano del año pasado en Mis Hijos."
+"¿Qué campo respondió mejor a la salida del invierno en los años fríos?"
+Toma de Decisiones de Manejo y Fertilización
+"Si cierro el Lote 8a durante 20 días desde hoy, ¿cuántas raciones estimadas voy a acumular según el histórico de este mes en Mis Hijos?"
+"¿Cuál es el recurso forrajero de Los Amigos que más rápido recupera la tasa de crecimiento después de una lluvia?"
+"¿Qué pradera me conviene destinar a reserva (fardo/silaje) según las tasas de crecimiento de esta primavera?"
+"¿Qué lotes de campo natural están creciendo por debajo del promedio del campo Las gaviotas y necesitan descanso?"

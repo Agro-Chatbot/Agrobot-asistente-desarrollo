@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "M049",
+  "grupo": "P15",
+  "variante": "literal",
+  "corrida": "20261029-100710",
+  "categoria": "Comparación entre Campos (Misma empresa / administración)",
+  "timestamp": "2026-10-29T13:14:11.566655+00:00",
+  "duration_s": 38.908,
+  "dry_run": false,
+  "query": "¿Cómo varió la producción de raciones por hectárea entre La Paz y La Loma en los últimos 3 años?",
+  "calls": [
+    {
+      "name": "line_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "group_by": "Campo",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": [
+              "La Paz",
+              "La Loma"
+            ]
+          }
+        ],
+        "date_from": "2023-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "-- Campo=La Loma --\n2023    37.52  (n=243, n_no_nulo=161)\n2024    26.12  (n=840, n_no_nulo=378)\n2025    29.44  (n=978, n_no_nulo=576)\n2026    21.17  (n=745, n_no_nulo=444)\n-- Campo=La Paz --\n2023    11.8  (n=27, n_no_nulo=25)\n2024    19.42  (n=201, n_no_nulo=147)\n2025    30.75  (n=253, n_no_nulo=206)\n2026    37.78  (n=337, n_no_nulo=252)",
+  "explanation": "## Evolución de la tasa de crecimiento – La Paz vs. La Loma (ago 2023 – ago 2026)\n\nEl gráfico muestra **trayectorias opuestas**: La Loma partió siendo el campo más productivo (~37,5 kg MS/ha/día en 2023) y fue cayendo sostenidamente hasta ~21,2 en 2026, mientras que La Paz arrancó muy por debajo (~11,8 en 2023) y creció año a año hasta superar a La Loma con ~37,8 en 2026. El cruce ocurre aproximadamente entre 2024 y 2025.\n\n### Tabla resumen\n\n| Campo | 2023* | 2024 | 2025 | 2026* |\n|-------|------:|-----:|-----:|------:|\n| **La Loma** | 37,5 | 26,1 | 29,4 | 21,2 |\n| **La Paz** | 11,8 | 19,4 | 30,8 | 37,8 |\n\n*\\*Años parciales: 2023 desde el 21/08; 2026 hasta el 21/08.*\n\n### Consideraciones importantes\n\n- **Respaldo muestral bajo en 2023 de La Paz** (n=25, solo 25 registros con valor): ese dato de 11,8 debe tomarse con cautela, no es tan robusto como los demás.\n- En varios grupos, **`n_no_nulo` es notablemente menor que `n`** (por ejemplo, La Loma 2023: 161 registros con valor de 243 totales), lo que sugiere que una parte relevante de los registros tiene la columna `Kg MS ha/día` sin completar.\n- La tasa media anual puede mezclar distintas estaciones y composición de lotes entre años; si querés ver si el cruce fue homogéneo en todas las épocas del año, puedo repetir el análisis desagregado por `Estacion`.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/02-preguntas/_fragmentos/literal/P15.json"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M066",
+  "grupo": "P23",
+  "variante": "normalizada",
+  "corrida": "20260914-185756",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "timestamp": "2026-09-14T22:11:26.054672+00:00",
+  "duration_s": 17.299,
+  "dry_run": false,
+  "query": "¿Qué pradera me conviene destinar a reserva (fardo/silaje) según las tasas de crecimiento de septiembre-noviembre de 2025 (última primavera completa)?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "date_from": "2025-09-01",
+        "date_to": "2025-11-30"
+      }
+    }
+  ],
+  "summary": "Recurso\nCampo natural                     31.306945\nPastura base alfalfa              42.995136\nPastura consociada                48.021713\nPastura de agropiro               38.203552\nPastura de agropiro y festuca     45.930899\nPastura de festuca                44.346993\nPromocion de raigras              40.151746\nPromocion intensiva de raigras    43.770755\nSilo de maiz                            NaN\nVerdeo de avena                   41.857793\nVerdeo de invierno                42.917280\nVerdeo de maiz                    83.286573\nVerdeo de sorgo                   40.010608",
+  "explanation": "## 🌱 Praderas con mayor potencial de reserva — Primavera 2025 (sep–nov)\n\n### Tasas de crecimiento promedio (kg MS/ha/día)\n\n| Recurso | kg MS/ha/día |\n|---|---|\n| 🥇 **Verdeo de maíz** | **83.3** |\n| 🥈 **Pastura consociada** | **48.0** |\n| 🥉 **Pastura agropiro y festuca** | **45.9** |\n| Pastura de festuca | 44.3 |\n| Prom. intensiva de raigrás | 43.8 |\n| Pastura base alfalfa | 43.0 |\n| Verdeo de avena | 41.9 |\n| Promoción de raigrás | 40.2 |\n| Verdeo de sorgo | 40.0 |\n| Pastura de agropiro | 38.2 |\n| **Campo natural** | 31.3 |\n\n---\n\n### 🔍 Análisis y recomendaciones\n\n**1. Verdeo de maíz → el candidato más potente para silaje**\nCon **83 kg MS/ha/día** casi duplica al segundo recurso. Su ventana de corte es estrecha (antes de floración), por lo que la sincronización es clave. **Ideal para silaje de planta entera.**\n\n**2. Pastura consociada y Agropiro+Festuca → mejores para fardo/rollo**\nCon tasas entre **46–48 kg MS/ha/día** y excedentes persistentes durante toda la primavera, son los más aptos para **diferir y henificar** sin afectar la base forrajera del verano.\n\n**3. Festuca y alfalfa → diferir selectivamente**\nTasas de **43–44 kg MS/ha/día**. La festuca puede diferirse en potreros que se utilizarán en verano-otoño. La alfalfa, si se deja crecer para silaje, cuidar humedad al momento de corte.\n\n**4. Campo natural → no priorizar para reserva**\nCon solo **31 kg MS/ha/día** y mayor variabilidad, conviene pastorearlo directamente y liberar los recursos mejorados para reserva.\n\n---\n\n### 💡 Resumen ejecutivo\n> **Sílaje:** Verdeo de maíz (prioridad máxima).\n> **Fardo/rollo:** Pastura consociada y Agropiro+Festuca (relación volumen/estabilidad más favorable).\n> **Criterio adicional:** verificar superficie disponible de cada recurso para estimar toneladas totales de reserva posibles.\n\n¿Querés que calcule el volumen potencial de reserva (tn MS) según la superficie de cada recurso?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

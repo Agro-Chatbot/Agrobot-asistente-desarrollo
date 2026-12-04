@@ -1,0 +1,2972 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-04",
+  "tickets": [
+    {
+      "ticket_id": "HANK-TECH-001",
+      "title": "Validar el flujo end-to-end con la API real de Claude",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-001_validar_flujo_end_to_end.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-002",
+      "title": "Decidir y consolidar el entorno Python",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-002_entorno_python.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-003",
+      "title": "Reparar el entorno .venv (shebang con ruta incorrecta impide correr pytest)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P0 — Bloqueante",
+      "path": "02-System/tech-tickets/HANK-TECH-003_reparar_venv_shebang.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-004",
+      "title": "Configurar el pythonpath de pytest para resolver el import del paquete chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-004_pytest_pythonpath.md",
+      "depends_on": [
+        "HANK-TECH-003"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-005",
+      "title": "Corregir bug KeyError en _aggregate cuando y=None y agg!=count",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-005_fix_keyerror_aggregate.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-006",
+      "title": "Agregar tool_choice=any en agent.answer y quitar tools de _explain",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-006_tool_choice_agent.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-007",
+      "title": "Eliminar history/ del tracking de git y agregarlo al .gitignore",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-007_gitignore_history.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-008",
+      "title": "Corregir fuga de memoria: serializar figuras matplotlib a bytes y cerrarlas",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-008_fix_memoria_figuras.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-009",
+      "title": "Agregar límite de longitud y validación básica al input del usuario en app.py",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-009_validacion_input_app.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-010",
+      "title": "Acotar la exposición de errores internos en la UI de Streamlit",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-010_acotar_errores_ui.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-011",
+      "title": "Agregar tests para agent.py con mocks del SDK de Anthropic",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-011_tests_agent_mocks.md",
+      "depends_on": [
+        "HANK-TECH-003",
+        "HANK-TECH-004"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-012",
+      "title": "Desacoplar tests de data/sample.csv usando DataFrames en memoria como fixtures",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-012_desacoplar_tests_fixtures.md",
+      "depends_on": [
+        "HANK-TECH-003",
+        "HANK-TECH-004"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-013",
+      "title": "Agregar data/*.csv al .gitignore para prevenir commitear datasets reales",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-013_gitignore_data_csv.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-014",
+      "title": "Consolidar dependencias: eliminar duplicación entre pyproject.toml y requirements.txt",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-014_consolidar_dependencias.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-015",
+      "title": "Documentar como ADR: tools de graficado predefinidas vs ejecución de código generado por LLM",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-015_adr_tools_vs_codegen.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-016",
+      "title": "Documentar como ADR: Streamlit como UI del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-016_adr_streamlit_ui.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-017",
+      "title": "Documentar como ADR: acoplamiento directo al SDK de Anthropic sin abstracción de LLM",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-017_adr_sdk_anthropic_sin_abstraccion.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-018",
+      "title": "Cerrar la figura matplotlib cuando _explain lanza (fuga en el path de error)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-018_cerrar_figura_error_explain.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-019",
+      "title": "Endurecer charts.py/data.py: convertir errores de runtime a ChartError",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-019_endurecer_charterror.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-020",
+      "title": "Separar RuntimeError interno de ChartError en la UI",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-020_separar_runtimeerror_charterror_ui.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-021",
+      "title": "Clarificar el retry cuando tool_use is None",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-021_clarificar_retry_tool_use_none.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-022",
+      "title": ".gitignore: agregar output/, *.egg-info/, __pycache__/",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-022_gitignore_output_pycache.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-023",
+      "title": "Restringir CSV_PATH a un directorio permitido (path traversal)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-023_restringir_csv_path_directorio.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-024",
+      "title": "Mitigar prompt injection vía valores del dataset",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-024_mitigar_prompt_injection_dataset.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-025",
+      "title": "Aislar output/ por sesión o trabajar solo en memoria",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-025_aislar_output_por_sesion.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-026",
+      "title": "Límite de tamaño del historial en st.session_state (+ rate limiting)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-026_limite_historial_rate_limiting.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-027",
+      "title": "Thread-safety del singleton en llm.py (o documentar la limitación)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-027_thread_safety_singleton_llm.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-028",
+      "title": "Upper-bounds en dependencias + lockfile / pip-audit",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-028_upper_bounds_lockfile_pip_audit.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-029",
+      "title": "Reescribir el historial de git para eliminar history/",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-029_reescribir_history_git.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-030",
+      "title": "Actualización desde molde: decisiones-rule + system_map + routing de agentes",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-030_actualizacion_molde_routing_agentes.md",
+      "note": "archivo inexistente en 02-System/tech-tickets (previo a la migración de prefijos, detectado en COORD-TECH-184)"
+    },
+    {
+      "ticket_id": "HANK-TECH-031",
+      "title": "Actualizar la zona de dominio de CLAUDE.md al dominio real y a GitHub",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-031_actualizar_dominio_claudemd_github.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-032",
+      "title": "Diseñar la estructura del sistema y explicarla sin lenguaje técnico (Propuesta/PRD)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-032_propuesta_prd_sistema.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-033",
+      "title": "Reformatear 00-consignas_del_trabajo.md a markdown pleno sin cambiar palabras",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-033_reformatear_consignas_markdown.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-034",
+      "title": "Reformatear 01-primera_presentación.md a markdown pleno sin cambiar palabras",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-034_reformatear_primera_presentacion_markdown.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-035",
+      "title": "Subir la solución chatbot-agro a GitHub",
+      "type": "tech",
+      "status": "cancelled",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-035_preparar_proyecto_github.md",
+      "note": "Superseded por HANK-ADR-039: se publica solo la solución como AgroBot-Hank vía export (HANK-TECH-174..177), no el repo completo."
+    },
+    {
+      "ticket_id": "HANK-TECH-036",
+      "title": "Definir y documentar la fuente de datos real (reemplazar sample.csv)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-036_fuente_datos_real.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-037",
+      "title": "Soporte de tablas relacionadas / integración multi-tabla",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-037_tablas_relacionadas.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-038",
+      "title": "Agente/tool de cálculos con validación de datos",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-038_agente_calculos_validacion.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-039",
+      "title": "Logging de preguntas del usuario + armar 20 FAQ",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-039_logging_preguntas_faq.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-040",
+      "title": "Evaluación: batería de preguntas + juez (experto o LLM)",
+      "type": "tech",
+      "status": "cancelled",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-040_evaluacion_bateria_juez.md",
+      "note": "supersedido por HANK-TECH-124..132 (workflow de auditoría, HANK-ADR-023/024/025)"
+    },
+    {
+      "ticket_id": "HANK-TECH-041",
+      "title": "Corregir referencias rotas/estancadas en CLAUDE.md",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-041_fix_referencias_rotas_claudemd.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-042",
+      "title": "Consistencia menor de CLAUDE.md y referencias",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-042_consistencia_menor_claudemd.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-043",
+      "title": "ADR: proceso de documentación autogenerada por el architect",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-043_adr_docs_autogeneradas_architect.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-044",
+      "title": "Script run-docs.sh: genera los dos MD vía architect headless",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-044_run_docs_sh_architect_headless.md",
+      "depends_on": [
+        "HANK-TECH-043"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-045",
+      "title": "Registrar el proceso de docs en el sistema (routing + system_map)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-045_registrar_proceso_docs_routing_system_map.md",
+      "depends_on": [
+        "HANK-TECH-044"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-046",
+      "title": "Chequeo de frescura de los docs autogenerados",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-046_frescura_docs_autogenerados.md",
+      "depends_on": [
+        "HANK-TECH-044"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-047",
+      "title": "run-docs.sh: generar diagrama de flujo + doc narrativa del producto",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-047_run_docs_flujo_producto.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-048",
+      "title": "Registrar el diagrama/doc de flujo del producto en el sistema",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-048_registrar_diagrama_flujo_producto.md",
+      "depends_on": [
+        "HANK-TECH-047"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-049",
+      "title": "20 preguntas de ejemplo para el dataset Tapalque II",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-049_preguntas_ejemplo_dataset.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-050",
+      "title": "Binning temporal: campaña, año y estación",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-050_binning_temporal_campana_estacion.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-051",
+      "title": "Filtros por rango de fecha y por valor de categoría",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-051_filtros_fecha_categoria.md",
+      "depends_on": [
+        "HANK-TECH-050"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-052",
+      "title": "Soporte animal y demanda como cálculo derivado",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-052_soporte_animal_demanda_derivada.md",
+      "depends_on": [
+        "HANK-TECH-050",
+        "HANK-TECH-051"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-053",
+      "title": "Bug: answer_trace no captura excepción de _explain y viola su contrato",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-053_fix_answer_trace_excepcion_explain.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-054",
+      "title": "Conseguir preguntas reales de usuarios del dominio",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-054_conseguir_preguntas_reales.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-055",
+      "title": "Generar docs/preguntas_ejemplo_v2.md a partir de preguntas reales",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-055_preguntas_ejemplo_v2.md",
+      "depends_on": [
+        "HANK-TECH-054"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-056",
+      "title": "Evaluación manual de las preguntas/respuestas corridas",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-056_evaluacion_manual_qa.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-057",
+      "title": "answer() rompe con HTTP 400 ante tool_use en paralelo",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-057_answer_disable_parallel_tool_use.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-058",
+      "title": "answer() rompe la UI cuando _explain no devuelve texto",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-058_explain_resiliente_texto_vacio.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-059",
+      "title": "warehouse.py: DuckDB en memoria con tasas y precipitaciones, solo SELECT",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-059_motor_sql_execute_sql.md",
+      "writes": [
+        "src/chatbot/warehouse.py",
+        "tests/test_warehouse.py",
+        "pyproject.toml"
+      ],
+      "depends_on": [],
+      "origen": [
+        "sesion:20261121-V08_analisis_fork_agrobot_sql"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-060",
+      "title": "RAG sobre corpus agronómico propio (épico)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-060_rag_corpus_agronomico.md",
+      "note": "Ticket paraguas de HANK-TECH-061..064; no es unidad ejecutable, no entra a las olas."
+    },
+    {
+      "ticket_id": "HANK-TECH-061",
+      "title": "Corpus agronómico y pipeline de ingesta",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-061_corpus_agronomico_ingesta.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-062",
+      "title": "Índice híbrido BM25 + denso y función de retrieval",
+      "type": "tech",
+      "status": "ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-062_indice_hibrido_retrieval.md",
+      "depends_on": [
+        "HANK-TECH-061"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-063",
+      "title": "Integrar el contexto recuperado al agente con citations",
+      "type": "tech",
+      "status": "ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-063_integracion_agente_citations.md",
+      "depends_on": [
+        "HANK-TECH-062"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-064",
+      "title": "Evaluación del retrieval separada de la generación",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-064_evaluacion_retrieval.md",
+      "depends_on": [
+        "HANK-TECH-062"
+      ],
+      "note": "Bloqueado para READY por insumo humano: requiere el golden set de retrieval anotado (~50 preguntas con chunks relevantes)."
+    },
+    {
+      "ticket_id": "HANK-TECH-065",
+      "title": "Perfilador determinista de datasets (eda_profile.py)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-065_perfilador_determinista_eda.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-066",
+      "title": "Skill /eda: orquestación de perfilado + informe",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-066_skill_eda.md",
+      "depends_on": [
+        "HANK-TECH-065"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-067",
+      "title": "Agente data-analyst + registro en el routing",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-067_agente_data_analyst.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-068",
+      "title": "EDA del dataset Tapalqué II",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-068_eda_dataset_tapalqueii.md",
+      "depends_on": [
+        "HANK-TECH-065",
+        "HANK-TECH-066",
+        "HANK-TECH-067"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-069",
+      "title": "Consolidar hallazgos del EDA en el chatbot",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-069_consolidar_hallazgos_eda.md",
+      "depends_on": [
+        "HANK-TECH-068"
+      ],
+      "note": "Ticket paraguas de HANK-TECH-070..080 (registro de validación + fixes del EDA); no es unidad ejecutable, no entra a las olas."
+    },
+    {
+      "ticket_id": "HANK-TECH-070",
+      "title": "dedup_by y guarda de suma sobre atributos de entidad",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-070_dedup_suma_atributos_entidad.md",
+      "depends_on": [
+        "HANK-TECH-080"
+      ],
+      "note": "Semántica decidida en HANK-ADR-052 (plan HANK-PLAN-007); pendiente de refine. Paralelo a HANK-TECH-216.",
+      "writes": [
+        "src/chatbot/charts/aggregate.py",
+        "src/chatbot/charts/basic.py",
+        "src/chatbot/prompt/graficos.py",
+        "tests/test_charts.py"
+      ],
+      "origen": [
+        "sesion:20261130-V01_dedup_suma_superficie"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-071",
+      "title": "Lote_id: identidad física del lote (Campo / Lote)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-071_lote_id_identidad_fisica.md",
+      "depends_on": [
+        "HANK-TECH-072",
+        "HANK-TECH-073"
+      ],
+      "note": "Se ejecuta después de HANK-TECH-080. Requiere ADR de Lote_id (extiende HANK-ADR-008) antes de pasar a ready."
+    },
+    {
+      "ticket_id": "HANK-TECH-072",
+      "title": "Guarda de sum sobre tasas diarias",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-072_guarda_suma_tasas.md",
+      "depends_on": [
+        "HANK-TECH-070"
+      ],
+      "note": "Se ejecuta después de HANK-TECH-080. Cubierto por la misma ADR de semántica de agregación que HANK-TECH-070."
+    },
+    {
+      "ticket_id": "HANK-TECH-073",
+      "title": "schema_summary expone cobertura de datos (nulos)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-073_schema_summary_nulos.md",
+      "depends_on": [
+        "HANK-TECH-080"
+      ],
+      "note": "Se ejecuta después de HANK-TECH-080 para conservar la línea de base del jurado."
+    },
+    {
+      "ticket_id": "HANK-TECH-074",
+      "title": "Regenerar respuestas y revotar el jurado",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-074_regenerar_respuestas_revotar.md",
+      "depends_on": [
+        "HANK-TECH-070",
+        "HANK-TECH-071",
+        "HANK-TECH-072",
+        "HANK-TECH-073",
+        "HANK-TECH-080"
+      ],
+      "note": "Se ejecuta después de los cuatro fixes; compara veredictos contra la línea de base de HANK-TECH-080."
+    },
+    {
+      "ticket_id": "HANK-TECH-075",
+      "title": "Acumulación de MS ponderada por intervalo real",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-075_acumulacion_ponderada_ms.md",
+      "depends_on": [
+        "HANK-TECH-072"
+      ],
+      "note": "Capacidad nueva, no bug fix. Requiere refinamiento del planner (tratamiento de nulos, último intervalo y gaps largos)."
+    },
+    {
+      "ticket_id": "HANK-TECH-076",
+      "title": "Esquema del registro de validación + script de sincronización",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-076_registro_validacion_preguntas.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-077",
+      "title": "Sembrar el registro con los errores detectados por el EDA",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-077_sembrar_errores_eda.md",
+      "depends_on": [
+        "HANK-TECH-076"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-078",
+      "title": "Agente evaluador-dominio + registro en el routing",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-078_agente_evaluador_dominio.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-079",
+      "title": "Orquestación del jurado: run-jurado.sh",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-079_run_jurado.md",
+      "depends_on": [
+        "HANK-TECH-076",
+        "HANK-TECH-078"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-080",
+      "title": "Primera votación del jurado sobre las 20 preguntas",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-080_primera_votacion_jurado.md",
+      "depends_on": [
+        "HANK-TECH-077",
+        "HANK-TECH-079"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-081",
+      "title": "Estructurar 01-preguntas.md como markdown parseable",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-081_estructurar_preguntas_ronda2.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-082",
+      "title": "Variante normalizada de las preguntas al dataset real",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-082_preguntas_normalizadas_dataset.md",
+      "depends_on": [
+        "HANK-TECH-081"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-083",
+      "title": "Runner por pregunta y ensamblador de respuestas",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-083_runner_y_ensamblador_preguntas.md",
+      "depends_on": [
+        "HANK-TECH-081"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-084",
+      "title": "Corrida de la ronda 2 con un subagente por pregunta",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-084_corrida_ronda2.md",
+      "depends_on": [
+        "HANK-TECH-082",
+        "HANK-TECH-083"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-085",
+      "title": "Extender la votacion del jurado a las 24 preguntas de la ronda 2",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-085_jurado_ronda2.md",
+      "depends_on": [
+        "HANK-TECH-084",
+        "HANK-TECH-080"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-086",
+      "title": "Mapeo real de los campos nombrados en las preguntas",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-086_mapeo_real_campos.md",
+      "depends_on": [
+        "HANK-TECH-082",
+        "HANK-TECH-084"
+      ],
+      "note": "Bloqueado por insumo externo: requiere que el usuario aporte la correspondencia real entre los campos nombrados en las preguntas y los del dataset."
+    },
+    {
+      "ticket_id": "HANK-TECH-087",
+      "title": "Actualizar las referencias a los docs de preguntas movidos",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-087_higiene_rutas_docs_preguntas.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-088",
+      "title": "Acotar CATEGORIA_HEADER_RE en parse_respondidas",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-088_regex_categoria_header_parse_respondidas.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-089",
+      "title": "Contadores del header de VALIDACION.md deben excluir huérfanas",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-089_contadores_header_excluir_huerfanas.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-090",
+      "title": "Acotar el alcance del commit de cada ticket en ejecución paralela",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-090_acotar_alcance_commit_ejecucion_ticket.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-091",
+      "title": "Tests para el path de errores de build_respuestas.py y run_pregunta.py",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-091_tests_build_respuestas_run_pregunta.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-092",
+      "title": "Completar respuestas faltantes de las preguntas 12 y 14 y revotarlas",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-092_completar_respuestas_12_14_revotar.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-093",
+      "title": "Investigar y reducir la tasa de error de boleta del jurado code-reviewer",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-093_reducir_errores_boleta_code_reviewer_jurado.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-094",
+      "title": "Precisar errores_detectados contra el tool_call real de cada pregunta",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-094_precisar_errores_detectados_contra_tool_call.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-095",
+      "title": "Evaluar la estabilidad del veredicto del jurado entre corridas repetidas",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-095_estabilidad_veredicto_jurado_entre_corridas.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-096",
+      "title": "bar_chart lanza excepción no capturada en lugar de ChartError ante rango de fechas datetime sin período",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-096_bar_chart_freq_datetime_excepcion.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-097",
+      "title": "Relevar el estado visual actual del chatbot y crear el template de comparación",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-097_relevamiento_visual.md",
+      "writes": [
+        "docs/diseno/00-estado-actual.md",
+        "docs/diseno/_TEMPLATE_comparacion.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-098",
+      "title": "Comparar el estilo minimalista de Sue con la UI actual del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-098_cmp_estilo_minimalista.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/estilo-minimalista.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-099",
+      "title": "Comparar el estilo tecnologico de Sue con la UI actual del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-099_cmp_estilo_tecnologico.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/estilo-tecnologico.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-100",
+      "title": "Comparar el estilo empresarial de Sue con la UI actual del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-100_cmp_estilo_empresarial.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/estilo-empresarial.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-101",
+      "title": "Comparar el estilo editorial de Sue con la UI actual del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-101_cmp_estilo_editorial.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/estilo-editorial.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-102",
+      "title": "Comparar el estilo elegante de Sue con la UI actual del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-102_cmp_estilo_elegante.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/estilo-elegante.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-103",
+      "title": "Comparar el estilo creativo de Sue con la UI actual del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-103_cmp_estilo_creativo.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/estilo-creativo.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-104",
+      "title": "Comparar el estilo brutalista de Sue con la UI actual del chatbot",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-104_cmp_estilo_brutalista.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/estilo-brutalista.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-105",
+      "title": "Evaluar los 7 tipos de página de Sue contra el chatbot y elegir el tipo de referencia",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-105_cmp_tipos_pagina.md",
+      "depends_on": [
+        "HANK-TECH-097"
+      ],
+      "writes": [
+        "docs/diseno/tipos-pagina.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-106",
+      "title": "Consolidar las comparaciones de estilo y tipos y definir la lista final de cambios visuales",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-106_consolidado_diseno.md",
+      "depends_on": [
+        "HANK-TECH-097",
+        "HANK-TECH-098",
+        "HANK-TECH-099",
+        "HANK-TECH-100",
+        "HANK-TECH-101",
+        "HANK-TECH-102",
+        "HANK-TECH-103",
+        "HANK-TECH-104",
+        "HANK-TECH-105"
+      ],
+      "writes": [
+        "docs/diseno/consolidado.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-107",
+      "title": "Capturar y ejecutar los cambios visuales de consolidado.md",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-107_captura_cambios_diseno.md",
+      "depends_on": [
+        "HANK-TECH-106"
+      ],
+      "writes": [
+        "docs/diseno/captura.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-108",
+      "title": "Crear `.streamlit/config.toml` con el tema minimalista",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-108_config_toml_tema_minimalista.md",
+      "depends_on": [],
+      "writes": [
+        ".streamlit/config.toml",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-109",
+      "title": "Crear `src/chatbot/ui_theme.py` con las 56 variables del contrato e inyectarlo desde `app.py`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-109_ui_theme_tokens_inyeccion.md",
+      "depends_on": [
+        "HANK-TECH-108"
+      ],
+      "writes": [
+        "src/chatbot/ui_theme.py",
+        "app.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-110",
+      "title": "Paleta de gráficos accesible en `charts.py` (reemplazar `tab10`)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-110_charts_paleta_accesible.md",
+      "depends_on": [],
+      "writes": [
+        "src/chatbot/charts.py",
+        "tests/test_charts.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-111",
+      "title": "Anillo de foco visible en el input del chat",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-111_foco_visible_chat_input.md",
+      "depends_on": [
+        "HANK-TECH-109"
+      ],
+      "writes": [
+        "src/chatbot/ui_theme.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-112",
+      "title": "Diferenciación visual entre turnos del historial de chat",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-112_espaciado_turnos_chat.md",
+      "depends_on": [
+        "HANK-TECH-109",
+        "HANK-TECH-111"
+      ],
+      "writes": [
+        "src/chatbot/ui_theme.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-113",
+      "title": "Colores de aviso/error alineados a AA en `stAlert`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-113_stalert_contraste_aa.md",
+      "depends_on": [
+        "HANK-TECH-109",
+        "HANK-TECH-112"
+      ],
+      "writes": [
+        "src/chatbot/ui_theme.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-114",
+      "title": "Jerarquía tipográfica del título del gráfico",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-114_charts_titulo_jerarquia.md",
+      "depends_on": [
+        "HANK-TECH-110"
+      ],
+      "writes": [
+        "src/chatbot/charts.py",
+        "tests/test_charts.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-115",
+      "title": "Gráfico responsive (`use_container_width`) y `page_icon` del dominio",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-115_grafico_responsive_page_icon.md",
+      "depends_on": [
+        "HANK-TECH-109"
+      ],
+      "writes": [
+        "app.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-116",
+      "title": "Tipografía monoespaciada acotada al caption del dataset",
+      "type": "tech",
+      "status": "done",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-116_font_mono_caption_dataset.md",
+      "depends_on": [
+        "HANK-TECH-109",
+        "HANK-TECH-113"
+      ],
+      "writes": [
+        "src/chatbot/ui_theme.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-117",
+      "title": "No registrar sesiones para invocaciones headless ni /login, y limpiar las espurias",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-117_hook_sesiones_espurias_headless.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-118",
+      "title": "Filtro compuesto de dos columnas categóricas simultáneas",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-118_filtro_compuesto_dos_columnas.md",
+      "depends_on": [
+        "HANK-TECH-161"
+      ],
+      "writes": [
+        "src/chatbot/charts/filters.py",
+        "src/chatbot/charts/basic.py",
+        "src/chatbot/charts/soporte.py",
+        "tests/test_charts_filtros.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-119",
+      "title": "Ranking top/bottom-N nativo en las tools de graficado",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-119_ranking_top_bottom_n.md",
+      "depends_on": [
+        "HANK-TECH-153"
+      ],
+      "writes": [
+        "src/chatbot/charts/basic.py",
+        "src/chatbot/charts/aggregate.py",
+        "src/chatbot/prompt/graficos.py",
+        "tests/test_charts.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-120",
+      "title": "Columnas de clima (lluvia/temperatura) y mes calendario agregable multi-año ausentes",
+      "type": "tech",
+      "status": "cancelled",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-120_columnas_clima_ausentes.md",
+      "note": "Cancelado en el refinamiento 2026-09-15: columna Mes → HANK-TECH-160; clima → HANK-ADR-033 (sin datos, sin proxy); comportamiento del agente → HANK-TECH-150."
+    },
+    {
+      "ticket_id": "HANK-TECH-121",
+      "title": "soporte_animal: permitir agrupar por Campo (no solo por Lote)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-121_soporte_animal_agrupar_campo.md",
+      "depends_on": [
+        "HANK-TECH-118"
+      ],
+      "writes": [
+        "src/chatbot/charts/soporte.py",
+        "src/chatbot/prompt/soporte.py",
+        "tests/test_charts_soporte.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-122",
+      "title": "Soporte para consultas que requieren dos o más series/tool calls",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-122_multiples_tool_calls_por_consulta.md",
+      "depends_on": [
+        "HANK-TECH-119"
+      ],
+      "writes": [
+        "src/chatbot/charts/basic.py",
+        "src/chatbot/charts/aggregate.py",
+        "src/chatbot/prompt/graficos.py",
+        "tests/test_charts.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-123",
+      "title": "Bucketing de categorías agregadas no nativas (ej. pasturas implantadas)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-123_bucketing_categorias_agregadas.md",
+      "depends_on": [
+        "HANK-TECH-118",
+        "HANK-TECH-159"
+      ],
+      "writes": [
+        "src/chatbot/prompt/recursos.py",
+        "src/chatbot/prompt/filtros.py",
+        "tests/test_prompt.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-124",
+      "title": "Golden set: `scripts/preguntas_modelo.py` consolida las preguntas existentes en `preguntas_modelo.json`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-124_golden_set_preguntas_modelo.md",
+      "depends_on": [],
+      "writes": [
+        "scripts/preguntas_modelo.py",
+        "docs/preguntas/modelo/preguntas_modelo.json",
+        "docs/preguntas/modelo/PREGUNTAS_MODELO.md",
+        "tests/test_preguntas_modelo.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-125",
+      "title": "Agente `auditor-respuestas` (project-level, read-only) con boleta de completitud y `faltantes`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-125_agente_auditor_respuestas.md",
+      "depends_on": [],
+      "writes": [
+        ".claude/agents/auditor-respuestas.md",
+        "tests/test_auditor_respuestas_agente.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-126",
+      "title": "Registro de auditoría: `scripts/auditoria_preguntas.py` + `auditoria.json` / `AUDITORIA.md` / `FALTANTES.md`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-126_registro_auditoria_preguntas.md",
+      "depends_on": [
+        "HANK-TECH-124"
+      ],
+      "writes": [
+        "scripts/auditoria_preguntas.py",
+        "docs/preguntas/auditoria/auditoria.json",
+        "docs/preguntas/auditoria/AUDITORIA.md",
+        "docs/preguntas/auditoria/FALTANTES.md",
+        "tests/test_auditoria_preguntas.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-127",
+      "title": "Runner batch `scripts/run_modelo.py`: corre preguntas del golden set con `answer_trace` y escribe fragmentos por corrida",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-127_runner_batch_run_modelo.md",
+      "depends_on": [
+        "HANK-TECH-124"
+      ],
+      "writes": [
+        "scripts/run_modelo.py",
+        "tests/test_run_modelo.py",
+        "docs/preguntas/modelo/_fragmentos/",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-128",
+      "title": "Orquestador `run-auditoria.sh`: correr → auditar → reportar",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-128_run_auditoria_orquestador.md",
+      "depends_on": [
+        "HANK-TECH-125",
+        "HANK-TECH-126",
+        "HANK-TECH-127"
+      ],
+      "writes": [
+        "run-auditoria.sh",
+        "tests/test_run_auditoria.py",
+        "history/auditoria/",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-129",
+      "title": "Skill `generar-preguntas-modelo`: de preguntas del usuario a entradas del golden set",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-129_skill_generar_preguntas_modelo.md",
+      "depends_on": [
+        "HANK-TECH-124"
+      ],
+      "writes": [
+        ".claude/skills/generar-preguntas-modelo/SKILL.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-130",
+      "title": "Captura de faltantes al backlog: `brief-backlog` + `run-auditoria.sh --capturar`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-130_captura_faltantes_backlog.md",
+      "depends_on": [
+        "HANK-TECH-128"
+      ],
+      "writes": [
+        "scripts/auditoria_preguntas.py",
+        "run-auditoria.sh",
+        "tests/test_auditoria_preguntas.py",
+        "tests/test_run_auditoria.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-131",
+      "title": "Documentación del workflow de auditoría e inventario de exportables (README + CLAUDE.md)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-131_docs_workflow_auditoria_exportables.md",
+      "depends_on": [
+        "HANK-TECH-129",
+        "HANK-TECH-130"
+      ],
+      "writes": [
+        "docs/preguntas/auditoria/README.md",
+        "CLAUDE.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-132",
+      "title": "Primera corrida del workflow sobre el golden set: línea de base y primer reporte de faltantes",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-132_primera_corrida_auditoria.md",
+      "depends_on": [
+        "HANK-TECH-131",
+        "HANK-TECH-142",
+        "HANK-TECH-143"
+      ],
+      "writes": [
+        "docs/preguntas/modelo/_fragmentos/",
+        "docs/preguntas/auditoria/auditoria.json",
+        "docs/preguntas/auditoria/AUDITORIA.md",
+        "docs/preguntas/auditoria/FALTANTES.md",
+        "history/auditoria/",
+        "02-System/tech-tickets/",
+        "02-System/tickets.json",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-133",
+      "title": "Esqueleto del repo `chatbot_template` con el core copiado verbatim (baseline verde)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P0 — Bloqueante",
+      "path": "02-System/tech-tickets/HANK-TECH-133_esqueleto_chatbot_template.md",
+      "depends_on": [],
+      "writes": [
+        "../chatbot_template/pyproject.toml",
+        "../chatbot_template/.gitignore",
+        "../chatbot_template/.env.example",
+        "../chatbot_template/LICENSE",
+        "../chatbot_template/CHANGELOG.md",
+        "../chatbot_template/README.md",
+        "../chatbot_template/src/chatbot/__init__.py",
+        "../chatbot_template/src/chatbot/config.py",
+        "../chatbot_template/src/chatbot/llm.py",
+        "../chatbot_template/src/chatbot/data.py",
+        "../chatbot_template/src/chatbot/charts.py",
+        "../chatbot_template/src/chatbot/agent.py",
+        "../chatbot_template/tests/conftest.py",
+        "../chatbot_template/tests/test_data.py",
+        "../chatbot_template/tests/test_charts.py",
+        "../chatbot_template/tests/test_agent.py",
+        "../chatbot_template/data/sample.csv",
+        "../chatbot_template/output/.gitkeep",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-134",
+      "title": "Capa de dominio `chatbot.domain` y desacople de `data.py` / `charts.py` en el template",
+      "type": "tech",
+      "status": "done",
+      "priority": "P0 — Bloqueante",
+      "path": "02-System/tech-tickets/HANK-TECH-134_capa_dominio_template.md",
+      "depends_on": [
+        "HANK-TECH-133"
+      ],
+      "writes": [
+        "../chatbot_template/src/chatbot/domain/__init__.py",
+        "../chatbot_template/src/chatbot/domain/base.py",
+        "../chatbot_template/src/chatbot/domain/generic.py",
+        "../chatbot_template/src/chatbot/domain/forrajero.py",
+        "../chatbot_template/src/chatbot/data.py",
+        "../chatbot_template/src/chatbot/charts.py",
+        "../chatbot_template/src/chatbot/config.py",
+        "../chatbot_template/tests/test_data.py",
+        "../chatbot_template/tests/test_charts.py",
+        "../chatbot_template/tests/test_domain.py",
+        "../chatbot_template/tests/test_domain_forrajero.py",
+        "../chatbot_template/tests/fake_domain.py",
+        "../chatbot_template/tests/test_agent.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-135",
+      "title": "Agente unificado `run()` consumidor de `Domain` en el template (system prompt sin dominio)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P0 — Bloqueante",
+      "path": "02-System/tech-tickets/HANK-TECH-135_agente_run_unificado_template.md",
+      "depends_on": [
+        "HANK-TECH-134"
+      ],
+      "writes": [
+        "../chatbot_template/src/chatbot/agent.py",
+        "../chatbot_template/tests/test_agent.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-136",
+      "title": "Dataset sintético forrajero versionado + script generador determinista en el template",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-136_sample_forrajero_sintetico.md",
+      "depends_on": [
+        "HANK-TECH-133"
+      ],
+      "writes": [
+        "../chatbot_template/scripts/make_sample_data.py",
+        "../chatbot_template/data/sample_forrajero.csv",
+        "../chatbot_template/tests/test_sample_data.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-137",
+      "title": "CLI `python -m chatbot` (`ask` / `schema` / `tools`) + `examples/cli/` en el template",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-137_cli_python_m_chatbot.md",
+      "depends_on": [
+        "HANK-TECH-135",
+        "HANK-TECH-136"
+      ],
+      "writes": [
+        "../chatbot_template/src/chatbot/cli.py",
+        "../chatbot_template/src/chatbot/__main__.py",
+        "../chatbot_template/examples/cli/README.md",
+        "../chatbot_template/examples/cli/preguntar.sh",
+        "../chatbot_template/tests/test_cli.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-138",
+      "title": "Ejemplo Streamlit en `examples/streamlit/` del template (app + ui_theme + config.toml) con smoke test `AppTest`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-138_ejemplo_streamlit_template.md",
+      "depends_on": [
+        "HANK-TECH-135",
+        "HANK-TECH-136"
+      ],
+      "writes": [
+        "../chatbot_template/examples/streamlit/app.py",
+        "../chatbot_template/examples/streamlit/ui_theme.py",
+        "../chatbot_template/examples/streamlit/.streamlit/config.toml",
+        "../chatbot_template/examples/streamlit/README.md",
+        "../chatbot_template/tests/test_example_streamlit.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-139",
+      "title": "Capa toolkit del template (agentes, hooks, reglas, registros, bootstrap, runners) desde `cyclops-template`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-139_capa_toolkit_template.md",
+      "depends_on": [
+        "HANK-TECH-133"
+      ],
+      "writes": [
+        "../chatbot_template/.claude/settings.json",
+        "../chatbot_template/.claude/toolkit-manifest.json",
+        "../chatbot_template/.claude/hooks/close_session.py",
+        "../chatbot_template/.claude/hooks/extract_usage.py",
+        "../chatbot_template/.claude/rules/",
+        "../chatbot_template/.claude/agents/",
+        "../chatbot_template/scripts/bootstrap.py",
+        "../chatbot_template/scripts/register_ticket.py",
+        "../chatbot_template/scripts/update_ticket_status.py",
+        "../chatbot_template/scripts/list_sessions.py",
+        "../chatbot_template/run-ticket.sh",
+        "../chatbot_template/run-parallel.sh",
+        "../chatbot_template/02-System/tickets.json",
+        "../chatbot_template/02-System/decisions.json",
+        "../chatbot_template/02-System/tech-tickets/_TEMPLATE.md",
+        "../chatbot_template/02-System/decisions/_TEMPLATE.md",
+        "../chatbot_template/01-Stories/_TEMPLATE.md",
+        "../chatbot_template/docs/sessions/_TEMPLATE.md",
+        "../chatbot_template/docs/sessions.md",
+        "../chatbot_template/.locks/.gitkeep",
+        "../chatbot_template/tests/test_toolkit_bootstrap.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-140",
+      "title": "`scripts/init.py` del template: instanciación (nombre, dominio, CSV) idempotente",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-140_init_instanciacion_template.md",
+      "depends_on": [
+        "HANK-TECH-134",
+        "HANK-TECH-139"
+      ],
+      "writes": [
+        "../chatbot_template/scripts/init.py",
+        "../chatbot_template/tests/test_init.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-141",
+      "title": "Workflow de auditoría de preguntas en `evaluacion/` del template con frontera genérico/dominio",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-141_evaluacion_auditoria_template.md",
+      "depends_on": [
+        "HANK-TECH-137",
+        "HANK-TECH-140",
+        "HANK-TECH-131"
+      ],
+      "writes": [
+        "../chatbot_template/evaluacion/README.md",
+        "../chatbot_template/evaluacion/golden/_TEMPLATE.md",
+        "../chatbot_template/evaluacion/golden/ejemplos/forrajero.md",
+        "../chatbot_template/evaluacion/scripts/",
+        "../chatbot_template/evaluacion/run-auditoria.sh",
+        "../chatbot_template/evaluacion/DOMINIO.md",
+        "../chatbot_template/.claude/agents/auditor.md",
+        "../chatbot_template/.claude/skills/",
+        "../chatbot_template/scripts/init.py",
+        "../chatbot_template/.gitignore",
+        "../chatbot_template/tests/test_evaluacion.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-142",
+      "title": "README, CLAUDE.md del template y verificación de portabilidad end-to-end",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-142_readme_portabilidad_template.md",
+      "depends_on": [
+        "HANK-TECH-137",
+        "HANK-TECH-138",
+        "HANK-TECH-140",
+        "HANK-TECH-141"
+      ],
+      "writes": [
+        "../chatbot_template/README.md",
+        "../chatbot_template/CLAUDE.md",
+        "../chatbot_template/docs/portability.md",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-143",
+      "title": "Pruebas cruzadas: paridad de comportamiento template vs proyecto actual sobre `sample_forrajero.csv`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-143_paridad_template_vs_proyecto.md",
+      "depends_on": [
+        "HANK-TECH-135",
+        "HANK-TECH-136"
+      ],
+      "writes": [
+        "../chatbot_template/tests/test_paridad_forrajero.py",
+        "../chatbot_template/CHANGELOG.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-144",
+      "title": "Backport de `run()` / `AgentResult` del template a `2026Q3_Chatbot` (opcional)",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-144_backport_run_agent_proyecto.md",
+      "depends_on": [
+        "HANK-TECH-135",
+        "HANK-TECH-132"
+      ],
+      "writes": [
+        "src/chatbot/agent.py",
+        "tests/test_agent.py",
+        "tests/test_agent_explain_leak.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-145",
+      "title": "Test de regresión real para \"última ocurrencia\" en extraer_mapeo",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-145_test_extraer_mapeo_ultima_ocurrencia.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-146",
+      "title": "run-auditoria.sh --capturar debe persistir el brief aunque falte claude",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-146_persistir_brief_antes_de_chequear_claude.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-147",
+      "title": "evaluacion/scripts/*.py del template rompe bajo Python < 3.10 (bloquea portabilidad de HANK-TECH-142)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-147_pep604_python38_evaluacion_template.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-148",
+      "title": "Fecha de referencia del dataset y resolución de expresiones temporales relativas",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-148_fecha_referencia_dataset_expresiones_relativas.md",
+      "depends_on": [
+        "HANK-TECH-159",
+        "HANK-TECH-160"
+      ],
+      "writes": [
+        "src/chatbot/prompt/temporal.py",
+        "tests/test_prompt.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-149",
+      "title": "Transparencia sobre límites de las tools en la explicación (filtro no aplicado, sustitución, promesas no ejecutables)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-149_transparencia_limites_tools_explicacion.md",
+      "depends_on": [
+        "HANK-TECH-159",
+        "HANK-TECH-162"
+      ],
+      "writes": [
+        "src/chatbot/prompt/limites.py",
+        "tests/test_prompt.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-150",
+      "title": "Abstenerse de graficar cuando la variable central no está en el dataset (clima) y declarar la ausencia",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-150_abstenerse_tool_variable_ausente_clima.md",
+      "depends_on": [
+        "HANK-TECH-159",
+        "HANK-TECH-162"
+      ],
+      "writes": [
+        "src/chatbot/prompt/clima.py",
+        "tests/test_prompt.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-151",
+      "title": "Resolución de valores categóricos: valores completos en schema_summary, sinónimos y no negar existencia sin ChartError",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-151_resolucion_valores_categoricos_sinonimos.md",
+      "depends_on": [
+        "HANK-TECH-159",
+        "HANK-TECH-160"
+      ],
+      "writes": [
+        "src/chatbot/prompt/valores.py",
+        "tests/test_prompt.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-152",
+      "title": "filter_val multivalor (lista/isin) y regla para comparar valores de una misma columna",
+      "type": "tech",
+      "status": "cancelled",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-152_filter_val_multivalor_comparar_misma_columna.md",
+      "note": "Cancelado en el refinamiento 2026-09-15: implementación fusionada en HANK-TECH-118 (HANK-ADR-034, parámetro filters); regla de prompt en HANK-TECH-123."
+    },
+    {
+      "ticket_id": "HANK-TECH-153",
+      "title": "Respaldo muestral por grupo (n) en el summary y salvedades de composición en la explicación",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-153_respaldo_muestral_por_grupo_summary.md",
+      "depends_on": [
+        "HANK-TECH-118"
+      ],
+      "writes": [
+        "src/chatbot/charts/aggregate.py",
+        "src/chatbot/charts/basic.py",
+        "src/chatbot/prompt/graficos.py",
+        "tests/test_charts.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-154",
+      "title": "Reglas de dominio climáticas: campaña seca/fría, salida del invierno, evento de lluvia y proxy sin dato",
+      "type": "tech",
+      "status": "cancelled",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-154_reglas_dominio_climaticas_campana_seca.md",
+      "note": "Cancelado en el refinamiento 2026-09-15 por HANK-ADR-033 (sin datos climáticos, sin proxy): umbrales no determinables. 'Salida del invierno' (ago-sep) → HANK-TECH-148; comportamiento → HANK-TECH-150."
+    },
+    {
+      "ticket_id": "HANK-TECH-155",
+      "title": "Guía de dominio ganadero en el system prompt: salvedades, equivalencias EV/raciones y ruteo de tools",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-155_guia_dominio_ganadero_system_prompt.md",
+      "depends_on": [
+        "HANK-TECH-159"
+      ],
+      "writes": [
+        "src/chatbot/prompt/ganaderia.py",
+        "tests/test_prompt.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-156",
+      "title": "soporte_animal: exponer tasa_media/superficie/ms_disponible en el summary y modo inverso n_ev",
+      "type": "tech",
+      "status": "cancelled",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-156_soporte_animal_summary_tasa_superficie_inverso.md",
+      "note": "Cancelado en el refinamiento 2026-09-15: fusionado en HANK-TECH-121 (mismo archivo charts/soporte.py; el propio ticket se declaraba 'serializar con')."
+    },
+    {
+      "ticket_id": "HANK-TECH-157",
+      "title": "Comparación contra baseline: línea de referencia en bar_chart y desvío estacional en line_chart",
+      "type": "tech",
+      "status": "cancelled",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-157_baseline_linea_referencia_anomalia_estacional.md",
+      "note": "Cancelado en el refinamiento 2026-09-15: (a) reference_line → HANK-TECH-119; (b) anomalía estacional → HANK-TECH-122 (HANK-ADR-036); umbral de 'caída marcada' no determinable (HANK-ADR-033)."
+    },
+    {
+      "ticket_id": "HANK-TECH-158",
+      "title": "Convergencia de claves de faltantes en auditor-respuestas",
+      "type": "tech",
+      "status": "ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-158_convergencia_claves_faltantes_auditor.md",
+      "depends_on": [
+        "HANK-TECH-164"
+      ],
+      "writes": [
+        ".claude/agents/auditor-respuestas.md",
+        "docs/preguntas/auditoria/CLAVES.md",
+        "tests/test_auditor_respuestas_agente.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-159",
+      "title": "Paquete `src/chatbot/prompt/`: extraer `_system_prompt` en secciones por archivo",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-159_paquete_prompt_secciones.md",
+      "depends_on": [],
+      "writes": [
+        "src/chatbot/prompt/__init__.py",
+        "src/chatbot/prompt/base.py",
+        "src/chatbot/prompt/temporal.py",
+        "src/chatbot/prompt/valores.py",
+        "src/chatbot/prompt/filtros.py",
+        "src/chatbot/prompt/recursos.py",
+        "src/chatbot/prompt/graficos.py",
+        "src/chatbot/prompt/soporte.py",
+        "src/chatbot/prompt/ganaderia.py",
+        "src/chatbot/prompt/clima.py",
+        "src/chatbot/prompt/limites.py",
+        "src/chatbot/agent.py",
+        "tests/test_prompt.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-160",
+      "title": "`data.py`: cobertura temporal, columna `Mes` y valores categóricos completos en `schema_summary`",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-160_data_cobertura_temporal_valores_completos.md",
+      "depends_on": [],
+      "writes": [
+        "src/chatbot/data.py",
+        "tests/test_data.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-161",
+      "title": "Paquete `src/chatbot/charts/`: separar filtros, agregación, tools básicas y soporte",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-161_paquete_charts_modulos.md",
+      "depends_on": [],
+      "writes": [
+        "src/chatbot/charts/__init__.py",
+        "src/chatbot/charts/style.py",
+        "src/chatbot/charts/errors.py",
+        "src/chatbot/charts/filters.py",
+        "src/chatbot/charts/aggregate.py",
+        "src/chatbot/charts/basic.py",
+        "src/chatbot/charts/soporte.py",
+        "src/chatbot/charts/registry.py",
+        "tests/test_charts.py",
+        "tests/test_charts_filtros.py",
+        "tests/test_charts_soporte.py",
+        "tests/conftest.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-162",
+      "title": "Flujo sin tool call: `tool_choice=auto`, `answer()` devuelve `(None, texto)` y `app.py` lo renderiza",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-162_flujo_sin_tool_call.md",
+      "depends_on": [
+        "HANK-TECH-159"
+      ],
+      "writes": [
+        "src/chatbot/agent.py",
+        "app.py",
+        "tests/test_agent.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-163",
+      "title": "Preparar la corrida de verificación post-refinamiento (sin API)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-163_preparacion_verificacion_auditoria.md",
+      "depends_on": [
+        "HANK-TECH-118",
+        "HANK-TECH-119",
+        "HANK-TECH-121",
+        "HANK-TECH-122",
+        "HANK-TECH-123",
+        "HANK-TECH-148",
+        "HANK-TECH-149",
+        "HANK-TECH-150",
+        "HANK-TECH-151",
+        "HANK-TECH-153",
+        "HANK-TECH-155",
+        "HANK-TECH-162"
+      ],
+      "writes": [
+        "docs/preguntas/auditoria/COMPARATIVA_20260915.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-164",
+      "title": "Corrida de verificación del golden set y comparación contra la línea de base `20260914-185756`",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-164_corrida_verificacion_comparativa.md",
+      "depends_on": [
+        "HANK-TECH-163"
+      ],
+      "writes": [
+        "docs/preguntas/modelo/_fragmentos/",
+        "docs/preguntas/auditoria/auditoria.json",
+        "docs/preguntas/auditoria/AUDITORIA.md",
+        "docs/preguntas/auditoria/FALTANTES.md",
+        "docs/preguntas/auditoria/COMPARATIVA_20260915.md",
+        "history/auditoria/",
+        "CHANGELOG.md"
+      ],
+      "note": "Etapa 1 (--correr) completada en la corrida 20260915-124948 (68 fragmentos). Etapa 2 (--auditar, ~USD 28) bloqueada: credito de la API agotado; ademas dejo M065..M068 en error. Retomar con --correr --pendientes y luego --auditar sobre la misma corrida."
+    },
+    {
+      "ticket_id": "HANK-TECH-165",
+      "title": "Curar `respuesta_esperada` del golden set (68 entradas)",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-165_curar_respuesta_esperada_golden_set.md",
+      "note": "Bloqueado: la `respuesta_esperada` es la verdad de referencia contra la que audita `auditor-respuestas`; cambiarla entre la línea de base 20260914-185756 y la corrida de verificación invalidaría la comparación. Desbloquear tras HANK-TECH-164."
+    },
+    {
+      "ticket_id": "HANK-TECH-166",
+      "title": "Correr el sanity check (vencido desde 2026-09-03)",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-166_correr_sanity_check_vencido.md",
+      "note": "Bloqueado: es un chequeo multiagente largo que el coordinator headless no sostiene (mismo patrón que HANK-TECH-132/HANK-TECH-164), y debe auditar un árbol estable — no uno que cambia en las 6 olas del refinamiento. Desbloquear al cerrar el batch."
+    },
+    {
+      "ticket_id": "HANK-TECH-167",
+      "title": "Regenerar el mapa del sistema",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-167_regenerar_mapa_sistema.md",
+      "note": "Bloqueado: CLAUDE.md define el mapa como Main-only y a pedido explícito del usuario, así que no puede entrar en una ola de run-parallel.sh; además el render depende de `npx @mermaid-js/mermaid-cli` (best-effort, red)."
+    },
+    {
+      "ticket_id": "HANK-TECH-168",
+      "title": "Consolidar `## [Sin publicar]` del CHANGELOG en secciones fechadas",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-168_consolidar_changelog_secciones_fechadas.md",
+      "note": "Bloqueado: CHANGELOG.md es el archivo que escriben todos los tickets de todas las olas (va en SHARED_FILES); reestructurarlo durante la ejecución garantiza conflictos y pérdida de líneas. Desbloquear al cerrar el batch. | 2026-10-01: P1 por re-sanity; además no ejecutar hasta que el usuario lo ordene (GITHUB_ENABLED=true, branch ticket/HANK-TECH-177 con cambios sin commitear, igual que HANK-TECH-180).",
+      "writes": [
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-169",
+      "title": "Protocolo de procesos largos en `workflow_orchestrator.md` / `coder.md`",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-169_protocolo_procesos_largos_loop.md",
+      "note": "Bloqueado: cambia la definición del loop mientras el loop está ejecutando el plan de esta sesión, y requiere una ADR sobre el protocolo que aún no está tomada."
+    },
+    {
+      "ticket_id": "HANK-TECH-170",
+      "title": "`tickets.json` sin lock en `update_ticket_status.py` / `register_ticket.py`",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-170_lock_tickets_json_scripts.md",
+      "note": "Bloqueado: el arreglo toca los dos scripts que todas las olas usan para cerrar tickets; cambiarlos durante un batch en curso arriesga el registro completo. Mitigado en esta sesión declarando tickets.json en SHARED_FILES."
+    },
+    {
+      "ticket_id": "HANK-TECH-171",
+      "title": "Instrumentar el consumo pay-per-token del chatbot",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-171_instrumentar_costo_pay_per_token.md",
+      "writes": [
+        "src/chatbot/agent.py",
+        "scripts/run_modelo.py",
+        "scripts/auditoria_preguntas.py",
+        "tests/test_agent.py",
+        "tests/test_run_modelo.py",
+        "CHANGELOG.md"
+      ],
+      "depends_on": []
+    },
+    {
+      "ticket_id": "HANK-TECH-172",
+      "title": "Documentar los dos canales de facturación del proyecto",
+      "type": "tech",
+      "status": "ready",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-172_documentar_canales_facturacion.md",
+      "writes": [
+        "CLAUDE.md",
+        "VARIABLES.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-173",
+      "title": "`run_modelo.py`: abortar la corrida ante error de crédito o autenticación",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-173_run_modelo_abortar_error_credito.md",
+      "writes": [
+        "scripts/run_modelo.py",
+        "tests/test_run_modelo.py",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-174",
+      "title": "Reapuntar la config GitHub a AgroBot-Hank y documentar el flujo de export",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-174_config_github_agrobot_hank_docs_export.md",
+      "writes": [
+        ".claude/settings.json",
+        ".claude/toolkit-manifest.json",
+        "CLAUDE.md",
+        "VARIABLES.md",
+        "CHANGELOG.md"
+      ],
+      "depends_on": []
+    },
+    {
+      "ticket_id": "HANK-TECH-175",
+      "title": "scripts/export_agrobot.py: export de la solución por lista blanca + overlay",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-175_script_export_agrobot.md",
+      "writes": [
+        "scripts/export_agrobot.py",
+        "tests/test_export_agrobot.py",
+        "CHANGELOG.md"
+      ],
+      "depends_on": []
+    },
+    {
+      "ticket_id": "HANK-TECH-176",
+      "title": "Overlay export/AgroBot-Hank/: README, .gitignore, LICENSE y dataset sintético",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-176_overlay_agrobot_hank_readme_dataset.md",
+      "writes": [
+        "scripts/make_agrobot_sample.py",
+        "export/AgroBot-Hank/README.md",
+        "export/AgroBot-Hank/.gitignore",
+        "export/AgroBot-Hank/LICENSE",
+        "export/AgroBot-Hank/data/sample.csv",
+        "CHANGELOG.md"
+      ],
+      "depends_on": []
+    },
+    {
+      "ticket_id": "HANK-TECH-177",
+      "title": "Crear el repo privado LichiReinoso/AgroBot-Hank, exportar, publicar y verificar",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-177_publicar_agrobot_hank_github.md",
+      "writes": [
+        "CHANGELOG.md",
+        "../AgroBot-Hank/"
+      ],
+      "depends_on": [
+        "HANK-TECH-174",
+        "HANK-TECH-175",
+        "HANK-TECH-176"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-178",
+      "title": "Corregir link roto a docs/arquitectura_sistema.md en el README publicado de AgroBot-Hank",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-178_fix_link_roto_readme_export_agrobot.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-179",
+      "title": "Sanitizar HANK-ADR-021/HANK-ADR-022: quitar ruta absoluta local y referencias colgantes a Sue",
+      "type": "tech",
+      "status": "not_ready",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-179_sanitizar_adr_021_022_ruta_absoluta_referencias_sue.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-180",
+      "title": "Regenerar las docs autogeneradas y corregir las citas a charts.py en CLAUDE.md",
+      "type": "tech",
+      "status": "ready",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-180_regenerar_docs_autogeneradas_y_corregir_charts_claude_md.md",
+      "writes": [
+        "docs/arquitectura_sistema.md",
+        "docs/api_src_chatbot.md",
+        "docs/flujo_producto.md",
+        "docs/diagrams/product_flow.mmd",
+        "docs/diagrams/product_flow.svg",
+        "docs/diagrams/product_flow.png",
+        "docs/docs.json",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-181",
+      "title": "Convertir el xlsx a data/tasas_crecimiento_tapalqueii.csv y repuntar referencias",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-181_convertir_xlsx_tasas_crecimiento_a_csv.md",
+      "depends_on": [],
+      "writes": [
+        "scripts/xlsx_a_csv.py",
+        "tests/test_xlsx_a_csv.py",
+        "tests/test_charts_filtros.py",
+        "scripts/eda_tapalqueii_adhoc.py",
+        "data/tasas_crecimiento_tapalqueii.csv",
+        "CHANGELOG.md"
+      ],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-182",
+      "title": "Estructura 02-preguntas: fuente, preguntas literales y pre-registro",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-182_estructura_02_preguntas.md",
+      "depends_on": [
+        "HANK-TECH-181"
+      ],
+      "writes": [
+        "docs/preguntas/02-preguntas/02-preguntas_fuente.txt",
+        "docs/preguntas/02-preguntas/02-preguntas.md",
+        "docs/preguntas/02-preguntas/02-preregistro.md",
+        "CHANGELOG.md"
+      ],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-183",
+      "title": "Parametrizar run_pregunta.py / build_respuestas.py por ronda",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-183_parametrizar_run_pregunta_por_ronda.md",
+      "depends_on": [],
+      "writes": [
+        "scripts/run_pregunta.py",
+        "scripts/build_respuestas.py",
+        "scripts/preguntas_io.py",
+        "tests/test_preguntas_io.py",
+        "CHANGELOG.md"
+      ],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-184",
+      "title": "Ronda 3 en el golden set + import de fragmentos a una corrida de auditoría",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-184_ronda3_golden_set_e_import_fragmentos.md",
+      "depends_on": [
+        "HANK-TECH-183"
+      ],
+      "writes": [
+        "scripts/preguntas_modelo.py",
+        "scripts/importar_fragmentos_ronda.py",
+        "tests/test_preguntas_modelo.py",
+        "tests/test_importar_fragmentos_ronda.py",
+        "docs/preguntas/modelo/preguntas_modelo.json",
+        "docs/preguntas/modelo/PREGUNTAS_MODELO.md",
+        "CHANGELOG.md"
+      ],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-185",
+      "title": "Gráficos PNG desde la tool call + 02-respuestas.docx",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-185_graficos_png_y_docx_respuestas.md",
+      "depends_on": [
+        "HANK-TECH-183"
+      ],
+      "writes": [
+        "scripts/graficos_respuestas.py",
+        "tests/test_graficos_respuestas.py",
+        "CHANGELOG.md"
+      ],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-186",
+      "title": "Documentar el flujo preguntas → respuestas → auditoría",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-186_documentar_flujo_preguntas_respuestas_auditoria.md",
+      "depends_on": [
+        "HANK-TECH-183",
+        "HANK-TECH-184",
+        "HANK-TECH-185"
+      ],
+      "writes": [
+        "docs/preguntas/FLUJO.md",
+        "docs/diagrams/flujo_preguntas.mmd",
+        "docs/diagrams/flujo_preguntas.svg",
+        "docs/diagrams/flujo_preguntas.png",
+        "docs/preguntas/auditoria/README.md",
+        "CHANGELOG.md"
+      ],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-187",
+      "title": "Corrida ronda 3: 40 respuestas, docx y auditoría",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-187_corrida_ronda3_respuestas_docx_auditoria.md",
+      "depends_on": [
+        "HANK-TECH-181",
+        "HANK-TECH-182",
+        "HANK-TECH-183",
+        "HANK-TECH-184",
+        "HANK-TECH-185",
+        "HANK-TECH-186",
+        "HANK-TECH-188"
+      ],
+      "writes": [
+        "docs/preguntas/02-preguntas/_fragmentos/",
+        "docs/preguntas/02-preguntas/02-respuestas.md",
+        "docs/preguntas/02-preguntas/02-respuestas.docx",
+        "docs/preguntas/02-preguntas/_graficos/",
+        "docs/preguntas/02-preguntas/02-preregistro.md",
+        "docs/preguntas/modelo/_fragmentos/",
+        "docs/preguntas/auditoria/auditoria.json",
+        "docs/preguntas/auditoria/AUDITORIA.md",
+        "docs/preguntas/auditoria/FALTANTES.md",
+        "CHANGELOG.md"
+      ],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-188",
+      "title": "Simular la solución con claude -p (suscripción) reusando answer_trace",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-188_simulador_solucion_claude_p.md",
+      "depends_on": [],
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento",
+        "ticket:HANK-TECH-187"
+      ],
+      "writes": [
+        "scripts/simular_pregunta.py",
+        "tests/test_simular_pregunta.py",
+        "scripts/build_respuestas.py",
+        "scripts/importar_fragmentos_ronda.py",
+        "scripts/graficos_respuestas.py",
+        "docs/preguntas/02-preguntas/_fragmentos/literal/P01.json",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-189",
+      "title": "Tests de auditoria_preguntas esperan IDs sin prefijo HANK-",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-189_tests_auditoria_prefijo_hank.md",
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento",
+        "ticket:HANK-TECH-187"
+      ],
+      "depends_on": []
+    },
+    {
+      "ticket_id": "HANK-TECH-190",
+      "title": "Marcar obsoletas las preguntas normalizadas de ronda 2 del golden set",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-190_golden_set_normalizadas_ronda2_obsoletas.md",
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento",
+        "ticket:HANK-TECH-187"
+      ],
+      "depends_on": []
+    },
+    {
+      "ticket_id": "HANK-TECH-191",
+      "title": "Corrida espuria {S} en auditoria.json y history/auditoria",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-191_corrida_espuria_llave_s_auditoria.md",
+      "origen": [
+        "sesion:20261027-V01_ronda3_preguntas_tasas_crecimiento",
+        "ticket:HANK-TECH-187"
+      ],
+      "depends_on": []
+    },
+    {
+      "ticket_id": "HANK-TECH-192",
+      "title": "Cargar el CSV de precipitaciones como segundo dataset",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-192_cargar_dataset_precipitaciones.md",
+      "depends_on": [],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones"
+      ],
+      "writes": [
+        "src/chatbot/config.py",
+        "src/chatbot/data.py",
+        "tests/test_data_precipitaciones.py",
+        ".env.example"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-193",
+      "title": "Parámetro dataset en las tools genéricas",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-193_parametro_dataset_tools.md",
+      "depends_on": [],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones"
+      ],
+      "writes": [
+        "src/chatbot/charts/registry.py",
+        "tests/test_registry_dataset.py"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-194",
+      "title": "System prompt para dos datasets (base + clima)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-194_prompt_dos_datasets_clima.md",
+      "depends_on": [],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones"
+      ],
+      "writes": [
+        "src/chatbot/prompt/base.py",
+        "src/chatbot/prompt/clima.py",
+        "tests/test_prompt.py"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-195",
+      "title": "Cablear load_datasets() en la app y los scripts",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-195_cablear_load_datasets_callers.md",
+      "depends_on": [
+        "HANK-TECH-192",
+        "HANK-TECH-193"
+      ],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones"
+      ],
+      "writes": [
+        "app.py",
+        "scripts/run_pregunta.py",
+        "scripts/run_modelo.py",
+        "scripts/demo_preguntas.py",
+        "scripts/graficos_respuestas.py",
+        "tests/test_agent_dataset.py"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-196",
+      "title": "Tool de cruce lluvia vs tasa de crecimiento",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-196_tool_cruce_lluvia_tasa.md",
+      "depends_on": [
+        "HANK-TECH-195"
+      ],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "plan:HANK-PLAN-002"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-197",
+      "title": "Curar golden set: preguntas de lluvia que esperan no_tool",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-197_golden_set_lluvia_obsoleto.md",
+      "depends_on": [
+        "HANK-TECH-194",
+        "HANK-TECH-195"
+      ],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "plan:HANK-PLAN-002"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-198",
+      "title": "Ronda 03 en ROUNDS + 03-preguntas.md + título por ronda",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-198_ronda03_estructura_preguntas.md",
+      "depends_on": [],
+      "writes": [
+        "scripts/preguntas_io.py",
+        "scripts/build_respuestas.py",
+        "tests/test_preguntas_io.py",
+        "docs/preguntas/03-preguntas/03-preguntas.md"
+      ],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "plan:HANK-PLAN-003"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-199",
+      "title": "Pre-registro de la ronda 03",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-199_preregistro_ronda03.md",
+      "depends_on": [],
+      "writes": [
+        "docs/preguntas/03-preguntas/03-preregistro.md"
+      ],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "plan:HANK-PLAN-003"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-200",
+      "title": "comparar_rondas.py + sección en FLUJO.md",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-200_comparar_rondas.md",
+      "depends_on": [],
+      "writes": [
+        "scripts/comparar_rondas.py",
+        "tests/test_comparar_rondas.py",
+        "docs/preguntas/FLUJO.md"
+      ],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "plan:HANK-PLAN-003"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-201",
+      "title": "Corrida ronda 03: 40 simuladas, docx, auditoría y comparación",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-201_corrida_ronda03.md",
+      "depends_on": [
+        "HANK-TECH-198",
+        "HANK-TECH-199",
+        "HANK-TECH-200"
+      ],
+      "writes": [
+        "docs/preguntas/03-preguntas/",
+        "docs/preguntas/modelo/_fragmentos/",
+        "docs/preguntas/auditoria/"
+      ],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "plan:HANK-PLAN-003"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-202",
+      "title": "Lluvia agregada con mean presentada como total anual (P17)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-202_agg_mean_precipitacion_anual.md",
+      "depends_on": [],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "ticket:HANK-TECH-201"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-203",
+      "title": "Explicación afirma datos que no salieron de ninguna tool call (P09, P39)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-203_sobreafirmacion_sin_tool_call.md",
+      "depends_on": [],
+      "origen": [
+        "sesion:20261103-V01_agregar_csv_precipitaciones",
+        "ticket:HANK-TECH-201"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-204",
+      "title": "answer() acepta historial multi-turno y devuelve la tool usada",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-204_answer_historial_multiturno.md",
+      "depends_on": [],
+      "writes": [
+        "src/chatbot/agent.py",
+        "tests/test_agent.py",
+        "tests/test_agent_historial.py"
+      ],
+      "origen": [
+        "sesion:20261121-V01_contexto_conversacional_chat"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-205",
+      "title": "Sección de prompt para interpretar seguimientos",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-205_prompt_seguimientos_conversacion.md",
+      "depends_on": [],
+      "writes": [
+        "src/chatbot/prompt/conversacion.py",
+        "src/chatbot/prompt/__init__.py",
+        "tests/test_prompt.py"
+      ],
+      "origen": [
+        "sesion:20261121-V01_contexto_conversacional_chat"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-206",
+      "title": "El chat Streamlit pasa el historial al agente; actualizar alcance en CLAUDE.md",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-206_app_historial_al_agente.md",
+      "depends_on": [
+        "HANK-TECH-204"
+      ],
+      "writes": [
+        "app.py",
+        "CLAUDE.md"
+      ],
+      "origen": [
+        "sesion:20261121-V01_contexto_conversacional_chat"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-207",
+      "title": "Validación manual del multi-turno en el chat + modo SQL (HANK-TECH-059/208/209)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-207_validacion_manual_multiturno.md",
+      "depends_on": [
+        "HANK-TECH-204",
+        "HANK-TECH-205",
+        "HANK-TECH-206"
+      ],
+      "origen": [
+        "ticket:HANK-TECH-206",
+        "sesion:20261121-V01_contexto_conversacional_chat",
+        "sesion:20261121-V08_analisis_fork_agrobot_sql"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-208",
+      "title": "Sección prompt/sql.py adaptada al dominio y cableada al system prompt",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-208_prompt_seccion_sql.md",
+      "writes": [
+        "src/chatbot/prompt/sql.py",
+        "src/chatbot/prompt/__init__.py",
+        "src/chatbot/prompt/clima.py",
+        "tests/test_prompt.py"
+      ],
+      "depends_on": [],
+      "origen": [
+        "sesion:20261121-V08_analisis_fork_agrobot_sql"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-209",
+      "title": "consultar_sql en answer()/answer_trace() como complemento de las tools + app.py",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-209_agente_consultar_sql.md",
+      "writes": [
+        "src/chatbot/agent.py",
+        "app.py",
+        "tests/test_agent_sql.py"
+      ],
+      "depends_on": [
+        "HANK-TECH-059",
+        "HANK-TECH-208"
+      ],
+      "origen": [
+        "sesion:20261121-V08_analisis_fork_agrobot_sql"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-210",
+      "title": "Trazas de las llamadas al LLM con MLflow",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-210_observabilidad_mlflow.md",
+      "writes": [
+        "src/chatbot/llm.py",
+        "src/chatbot/config.py",
+        "pyproject.toml",
+        ".env.example"
+      ],
+      "origen": [
+        "sesion:20261121-V16_observabilidad_mlflow"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-211",
+      "title": "Capa service.py entre la UI y la lógica de IA",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-211_service_ui_logica.md",
+      "writes": [
+        "src/chatbot/service.py",
+        "app.py",
+        "tests/test_service.py"
+      ],
+      "depends_on": [],
+      "origen": [
+        "sesion:20261121-V17_aportes_fork_daniel"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-212",
+      "title": "Estilo de gráficos del fork (paleta, valores, dona, ortografía)",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-212_estilo_graficos.md",
+      "writes": [
+        "src/chatbot/charts/style.py",
+        "src/chatbot/charts/basic.py",
+        "src/chatbot/charts/soporte.py",
+        "src/chatbot/charts/__init__.py",
+        "tests/test_charts.py",
+        "02-System/decisions.json"
+      ],
+      "depends_on": [],
+      "origen": [
+        "sesion:20261121-V17_aportes_fork_daniel"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-213",
+      "title": "Proveedores de LLM intercambiables",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-213_proveedores_llm.md",
+      "writes": [
+        "src/chatbot/llm.py",
+        "src/chatbot/llm_openai.py",
+        "src/chatbot/config.py",
+        "pyproject.toml",
+        ".env.example",
+        "tests/test_llm_openai.py"
+      ],
+      "depends_on": [],
+      "origen": [
+        "sesion:20261121-V17_aportes_fork_daniel"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-214",
+      "title": "Lectura robusta de CSV/XLSX y ajustes del prompt SQL",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-214_lectura_robusta_prompt_sql.md",
+      "writes": [
+        "src/chatbot/data.py",
+        "src/chatbot/prompt/sql.py",
+        "pyproject.toml",
+        "tests/test_data_robust.py",
+        "tests/test_prompt.py"
+      ],
+      "depends_on": [],
+      "origen": [
+        "sesion:20261121-V17_aportes_fork_daniel"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-215",
+      "title": "UI nueva AgroBot: portada, accesos rápidos, FAQ y tema",
+      "type": "tech",
+      "status": "done",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-215_ui_nueva_agrobot.md",
+      "writes": [
+        "app.py",
+        "src/chatbot/ui_theme.py",
+        ".streamlit/config.toml",
+        "static/LEEME.md",
+        "tests/test_app_ui.py"
+      ],
+      "depends_on": [
+        "HANK-TECH-211"
+      ],
+      "origen": [
+        "sesion:20261121-V17_aportes_fork_daniel"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-216",
+      "title": "Guarda SQL contra SUM(\"Superficie ha\") en _sql_loop",
+      "type": "tech",
+      "status": "done",
+      "priority": "P1 — Necesario para MVP",
+      "path": "02-System/tech-tickets/HANK-TECH-216_guarda_sql_suma_superficie.md",
+      "depends_on": [],
+      "origen": [
+        "sesion:20261130-V01_dedup_suma_superficie",
+        "ticket:HANK-TECH-070"
+      ],
+      "writes": [
+        "src/chatbot/agent.py",
+        "src/chatbot/prompt/sql.py",
+        "tests/test_agent_sql.py"
+      ]
+    },
+    {
+      "ticket_id": "HANK-TECH-217",
+      "title": "Guardas SQL de dominio en _sql_loop: columnas calificadas y backtracking del regex de denominador",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-217_guardas_sql_columna_calificada_backtracking.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-218",
+      "title": "Guarda dedup_by eludible y aviso de rotación impreciso en gráficos",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-218_guarda_dedup_by_aviso_rotacion.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-219",
+      "title": "Benchmark con corrector (referencia SQL + veredictos)",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-219_benchmark_con_corrector.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-220",
+      "title": "Tabla campos en el warehouse DuckDB",
+      "type": "tech",
+      "status": "blocked",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-220_tabla_campos_warehouse.md",
+      "note": "Falta el archivo Tabla_campos_latlon (pedírselo a Daniel)"
+    },
+    {
+      "ticket_id": "HANK-TECH-221",
+      "title": "Barreras del agente en modo SQL",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P2 — Importante pero postergable",
+      "path": "02-System/tech-tickets/HANK-TECH-221_barreras_agente_sql.md"
+    },
+    {
+      "ticket_id": "HANK-TECH-222",
+      "title": "Mensajes propios para errores del proveedor LLM",
+      "type": "tech",
+      "status": "pending",
+      "priority": "P3 — Mejora futura",
+      "path": "02-System/tech-tickets/HANK-TECH-222_mensajes_error_proveedor.md"
+    }
+  ]
+}

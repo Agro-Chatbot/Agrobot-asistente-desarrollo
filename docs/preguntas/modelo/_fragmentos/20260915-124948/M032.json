@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "M032",
+  "grupo": "P06",
+  "variante": "normalizada",
+  "corrida": "20260915-124948",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-09-15T15:56:03.443131+00:00",
+  "duration_s": 10.5,
+  "dry_run": false,
+  "query": "¿Qué rinde más el 2026-08-21: los verdeos de invierno o las pasturas consociadas en el campo La Verónica?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "La Verónica"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Pastura consociada"
+            ]
+          }
+        ],
+        "date_from": "2026-08-21",
+        "date_to": "2026-08-21"
+      }
+    }
+  ],
+  "summary": "Pastura consociada    30.51  (n=21, n_no_nulo=21)\nVerdeo de invierno    41.45  (n=6, n_no_nulo=6)",
+  "explanation": "### Resultado para el 21 de agosto de 2026 — Campo La Verónica\n\n**El Verdeo de invierno supera a la Pastura consociada** en tasa de crecimiento ese día:\n\n| Recurso | Kg MS ha/día | Registros |\n|---|---|---|\n| **Verdeo de invierno** | **41,45** | n = 6 |\n| Pastura consociada | 30,51 | n = 21 |\n\n📌 **Insights clave:**\n\n- El verdeo de invierno rinde un **35 % más** que la pastura consociada en esa fecha puntual.\n- Dicho esto, el verdeo se apoya en solo **6 registros** frente a 21 de la pastura consociada. La diferencia es consistente pero conviene tomarla con algo de cautela dado el menor respaldo muestral del verdeo.\n- Es esperable que en esta época (salida del invierno / agosto) los verdeos de invierno estén en pleno arranque de su curva de crecimiento, lo que suele explicar tasas elevadas en ese momento del año.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

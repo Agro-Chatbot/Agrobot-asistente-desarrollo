@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M002",
+  "grupo": "E02",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "A. Tasas de crecimiento",
+  "timestamp": "2026-09-15T15:50:11.356259+00:00",
+  "duration_s": 14.032,
+  "dry_run": false,
+  "query": "¿Qué lotes tienen las mayores tasas de crecimiento promedio?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Lote",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "top_n": 15,
+        "order": "desc"
+      }
+    }
+  ],
+  "summary": "quinta    111.8  (n=56, n_no_nulo=43)\n13a    95.35  (n=56, n_no_nulo=34)\n20A    79.22  (n=65, n_no_nulo=44)\n15 Loma    71.59  (n=74, n_no_nulo=50)\n3loma    70.89  (n=51, n_no_nulo=37)\n19A    66.19  (n=65, n_no_nulo=44)\n4 Calle N    65.75  (n=72, n_no_nulo=44)\n18 loma Magnolias    64.12  (n=73, n_no_nulo=44)\nLT 3 S    63.67  (n=65, n_no_nulo=53)\n16d    62.72  (n=71, n_no_nulo=43)\n14a    61.38  (n=25, n_no_nulo=21)\n1A    59.07  (n=63, n_no_nulo=43)\n4 Loma    58.91  (n=72, n_no_nulo=43)\n18 loma calle    58.5  (n=75, n_no_nulo=52)\n1 Molino    58.38  (n=66, n_no_nulo=52)",
+  "explanation": "Aquí están los **15 lotes con mayor tasa de crecimiento promedio** del dataset:\n\n| Posición | Lote | Tasa promedio (Kg MS/ha/día) | n registros |\n|---|---|---|---|\n| 1° | **quinta** | 111,8 | 56 (43 con valor) |\n| 2° | **13a** | 95,4 | 56 (34 con valor) |\n| 3° | **20A** | 79,2 | 65 (44 con valor) |\n| 4° | **15 Loma** | 71,6 | 74 (50 con valor) |\n| 5° | **3loma** | 70,9 | 51 (37 con valor) |\n\n---\n\n### Puntos clave a considerar:\n\n1. **\"quinta\"** lidera claramente con 111,8 kg MS/ha/día, casi el doble que el tercer puesto. Sin embargo, tiene **solo 43 registros con valor** sobre 56 posibles — su promedio es sólido pero conviene verificar qué recurso lo compone.\n\n2. **\"13a\"** también tiene respaldo muestral moderado: 34 sobre 56 registros con valor cargado.\n\n3. A partir del 3° puesto (**20A** en adelante), los valores convergen en un rango de 60–80 kg MS/ha/día con respaldes similares (~44–53 registros con valor), lo que hace esos promedios más comparables entre sí.\n\n4. **\"14a\"** (61,4 kg MS/ha/día) tiene solo **21 registros con valor**, el más bajo del top 15 — su posición puede ser menos representativa.\n\n> ⚠️ Recordá que estos promedios mezclan distintas estaciones, años y recursos dentro de cada lote. Si querés profundizar (por ejemplo, ver cuáles tienen mejor tasa en primavera o en pasturas implantadas), puedo filtrar la consulta.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

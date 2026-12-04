@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "P21",
+  "variant": "literal",
+  "categoria": "Toma de Decisiones de Manejo y Fertilización",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "timestamp": "2026-10-29T13:17:55.554805+00:00",
+  "duration_s": 48.116,
+  "dry_run": false,
+  "query": "Si cierro el Lote 8a durante 20 días desde hoy, ¿cuántas raciones estimadas voy a acumular según el histórico de este mes en Mis Hijos?",
+  "calls": [
+    {
+      "name": "soporte_animal",
+      "input": {
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "Mis Hijos"
+          },
+          {
+            "col": "Lote",
+            "vals": "8a"
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "group_by": "Lote"
+      }
+    }
+  ],
+  "summary": "Ración usada: 8.0 kg MS/día por EV\nAgrupado por: Lote\nTasa media ponderada del conjunto: 18.99 kg MS/ha/día\nSuperficie total: 25.3 ha\nMS disponible total: 480.0 kg MS/día\nEV total del conjunto: 60.0\nEV/ha promedio ponderado: 2.37\n\nDetalle por lote:\n      tasa_media  superficie  ms_disponible  ev_soportados  ev_por_ha\nLote                                                                 \n8a     18.990616     25.2738      479.96504       59.99563   2.373827\n\nNOTA: Estimación de capacidad potencial máxima. No descuenta pérdidas por pisoteo ni calidad nutritiva.",
+  "explanation": "## Lote 8a – Mis Hijos | Cierre estimado de 20 días\n\nCon base en los registros de **agosto 2026** (período parcial: datos disponibles hasta el 2026-08-21, que es la última fecha del dataset), el Lote 8a presenta los siguientes valores:\n\n| Parámetro | Valor |\n|---|---|\n| Tasa media (ago-2026) | 18,99 kg MS/ha/día |\n| Superficie | 25,3 ha |\n| Producción diaria total | ≈ 480 kg MS/día |\n| EV soportados/día | ≈ 60 EV |\n\n---\n\n### 🐄 Raciones acumuladas en 20 días de cierre\n\n```\nRaciones acumuladas = EV soportados × días de cierre\n                    = 60 EV × 20 días\n                    = 1.200 raciones (EV×día)\n```\n\nO en términos de materia seca total:\n```\nMS acumulada = 480 kg MS/día × 20 días = 9.600 kg MS\n```\n\n---\n\n### ⚠️ Consideraciones importantes\n\n1. **Período de referencia**: se usó la tasa histórica de agosto 2026 (campaña parcial). Los 20 días de cierre desde el 2026-08-21 llegan al 2026-09-09, cruzando hacia septiembre, donde la tasa podría cambiar (inicio de primavera).\n\n2. **Estimación de capacidad máxima potencial**: no descuenta pérdidas por pisoteo, rechazo ni calidad nutritiva — el valor real disponible será menor.\n\n3. **Contexto**: 1.200 raciones equivalen a, por ejemplo, **60 vacas de cría durante 20 días** o **75 novillos durante 20 días** (a 0,8 EV c/u).\n\nSi querés proyectar con una tasa de otro período (por ejemplo, promedio histórico de septiembre), puedo recalcularlo.",
+  "status": "ok",
+  "modo": "simulado_claude_p"
+}

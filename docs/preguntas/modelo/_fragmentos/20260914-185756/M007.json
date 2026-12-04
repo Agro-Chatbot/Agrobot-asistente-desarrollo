@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "M007",
+  "grupo": "E07",
+  "variante": "unica",
+  "corrida": "20260914-185756",
+  "categoria": "B. Comparación entre campañas",
+  "timestamp": "2026-09-14T21:59:22.340466+00:00",
+  "duration_s": 9.521,
+  "dry_run": false,
+  "query": "¿Qué campaña tuvo la mayor producción de materia seca acumulada?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Anio",
+        "y": "Kg MS ha/día",
+        "agg": "sum"
+      }
+    }
+  ],
+  "summary": "Anio\n2019    127322.046245\n2020    152988.560121\n2021    216967.367152\n2022    212781.032140\n2023    249262.621621\n2024    297473.496515\n2025    756284.911444\n2026    437396.529234",
+  "explanation": "## 📊 Producción acumulada de MS por campaña\n\nEl gráfico muestra la **suma de Kg MS ha/día** registrada en cada año (campaña). Aquí los hallazgos principales:\n\n| Campaña | MS Acumulada (Kg MS ha/día) |\n|---------|----------------------------|\n| 2019 | 127.322 |\n| 2020 | 152.989 |\n| 2021 | 216.967 |\n| 2022 | 212.781 |\n| 2023 | 249.263 |\n| 2024 | 297.473 |\n| **2025** | **756.285** 🏆 |\n| 2026 | 437.397 |\n\n### 🥇 La campaña con mayor producción acumulada fue **2025**, con más de **756.000 Kg MS ha/día** registrados.\n\nSin embargo, hay que considerar que:\n- **2025 y 2026** probablemente tienen **más registros** en el dataset que años anteriores (mayor cobertura de datos), lo que infla los totales acumulados.\n- Si comparás años con cobertura histórica similar (2019–2024), se observa una **tendencia creciente constante**, con 2024 liderando ese grupo.\n\n> 💡 ¿Querés ver la producción **promedio por hectárea** (Kg MS ha/día medio) para comparar años en igualdad de condiciones?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

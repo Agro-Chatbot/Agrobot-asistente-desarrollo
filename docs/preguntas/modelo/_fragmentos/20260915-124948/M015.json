@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "M015",
+  "grupo": "E15",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "D. Soporte animal",
+  "timestamp": "2026-09-15T15:52:51.087337+00:00",
+  "duration_s": 7.843,
+  "dry_run": false,
+  "query": "¿Cuántos animales soporta el conjunto de lotes de campo natural en un período dado?",
+  "calls": [],
+  "summary": null,
+  "explanation": "Necesito un dato antes de poder calcular el soporte animal: **¿cuál es el período que querés consultar?**\n\nPor ejemplo:\n- Un año completo: \"2024\" → `date_from=\"2024-01-01\"` a `date_to=\"2024-12-31\"`\n- Una estación: \"primavera 2023\" → `date_from=\"2023-09-01\"` a `date_to=\"2023-11-30\"`\n- Un rango libre: \"julio a septiembre de 2024\"\n- O si querés, puedo usar **todos los datos disponibles** (2019–2026)\n\nTambién, si querés afinar la estimación, podés indicarme:\n- **La categoría animal** (vacas de cría, novillos, vaquillonas, etc.) para ajustar la ración diaria (por defecto uso 8 kg MS/EV/día, equivalente a una vaca de 400 kg).\n\n¿Con qué período arrancamos?",
+  "status": "no_tool",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

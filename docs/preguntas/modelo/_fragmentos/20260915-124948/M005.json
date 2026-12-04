@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "M005",
+  "grupo": "E05",
+  "variante": "unica",
+  "corrida": "20260915-124948",
+  "categoria": "A. Tasas de crecimiento",
+  "timestamp": "2026-09-15T15:50:56.937830+00:00",
+  "duration_s": 13.55,
+  "dry_run": false,
+  "query": "¿Qué campo tiene el mejor rendimiento forrajero promedio?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Campo",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "order": "desc",
+        "reference_line": "mean"
+      }
+    }
+  ],
+  "summary": "4 Robles    29.21  (n=5381, n_no_nulo=3283)\nBASARRI    17.2  (n=5514, n_no_nulo=4405)\nCapandeguy    23.64  (n=2264, n_no_nulo=1317)\nEl Fortin    28.66  (n=2197, n_no_nulo=1451)\nEl Puesto    19.15  (n=14394, n_no_nulo=8358)\nEl Recuerdo    23.85  (n=5200, n_no_nulo=2915)\nGRECIETTE    16.26  (n=1366, n_no_nulo=745)\nLA CELINA    16.11  (n=1535, n_no_nulo=905)\nLA FRANCIA    28.18  (n=14834, n_no_nulo=11507)\nLA JULI    15.19  (n=563, n_no_nulo=467)\nLA NICOLASA    17.49  (n=5262, n_no_nulo=4220)\nLA TIGRA    16.66  (n=1125, n_no_nulo=933)\nLOS TOJOS    13.87  (n=2250, n_no_nulo=1913)\nLa Candelaria    14.58  (n=3542, n_no_nulo=2182)\nLa Higuera    16.49  (n=2818, n_no_nulo=1702)\nLa Oración    15.21  (n=6521, n_no_nulo=3942)\nLa Verónica    22.74  (n=12971, n_no_nulo=10860)\nLos Ombues    28.08  (n=5942, n_no_nulo=3599)\nMiramonte    23.78  (n=10076, n_no_nulo=5865)\nMontenegro    21.46  (n=16722, n_no_nulo=9717)\nPichi Hue    22.21  (n=5009, n_no_nulo=2869)\nQuinigua    14.84  (n=11167, n_no_nulo=6727)\nRINCON DEL 18    17.46  (n=2715, n_no_nulo=2143)\nSAN BENITO    15.71  (n=1470, n_no_nulo=1106)\nSAN JOSÉ    17.83  (n=4138, n_no_nulo=3325)\nSAN MIGUEL    17.73  (n=5847, n_no_nulo=4751)\nSANTA ADELA    19.68  (n=3628, n_no_nulo=2935)\nSANTA ROSA DE TRINO    25.39  (n=1081, n_no_nulo=855)\nSan Luis    17.27  (n=1217, n_no_nulo=838)\nSanta Maria    18.31  (n=16263, n_no_nulo=9705)\nShaw    30.55  (n=1341, n_no_nulo=800)\nTRES MARÍAS    20.45  (n=1768, n_no_nulo=1413)\n\nLínea de referencia (promedio): 20.16\nPor encima del promedio: 4 Robles, Capandeguy, El Fortin, El Recuerdo, LA FRANCIA, La Verónica, Los Ombues, Miramonte, Montenegro, Pichi Hue, SANTA ROSA DE TRINO, Shaw, TRES MARÍAS\nPor debajo del promedio: BASARRI, El Puesto, GRECIETTE, LA CELINA, LA JULI, LA NICOLASA, LA TIGRA, LOS TOJOS, La Candelaria, La Higuera, La Oración, Quinigua, RINCON DEL 18, SAN BENITO, SAN JOSÉ, SAN MIGUEL, SANTA ADELA, San Luis, Santa Maria",
+  "explanation": "## 🏆 Ranking de rendimiento forrajero promedio por Campo\n\nEl campo con **mayor tasa de crecimiento promedio** es **Shaw**, con **30,55 kg MS/ha/día**, seguido de cerca por **4 Robles** (29,21) y **El Fortín** (28,66). En el extremo opuesto, **LOS TOJOS** registra el promedio más bajo con **13,87 kg MS/ha/día**.\n\n### Algunos puntos a tener en cuenta:\n\n- 📊 **La línea de referencia** marca el promedio general del conjunto: **20,16 kg MS/ha/día**. 13 campos quedan por encima y 19 por debajo.\n- ⚠️ **Shaw** lidera el ranking, pero tiene **n=1.341 registros** (con solo 800 con valor cargado), bastante menos que campos como Montenegro (n=16.722) o LA FRANCIA (n=14.834). Su promedio podría estar influenciado por una cobertura temporal o de lotes más acotada.\n- Del mismo modo, **LA JULI** (el segundo más bajo) tiene solo n=563 registros — es el campo con menor representación del dataset.\n- **LA FRANCIA** (28,18) y **Los Ombues** (28,08) son campos con buen rendimiento Y una base muestral más robusta, lo que da mayor confianza a sus promedios.\n\n> 💡 **Recomendación:** para comparar con más equidad, conviene analizar el rendimiento **por estación** o **por tipo de recurso**, ya que la mezcla de mediciones en distintas épocas del año puede distorsionar los promedios anuales. ¿Querés profundizar en alguno de estos campos?",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "M031",
+  "grupo": "P06",
+  "variante": "literal",
+  "corrida": "20261103-204736",
+  "categoria": "Comparación entre Recursos Forrajeros (Mismo campo)",
+  "timestamp": "2026-11-03T23:12:23.834523+00:00",
+  "duration_s": 41.586,
+  "dry_run": false,
+  "query": "¿Qué rinde más en este momento: los verdeos de invierno o las pasturas consociadas en La Familia?",
+  "calls": [
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "La Familia"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Verdeo de avena",
+              "Verdeo de triticale",
+              "Verdeo de raigras",
+              "Pastura consociada"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      },
+      "error": "El/los valor(es) 'Verdeo de avena', 'Verdeo de triticale', 'Verdeo de raigras' no existe(n) en la columna 'Recurso'. Valores disponibles: ['Campo natural', 'Pastura consociada', 'Verdeo de invierno']"
+    },
+    {
+      "name": "bar_chart",
+      "input": {
+        "x": "Recurso",
+        "y": "Kg MS ha/día",
+        "agg": "mean",
+        "reference_line": "mean",
+        "filters": [
+          {
+            "col": "Campo",
+            "vals": "La Familia"
+          },
+          {
+            "col": "Recurso",
+            "vals": [
+              "Verdeo de invierno",
+              "Pastura consociada"
+            ]
+          }
+        ],
+        "date_from": "2026-08-01",
+        "date_to": "2026-08-21",
+        "dataset": "tasas"
+      }
+    }
+  ],
+  "summary": "Pastura consociada    29.76  (n=45, n_no_nulo=27)\nVerdeo de invierno    43.25  (n=10, n_no_nulo=6)\n\nLínea de referencia (promedio): 36.51\nPor encima del promedio: Verdeo de invierno\nPor debajo del promedio: Pastura consociada",
+  "explanation": "## Resultado para La Familia — 1 al 21 de agosto de 2026\n\n**En este momento, el verdeo de invierno rinde más** que la pastura consociada:\n\n| Recurso | Kg MS ha/día | Registros con valor |\n|---|---|---|\n| Verdeo de invierno | **43,25** | 6 de 10 |\n| Pastura consociada | 29,76 | 27 de 45 |\n\n📌 **Insight principal:** El verdeo de invierno supera a la pastura consociada en un ~45% durante la salida del invierno en La Familia, lo que es esperable dado que los verdeos anuales están en su pico de producción en esta época. Sin embargo, **el dato del verdeo se apoya en solo 6 registros con valor cargado** (n_no_nulo=6 sobre n=10), frente a 27 de la pastura consociada, por lo que el promedio del verdeo es menos robusto y conviene tomarlo con cautela.\n\n> **Notas metodológicas:**\n> - \"Este momento\" = últimas 3 semanas con datos disponibles en `tasas` (01/08 – 21/08/2026), año parcial.\n> - En La Familia solo existen estos dos recursos más \"Campo natural\" (no \"Verdeo de avena\", \"Triticale\", etc.).\n> - Ambos grupos tienen registros sin valor cargado (n vs n_no_nulo): si hay lotes sin medición reciente, el promedio podría estar subestimado o sesgado.",
+  "status": "ok",
+  "model": "claude-sonnet-4-6",
+  "csv_rows": 176121,
+  "modo": "simulado_claude_p",
+  "importado_de": "docs/preguntas/03-preguntas/_fragmentos/literal/P06.json"
+}
